@@ -1,0 +1,1353 @@
+{
+ "date": "2026-12-08",
+ "generated": "2026-12-08T07:28+08:00",
+ "cats": {
+  "semi": [
+   {
+    "t": "聯發科專利結合台積電與英特爾封裝技術",
+    "te": "MediaTek Patent Bridges TSMC and Intel Packaging Tech",
+    "src": "TrendForce",
+    "n": 4,
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVkFXMmxNRmNyeTB4TlhRM0JDNzI5MjhUUWJhWEU1cENzRFJMU3M4WmFsX3dqRkFVNWw5V2NpTGhNR0xMVW9PT0R0dHN0dWk4VGhpd1RFMW9XVVJiS2cxclRGYi1JSkh5Ui04c3QwOFJHalc1X0pLY25Xa1dKVk1IXzFKblVPYkN0WjFfVlZMblR0aF94MWw0N0cyU2g5Q1lKR0JsWEZKaTZMWVIydjBxLW5BX2VKTkIwNVd6R19GVTU3QUJzdXBHN3dBbEVzSWgwaUtDMzlXdHRzRUg0ZFM4Xw?oc=5",
+    "en": "A new **patent** from MediaTek successfully combines TSMC's CoWoS-L and Intel's EMIB technologies, bridging a major packaging divide in the semiconductor industry. Meanwhile, industry reports suggest that Google is closely **evaluating** similar packaging solutions for its future hardware plans by the years 2028 to 2029. This **collaboration** and integration could significantly change how advanced computer chips are manufactured globally in the coming years.",
+    "zh": "聯發科的一項新專利結合了台積電與英特爾的先進封裝技術。同時，報導指出Google正考慮在未來採用類似技術。",
+    "v": [
+     [
+      "patent",
+      "n.",
+      "專利",
+      "The company filed a new patent for its advanced chip design."
+     ],
+     [
+      "evaluate",
+      "v.",
+      "評估",
+      "Engineers need to evaluate the performance of the new material."
+     ],
+     [
+      "collaboration",
+      "n.",
+      "合作",
+      "Successful collaboration between companies can speed up product development."
+     ]
+    ],
+    "p": [
+     [
+      "An Integrated Circuit Compatible Compact Package for Thermal Gas Flowmeters",
+      "arXiv · 2008 · 免費全文",
+      "https://arxiv.org/abs/0802.3062v1"
+     ],
+     [
+      "The application of collagen in advanced wound dressings",
+      "arXiv · 2018 · 免費全文",
+      "https://arxiv.org/abs/1804.09256v2"
+     ],
+     [
+      "Design Guidelines for In-line X-ray Inspection in Advanced Packaging Technology: A CoWoS Case Study",
+      "IMAPSource Proceedings · 2025 · 開放取用",
+      "https://imapsource.org/article/147293.pdf"
+     ]
+    ],
+    "more": [
+     [
+      "MediaTek Patent Bridges TSMC and Intel Packaging Divide as Google May Adopt EMIB-Like Solution by 2028",
+      "BigGo Finance",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBVmoyOGhTT19ITHlCM3RSd0VaSWd3R1R6R1g1NnlkbnduTzgzRW1VQlFxZjB2dFdXQXFtUFlyVjJmbXlvOENzakFPcFRNOXpvaXJOeDc0U181RVoxWFZ1cWdnR0tiMWlQOVlCYVkzOF9zdE9pSGc?oc=5"
+     ],
+     [
+      "MediaTek Patent Blends TSMC and Intel Packaging",
+      "Wisevoter",
+      "https://news.google.com/rss/articles/CBMiigFBVV95cUxNall0TDhUWXA4ME1QN3RKV3FaajR2Qmt2TU5nQWdLdlhhRXFDLVZEdFZPbE10YnVSU2ZrZlB5VFFnOFg3RjJ2NF90ZzBqYlJ1TWZITWZnTVdxMnU2WnJuM3Z0MDhkdU9sSEFmcmZpdGtPU3FIelo4cF9tR21oTFc1MmUtRUFyOWVlTXc?oc=5"
+     ],
+     [
+      "Google Wants an EMIB-Like Option From TSMC, Not Just Intel",
+      "FourWeekMBA",
+      "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbW9uMHNDWGlEQ25PSVJ0ZlhBcEZ0Qkh3Yklva2xTVWhOZHpaTEZxOXJVakhyZkU3TmVDa1BTR2FiWjFCbm5PNUc3blZmcVlId2tSWUp6VnFRSDF0dDI0R1p3RkhmQlRMQXgyWko5VkgtQVdVZnRSdHZBV0ZPWWgyU00wYUtsZG1zUHA2RlFn?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "Suvarna Innovations 在古吉拉特邦簽署 30 億盧比備忘錄",
+    "te": "Suvarna Innovations Signs Rs 300 Crore MoU in Gujarat",
+    "src": "Convergence Now",
+    "n": 3,
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMkxDZmF2VHN4U3RnSUFZSGFJbXdVRGZ1T282QVhCUWFBX2g3YXJiTDhpNGdTY2UxU3FWOVM4cnVCeGw0ODY2OG1FM2pWX0JWOEg4UnJJRzBGcDBJTnBvbENLWUtqVjhGb1pEQ2R1bmtQVHVlemJLTTd4ZkJKa1dWYjV6VXdYR3ZKeEthM3lTS1o4OENnTXZWZjFpQlh0azdIT252T0VjYXQzTFA1ajA3OW04QXR0aGRkM3pJZEtBQVlzZ1gyN3AtRmJTOThkX2pqZjRHRGFMelY0YXM?oc=5",
+    "en": "Suvarna Innovations has signed a **memorandum** of understanding worth Rs 300 crore with the government of Gujarat. This agreement focuses on **establishing** a new semiconductor manufacturing facility in the region. The plant will primarily produce leadframes, which are **essential** components used in modern chip packaging processes to support growing local production.",
+    "zh": "Suvarna Innovations 與古吉拉特邦政府簽署了價值 30 億盧比的備忘錄。該協議旨在建立半導體製造設施以生產導線架。",
+    "v": [
+     [
+      "memorandum",
+      "n.",
+      "備忘錄",
+      "The two companies signed a memorandum to start the project."
+     ],
+     [
+      "establish",
+      "v.",
+      "建立",
+      "They plan to establish a new factory in Asia next year."
+     ],
+     [
+      "essential",
+      "adj.",
+      "必要的",
+      "Water is essential for the cooling system of the factory."
+     ]
+    ],
+    "p": [
+     [
+      "Uncertainty and Business-Aware Remaining Useful Life Estimation for Semiconductor Manufacturing",
+      "arXiv · 2026 · 免費全文",
+      "https://arxiv.org/abs/2609.22160v2"
+     ],
+     [
+      "Stress Flow Guided Non-Planar Print Trajectory Optimization for Additive Manufacturing of Anisotropic Polymers",
+      "arXiv · 2023 · 免費全文",
+      "https://arxiv.org/abs/2301.04999v3"
+     ],
+     [
+      "Sustainable laser-assisted processes for semiconductor manufacturing: a comprehensive review",
+      "Micro & Nano Manufacturing · 2026 · 開放取用",
+      "https://link.springer.com/content/pdf/10.1007/s44374-026-00030-z.pdf"
+     ]
+    ],
+    "more": [
+     [
+      "Suvarna Innovations Signs MoU With Gujarat Gov. To Build Leadframes For Chip Packaging",
+      "Electronics For You BUSINESS",
+      "https://news.google.com/rss/articles/CBMizwFBVV95cUxOR0x5dVZuaXVJQ3dYS3NHazgtNTQzZU1hZnRxQ1FVMThPbGJRMEp3UEQ5MkJKTHkxcmhOeUw0dDJqanhxOXZjTjR0ZDJmSW9XVzE2cUYyaE9yWlJISW1fT2NteEt5Nkt4MVlIaUg5bzBJcXJHQWQ4SVdpaWNKZnNORk1VNXh3RVpubTdocUo4UlY2X2Y5TzNlUkhsYVY0Rk9QNVpCX0NVV2VtNlh2NUZxYmVDQnYyaVcxRUo1ZHZzcEpESVZ3WHR2U2l4OTdwLXc?oc=5"
+     ],
+     [
+      "Suvarna Innovations plans Rs 300 crore semiconductor facility in Gujarat",
+      "Manufacturing Today India",
+      "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN3F2VmpUbmpPUDdyaHVoWldKekVIYkY4X1lpZU9mckk1OUt5UFZRaTB2WldvRmZHRlR4dzkteEV4ay1GYndPRVUzdjZKQ19MNEd6TkRmSzM4OHBianNVOUZBOXU5a1ktVndiU1FMUFNYRkprdGxtN083VmpEdHkzQQ?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "美國晶片股因出口疑慮下跌",
+    "te": "US Chip Stocks Fall on Export Concerns",
+    "src": "grafa.com",
+    "n": 2,
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ2lDbC1RMEhGV1JucHhXb3JLQ0xCbzc0MFZhT3I0T3owX1UzSU9rd2VqNG1oM1NTbnFmTHRnRjh3TTBoRlkzRjRzXzRudzZlTmd3OWZQQlphamVyMkRnU0FNc1B5VGF1V2NEREY5TDZJNFJGMkxKNmRVU0lKM0c5UmU5a3l1Z3lON3RGaXprUno5cVE?oc=5",
+    "en": "Major US chip stocks experienced a **decline** recently following a new Nvidia filing and rising trade issues. These ongoing export concerns have negatively **impacted** investor confidence across global markets. As a result, the Taiex in Taiwan also posted its fourth steepest daily **drop** amid these widespread international pressures.",
+    "zh": "由於輝達提交文件及出口疑慮，美國晶片股下跌。台灣加權指數也因這些國際壓力創下單日跌幅紀錄。",
+    "v": [
+     [
+      "decline",
+      "n.",
+      "下降",
+      "There was a sharp decline in stock prices this morning."
+     ],
+     [
+      "impact",
+      "v.",
+      "影響",
+      "New trade rules will impact the supply chain."
+     ],
+     [
+      "drop",
+      "n.",
+      "下跌",
+      "The sudden drop in sales worried the company managers."
+     ]
+    ],
+    "p": [
+     [
+      "Understanding stock market instability via graph auto-encoders",
+      "arXiv · 2022 · 免費全文",
+      "https://arxiv.org/abs/2212.04974v1"
+     ],
+     [
+      "Cross-response in correlated financial markets: individual stocks",
+      "arXiv · 2016 · 免費全文",
+      "https://arxiv.org/abs/1603.01580v2"
+     ],
+     [
+      "AI Chip Supply Chain Stock Prediction and Policy Risk Response under the China-US Trade War",
+      "International Conference on Economic Data Analytics and Artificial Intelligence (EDAAI) · 2025 · 開放取用",
+      "https://dl.acm.org/doi/pdf/10.1145/3789297.3789306"
+     ]
+    ],
+    "more": [
+     [
+      "Taiex posts 4th steepest daily fall amid U.S. chip export concerns",
+      "Focus Taiwan",
+      "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04enJKZE1nb3pmaXZWalZSZ0FtWTRvQlBGOVM4d21yVk05UmJRVGVLQmtCTVZWbVFraEYzeXAxWi1RQlotZU1SMnQtNUg5Qlhpay0zWlQzaw?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "美光與新帝股價下跌，美光退出手機儲存晶片",
+    "te": "Micron and Sandisk Stock Drop Amid Phone Chip Exit",
+    "src": "The Globe and Mail",
+    "n": 2,
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSlJ3a05fa1ZNUUsyQk1UaWh4Z1ZqOTB2OC1RcnRodk1YV0l5b1JORzhFcldtMERxck01aWVsa3ZMMWpHdjMwX0hCZmcxcU4tcld5ZmZvRUV0eTctdG9QQ0lYVklVTWEyTkh1WEhPc2JvcHRQQkpBczZ3ZjZSdllXWVBsUTNsclJXMHBXeHZ5cUs4Q000U1ZDRU4ycWdkaHB3VWFNXzRJTnhoUmNYcUFBWk55Vjc?oc=5",
+    "en": "Stock prices for Micron and Sandisk recently dropped, causing concern among investors in the storage market. Additionally, Micron has officially **decided** to stop producing phone storage chips. Analysts note that this business shift means consumers may not see lower prices for their next 256GB smartphones, as **supply** could become more limited and **expensive**.",
+    "zh": "美光與新帝股價下跌，且美光已決定退出手機儲存晶片市場。這可能導致未來高容量手機價格維持高檔。",
+    "v": [
+     [
+      "decide",
+      "v.",
+      "決定",
+      "The board decided to invest more money in research."
+     ],
+     [
+      "supply",
+      "n.",
+      "供應",
+      "A low supply of raw materials can raise production costs."
+     ],
+     [
+      "expensive",
+      "adj.",
+      "昂貴的",
+      "Advanced memory chips are quite expensive to produce."
+     ]
+    ],
+    "p": [
+     [
+      "Exploitation of material consolidation trade-offs in multi-tier complex supply networks",
+      "arXiv · 2022 · 免費全文",
+      "https://arxiv.org/abs/2210.11479v3"
+     ],
+     [
+      "SoK: Analysis of Software Supply Chain Security by Establishing Secure Design Properties",
+      "arXiv · 2024 · 免費全文",
+      "https://arxiv.org/abs/2406.10109v1"
+     ],
+     [
+      "The Industrial Specialization and Economic Contribution of the Smartphone Supply Chain: The Case of Apple and HTC",
+      "International Journal of Automation and Smart Technology · 2012 · 開放取用",
+      "https://www.ausmt.org/index.php/AUSMT/article/download/155/129"
+     ]
+    ],
+    "more": [
+     [
+      "Why Sandisk Stock Just Dropped",
+      "The Globe and Mail",
+      "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeVpRdGpnczNDRkpoY3ZHUkl5Y0h4X3RWMmhURHVMQUFsQVFtVGZjNjE1VzI1X1pLX3BSb0pvWFp6Sm9KUUNsTl9sR2xlNWVJVWNfWkh1MDZabFhWVUtlamZKYkJOQ3A5dHh2VTFzSnlPeVZqWmRBVDRpa2s3UnFCakdJVjd2NURhQUpMQTFQUHlVd19XYmdPeVJwOXUtQWNuUDdNVVhKVW1DU0FMSjJtbWMtNA?oc=5"
+     ],
+     [
+      "Micron Just Quit Phone Storage Chips. Why Your Next 256GB Phone Won’t Get Cheaper",
+      "Geekman",
+      "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IaG1HZ3hZeEV4emRrVnAzb1k2VXFFeXNJUzlrUUNwRElRY0FNTHBJalN5SzA1aDd6WDUwcWN0X3RWaGQ5UDV0bEppTGlGVmFvei1LTndaOG5VWTVk?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "科林研發因晶片設備疲軟而股價下跌",
+    "te": "Lam Research Falls Amid Chip Equipment Weakness",
+    "src": "Quiver Quantitative",
+    "n": 2,
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcmNwZWgyTENVQm5jRUFxWUswUnlSd2dHbXJHZk9lLWQxWUtSZGI0X2FCZGM1alNxS0ZTY0NUbVRHelR1U19Xa1dVNWVyT0VTWTFLZEg1dDcyWHA4VkljdERoT3hMcVVuQXNFcEZKZE1JUnRqSzRNZVpMUW14c083dzY5bDQ0S19LUmV6azJxeVMzQjg4R1pBdlJ5UkFSYVViUk9GTHB5dG1NWDMwa3pSTUNJZEZPbXc?oc=5",
+    "en": "Lam Research shares fell significantly after suffering a drop of over six percent in recent trading sessions. This downward **movement** reflects a broader weakness in the global chip-equipment sector. Furthermore, ongoing worries about **market** risks related to China continue to **influence** investor sentiment and industry forecasts.",
+    "zh": "科林研發股價下跌超過百分之六，反映出晶片設備市場的疲弱。中國市場風險持續影響投資人情緒。",
+    "v": [
+     [
+      "movement",
+      "n.",
+      "變動",
+      "Market movement shows a trend toward technology stocks."
+     ],
+     [
+      "market",
+      "n.",
+      "市場",
+      "The semiconductor market is changing very quickly."
+     ],
+     [
+      "influence",
+      "v.",
+      "影響",
+      "Export policies can greatly influence global business."
+     ]
+    ],
+    "p": [
+     [
+      "Sequential Design and Spatial Modeling for Portfolio Tail Risk Measurement",
+      "arXiv · 2017 · 免費全文",
+      "https://arxiv.org/abs/1710.05204v2"
+     ],
+     [
+      "A generic nonparametric value-at-risk estimator for high dimensions",
+      "arXiv · 2026 · 免費全文",
+      "https://arxiv.org/abs/2608.17481v1"
+     ],
+     [
+      "Semiconductor and ICT Industrial Policy in the US and EU: Geopolitical Threat Responses",
+      "Politics and Governance · 2023 · 開放取用",
+      "https://doi.org/10.17645/pag.v11i4.7031"
+     ]
+    ],
+    "more": [
+     [
+      "Lam Research Slides Over 6% Amid Broader Chip Weakness : 기업주식정보 : JKN",
+      "재경일보",
+      "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJTnFMRTVPOU8zNTd5ajdSSUxxWHlHdkNPOFFKMGtZMTZLOEZfcWJ1LXlLNjZ1UktzT3FyOFk5MmtjZm9tUTh4VUNMNzJ6UHpkdVdjbTdHajN4XzdnNFZoZEJB?oc=5"
+     ]
+    ]
+   }
+  ],
+  "optic": [
+   {
+    "t": "意法半導體將收購矽光子公司PICadvanced",
+    "te": "STMicroelectronics to Acquire PICadvanced for Silicon Photonics",
+    "src": "TrendForce",
+    "n": 3,
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQekZ3TXliZmR1OWNyeHRsazc1d2lHMHRaQ3ZnLW1aZFc3bURfSVQ5Q2RCRGZWTC1OQkZOU1pnMFlFRkljclFsSTlpdmpZWWZiZ2hEY2xqaGVkMV8zczFQdDY5eVZhM3JTOVpIcllBbkJlcjZEMGIzUFlkX3BFYTI3WTAzZXRDbUdrMmEyZmZ6WnR4cXNSUHJjQUFYam16QW9TT3R2eDRZQUFCOGlYWk0xaXNGQ0h1a0NPdXc0bnpDS1dFUzUwYVE?oc=5",
+    "en": "STMicroelectronics has announced an agreement to **acquire** PICadvanced, a company based in Portugal. This strategic **acquisition** aims to expand the buyer's **capabilities** in silicon photonics technology. Industry experts note that such business moves are essential for modern tech companies looking to improve their optical **network** hardware and meet future market demands efficiently.",
+    "zh": "意法半導體宣布將收購位於葡萄牙的矽光子企業PICadvanced。這項策略性收購旨在擴展該公司在矽光子技術方面的能力。",
+    "v": [
+     [
+      "acquire",
+      "v.",
+      "收購",
+      "The large company plans to acquire the small startup."
+     ],
+     [
+      "acquisition",
+      "n.",
+      "收購案",
+      "The acquisition will help them enter a new market."
+     ],
+     [
+      "capabilities",
+      "n.",
+      "能力",
+      "We need to upgrade our technical capabilities."
+     ],
+     [
+      "network",
+      "n.",
+      "網路",
+      "Our company network was updated yesterday."
+     ]
+    ],
+    "p": [
+     [
+      "Silicon Photonics Testing: Design for Testability, Fault Detection, and Manufacturing Variation Analysis in Photonic Integrated Circuits",
+      "arXiv · 2026 · 免費全文",
+      "https://arxiv.org/abs/2606.08885v1"
+     ],
+     [
+      "Fully passive monolithic silicon quantum photonic circuit for entangled photon-pair generation",
+      "arXiv · 2026 · 免費全文",
+      "https://arxiv.org/abs/2609.29420v1"
+     ],
+     [
+      "High-Performance Silicon Photonics Using Heterogeneous Integration",
+      "IEEE Journal of Selected Topics in Quantum Electronics · 2021 · 開放取用",
+      "https://ieeexplore.ieee.org/ielx7/2944/9519571/09609553.pdf"
+     ]
+    ],
+    "more": [
+     [
+      "STMicroelectronics To Acquire PICadvanced To Expand Silicon Photonics Capabilities",
+      "Pulse 2.0",
+      "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaDgyellpLVRmXzhMTWtXb2lkMWhsS2R4TjdtSGttRDZTQkRvVFliWC1CNUFtcDFObU9nYXFRNDVOSmtZek1SMjZ0NWxBcUVVNExnMGR6bUFKSGFmU3R1VnpnZDdJMjRoUER6UWhPUktjTzAycENHeVdWSTZXRWFPUTBMUjh0cHh6VlhaLUhxaFJwVjllcjE2RjEwdnpIZEpuUmN5dw?oc=5"
+     ],
+     [
+      "STMicroelectronics to Acquire Portugal-Based PICadvanced",
+      "Machine Maker",
+      "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQkxFUFJUT2RDOEQyN1JfTTFWbnJHaEZMLXZtWF9VVGt3VmdMMk5YX3ViRWFodXcwWXZrMnRIYkhvUEJlcXd2LVh6VjcxbTg2TDhZWTlFNUIzazFIbndPb0U3QVB1UUZqb2J5XzhpdmVWLU1hT2NBWnpETkE3NFQ5ekFTR3BYU1Vqa2Z4bDk1bDRNQnVj?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "Lightstorm與1Finity合作打造AI網路控制平台",
+    "te": "Lightstorm and 1Finity Partner for AI Network Control",
+    "src": "varindia",
+    "n": 2,
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdm9hSWgxUVJFLTdwWEhNcG1tU3hJSm1tZjd6OWRzS3M5Qi1PNjdDcW5mamJkcFZmX2JGM1hsRmpiemNvTGVUeHZBRlFIOTVOUEtRd0lGMFRxelpEaDd1OUk4cThSTV9qVDNaQ0JXbDBGWlJvaDdvSVlydmZxeXBuSWgxb1YxZXFlVlYxUzdiMHRQUjJxWkdfM3lRRVZ4akcxOVBqdDhOX21OeXY4YmZkNUJLTQ?oc=5",
+    "en": "Lightstorm and 1Finity have decided to **collaborate** on building a new open network control platform. This joint effort is specifically designed to support advanced artificial intelligence infrastructure. By working together, the two companies hope to **develop** better and faster network solutions that can handle the massive data loads required by modern AI systems.",
+    "zh": "Lightstorm與1Finity決定合作建立一個全新的開放式網路控制平台。這項共同努力旨在支援先進的人工智慧基礎設施。",
+    "v": [
+     [
+      "collaborate",
+      "v.",
+      "合作",
+      "The two teams will collaborate on the new project."
+     ],
+     [
+      "develop",
+      "v.",
+      "開發",
+      "They plan to develop a faster software tool."
+     ]
+    ],
+    "p": [
+     [
+      "Seer: Empowering Software Defined Networking with Data Analytics",
+      "arXiv · 2016 · 免費全文",
+      "https://arxiv.org/abs/1610.01221v1"
+     ],
+     [
+      "Generic Dijkstra for optical networks",
+      "arXiv · 2018 · 免費全文",
+      "https://arxiv.org/abs/1810.04481v3"
+     ],
+     [
+      "Software-defined networking enabled optical data center network with flexible QoS provisioning",
+      "Optics Communications · 2022 · 開放取用",
+      "https://www.sciencedirect.com/science/article/pii/S0030401822007763/pdf"
+     ]
+    ],
+    "more": [
+     [
+      "Lightstorm and 1Finity collaborate to develop AI-ready network control solutions",
+      "Manufacturing Today India",
+      "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyN2MzTlBXam1ySFBmWURtc2ZWeEtxOVJKRFNLaGZCLTdIdlNFX3R3ZFRMbmlrLXhUbXo2Sk91NjJZbWNDZ1VqeHJVM1hzYXptU3lqbmx6cjZOTVZiMzBYYnItNFJlMWwweGs4OTh3c0Z4cldrdUl1OVJDT3JLaGc?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "矽光子交換器市場預計將持續成長至2035年",
+    "te": "Silicon Photonic Switches Market to Grow Through 2035",
+    "src": "shattered.io",
+    "n": 2,
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONlctam9RbVFLLUtyOTJ3ZFVKV3BXaXVoTUJoMkR2ZTMzeVJkMlNaYW1QZ0JOMW5ISHYtSTR4YWh3YjZfdGxWak03MHJWeUh3WGxSX1pLejBJQ3dxX3JLSWpITzlyQXM5Qks2eFc0d3dJLUtOU3padVlJaE45dFdaRHZtS093VGVSOHkteg?oc=5",
+    "en": "Recent market **forecasts** show that silicon photonic switches will experience steady growth up to the year 2035. Driven heavily by the high **demand** from AI data centers, this sector is expected to see a significant compound annual growth rate. Industry reports highlight that optical technology is becoming more crucial as global data traffic continues to increase.",
+    "zh": "最新的市場預測顯示，矽光子交換器市場將持續成長至2035年。在人工智慧資料中心的高需求驅動下，該產業預計將迎來顯著的複合年增長率。",
+    "v": [
+     [
+      "forecast",
+      "n.",
+      "預測",
+      "The weather forecast says it will rain tomorrow."
+     ],
+     [
+      "demand",
+      "n.",
+      "需求",
+      "There is a high demand for electric cars."
+     ]
+    ],
+    "p": [
+     [
+      "Zero-change foundry compatible silicon photonics MEMS optical switch",
+      "arXiv · 2026 · 免費全文",
+      "https://arxiv.org/abs/2608.03146v1"
+     ],
+     [
+      "Silicon and silicon nitride photonic ring resonator arrays for photonic trimming metrology",
+      "arXiv · 2026 · 免費全文",
+      "https://arxiv.org/abs/2611.12154v2"
+     ],
+     [
+      "Toward Nonvolatile Switching in Silicon Photonic Devices",
+      "Laser & Photonics Review · 2021 · 開放取用",
+      "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/lpor.202000501"
+     ]
+    ],
+    "more": [
+     [
+      "Silicon Photonic Switches Market Forecast to 2035: AI Data Center Demand Drives Mid-Teens CAGR",
+      "IndexBox",
+      "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQWtxelNyVnZWWk02NndTVXRPNmpHRjU3ODR1MjhDWU9XODF4VUJxeDBtelloY1pDSk1vU29FZVdLQnBtX0EyX1NmOUFoODJSX2RvNU5wb3FZMGZ3bEFOZV9Za3V4SktDbXFjam9ZamI1aDVtQWxCRUlManluaS0tQlptaUc0Zk5xQUdUb3hwNUlwLUhUb3lvV0d1THlTV056dWVKNHM2MjJVUjJoQXlDODN0UEViNVNfcTlkdmpzU3I?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "意法半導體透過收購強化AI資料中心光學引擎工具箱",
+    "te": "STMicroelectronics Strengthens Optical Toolbox for AI Data Centers",
+    "src": "The Fast Mode",
+    "n": 2,
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPNVZhbjZCU1ZKVlY4ZVpXSXE0eUstSkItaVVNdTVvOWJnZFdFbUFFSHg0M1NpdDd1MWY3bVNvSlhBTnZLcG8wNVExbGVuTUlXNGN6MXgyX3JqVlloYTZNTVVxOTZ3RFNsa3BKVGhSS2o3YmU4RmoyRnpERlFYOGJLOG4zbDlLUWhmZjYtTDRpam0yQk91MUlQeTNfQ0tXckcwTnlvbHRNSUFjZ01JSW80VlFSVjBVSnYxUVphSm9FQWVpMHhPQWdtcGFjcjVYa1ZrUDIyVDh2cmhDWTdFM01obEkyWGludjA1cmZWRW5GaVUtLVZDSVRBb0lURjBDektLd2U4OA?oc=5",
+    "en": "STMicroelectronics is actively **strengthening** its optical engine toolbox through the recent purchase of PICadvanced. This move is designed to directly support next-generation AI data centers and improve optical **links**. As artificial intelligence applications grow, high-speed optical connections become a vital part of data center operations.",
+    "zh": "意法半導體透過最近對PICadvanced的收購，積極強化其光學引擎工具箱。此舉旨在直接支援次世代AI資料中心並改善光學鏈路。",
+    "v": [
+     [
+      "strengthen",
+      "v.",
+      "加強",
+      "We must strengthen our security system."
+     ],
+     [
+      "links",
+      "n.",
+      "連結",
+      "Strong communication links are vital for the team."
+     ]
+    ],
+    "p": [
+     [
+      "Photovoltaic-ferroelectric materials for the realization of all-optical devices",
+      "arXiv · 2022 · 免費全文",
+      "https://arxiv.org/abs/2203.06515v1"
+     ],
+     [
+      "Optical Properties of Isolated and Supported Metal Nanoparticles",
+      "arXiv · 2004 · 免費全文",
+      "https://arxiv.org/abs/cond-mat/0411570v1"
+     ],
+     [
+      "FirstLight: Pluggable Optical Interconnect Technologies for Polymeric Electro-Optical Printed Circuit Boards in Data Centers",
+      "Journal of Lightwave Technology · 2012 · 開放取用",
+      "https://pearl.plymouth.ac.uk/cgi/viewcontent.cgi?article=1667&context=secam-research"
+     ]
+    ],
+    "more": [
+     [
+      "STMicroelectronics agrees to buy PICadvanced for AI data-center optical links",
+      "Superpower Daily",
+      "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNG5vdVNfcEhZTEpaOVp5NWdTTVNZOGNqeW12YkVua1UxNTcycjBlRjlJbWVVT0JoUnJoUWJLTHdLOHpYYlBSaUU5WVpNUzM2NTd3QU5zdlI4YXBkUzBfLXdJLVlNcXI2U1hYNXVWY0xVRHZzQXBIRnpkOXZzYks1WlNieUx4ZzVSS1N3OG9lSVV0LWRyc1IycDJnN2o0RjhnQThJNmxJX0JYNGE0M3JMdw?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "非遮蔽電纜市場受資料中心與Fttx成長帶動",
+    "te": "Unshielded Cables Market Driven by Data Center and Fttx Growth",
+    "src": "IndexBox",
+    "n": 1,
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbFllN3g3T2p6Rl9zWUdDbkFDMFN2QkVpTUdSY0JucktVa0w5ZUw1U1ZxNHhFNkxDMVgtZnpjc1hnT0t5SUo2QTFJYmdQNmM2cVhoWnJZQmFpZXA1S3VvUGNTaWlrVVFjMThZMTZMQzFtVXRtZnB4eUllNGlFNnlMV2lsMjZCa0paRzBseDR2Mmh6RWh5VHJVWFZKc3ZRVUxubmxJZ1daeXlKbDFkODFhOTZON1VkTEh4bng1dUlpeUpWOWl1YTc0?oc=5",
+    "en": "The unshielded cables **market** is projected to grow steadily toward 2035. According to recent statistics, this growth is strongly **supported** by increasing requirements from modern data centers and Fttx networks. Infrastructure providers continue to invest heavily in reliable cabling solutions to maintain fast and stable data transmission.",
+    "zh": "非遮蔽電纜市場預計將穩健成長至2035年。根據最新統計，這種成長受到現代資料中心與Fttx網路不斷增加的需求強大支持。",
+    "v": [
+     [
+      "market",
+      "n.",
+      "市場",
+      "The Asian market is expanding rapidly."
+     ],
+     [
+      "support",
+      "v.",
+      "支持",
+      "Our company will support this new green initiative."
+     ]
+    ],
+    "p": [
+     [
+      "Byzantine-Resilient SGD in High Dimensions on Heterogeneous Data",
+      "arXiv · 2020 · 免費全文",
+      "https://arxiv.org/abs/2005.07866v1"
+     ],
+     [
+      "Data Encoding for Byzantine-Resilient Distributed Optimization",
+      "arXiv · 2019 · 免費全文",
+      "https://arxiv.org/abs/1907.02664v2"
+     ],
+     [
+      "FTTx Access Networks: Technical Developments and Standardization",
+      "InTech eBooks · 2018 · 開放取用",
+      "https://www.intechopen.com/citation-pdf-url/57730"
+     ]
+    ],
+    "more": []
+   }
+  ],
+  "equip": [
+   {
+    "t": "荷蘭貿易大臣赴美反對針對艾司摩爾的出口法案",
+    "te": "Dutch Minister Travels to US to Oppose ASML Export Bill",
+    "src": "Howl.Link",
+    "n": 10,
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5FTS03WHU5eU5Rdm93bzd1X1hCNG40V0FIVjE1ZUhqekIwTi1OYnMtcmhzTkFKbmVEckVV?oc=5",
+    "en": "The Dutch trade minister is heading to Washington to **lobby** against a new U.S. bill. This proposed legislation aims to **tighten** export restrictions on ASML, a major semiconductor equipment maker. Officials want to **block** the rules because the threat could impact about 10% of the company's projected revenue in China.",
+    "zh": "荷蘭貿易大臣正前往華盛頓，遊說反對一項美國新法案。該提案旨在收緊對艾司摩爾的出口限制，官員們希望阻止這項規定，因為此威脅可能會影響該公司約10%的預期營收。",
+    "v": [
+     [
+      "lobby",
+      "v.",
+      "遊說",
+      "The company hired a firm to lobby the government for better trade policies."
+     ],
+     [
+      "tighten",
+      "v.",
+      "收緊、加嚴",
+      "Governments often tighten regulations to protect national security."
+     ],
+     [
+      "block",
+      "v.",
+      "阻止、阻擋",
+      "They tried to block the new export bill in Congress."
+     ]
+    ],
+    "p": [
+     [
+      "Impacts of export restrictions on the global personal protective equipment trade network during COVID-19",
+      "arXiv · 2021 · 免費全文",
+      "https://arxiv.org/abs/2101.12444v1"
+     ],
+     [
+      "The pre-main sequence binary HK Ori : Spectro-astrometry and EXPORT data",
+      "arXiv · 2004 · 免費全文",
+      "https://arxiv.org/abs/astro-ph/0406542v1"
+     ],
+     [
+      "U.S. Semiconductor Exports to China: Current Policies and Trends",
+      "OpenAlex · 2020 · 開放取用",
+      "https://cset.georgetown.edu/wp-content/uploads/U.S.-Semiconductor-Exports-to-China-Current-Policies-and-Trends.pdf"
+     ]
+    ],
+    "more": [
+     [
+      "Dutch trade minister travels to US to lobby against MATCH bill targeting ASML",
+      "Reuters",
+      "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWJoUTVMZmhUckY0VnAyWGxGRUlBeE9Qb044NUI1eHYwczF0QWtvcXRhejE0X1A0ZVlxX3RhVWRYdVdFamp4RG42WnY1MmE5V0dicThKMnVFT1RWN2lKQy01OXk2S3lxSGRHZnZveWNEUUQwczNMMUNUUmlHZWw4QXZYNVJMQnFhdHFnelQ2dVFxd25EaE1HY084TG5YZlpyOVk3RU85M3J5NkxfS2NUTU9YdlV0bnN3WDNUMnhWbHJpV3BqemtrbEFYS1c?oc=5"
+     ],
+     [
+      "Dutch Trade Minister to Visit US to Stop ASML Export Curbs",
+      "Bloomberg.com",
+      "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGhKRlE2R3ppQlpXODhneWphMEx1c3owc0ZJT1BGaVFYeXo4Wi1MR2dMOXVHQ1NoUHFSN3JJYnZHb2VpTU9FdWd4amhFLWhFYkNacTRQUk9TNjVWRUMzaUR0NzJvdEdZcmNEa2RCUTlLS1lSVTVLa1BTbW4wN2lHWEgtRk1DVUJ6c1NJNVV6S0tRSnpYN1I5ZWZITTlzYm04S3JMRl9RT2hWQTFrT3c?oc=5"
+     ],
+     [
+      "Minister rushes to Washington to block ASML bill",
+      "IO+",
+      "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa1A4UTJjRzdNWnYxaGpVREJ1djRxdUFLVW42YjdxaVV6VVhYdU9mZkdSbUw1TDdMZ2JCLTZYeGJlU0hSbV9sYVVJaXlZREdJN1F5S05xeUhnWWNaZ21iMUluN1lPUGVBZUREc0g2YTVlNFNoOWFOb0dadzVnM2pYYg?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "艾司摩爾股票選擇權與報酬率圖表更新",
+    "te": "ASML Stock Options and Returns Chart Updates",
+    "src": "Yahoo! Finance Canada",
+    "n": 3,
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhVkd3eXo0R2lHaEpRUTlyTHB3TW84X29wdVdrNkthX0UxZXdIM3JoQjB0dW1HTlRtSkZRckN2UWlpTlhLRHJpaE5DaDl2Vjg2WHpIbklmel9HSEQxcmlzcEV1M1k0LTU1LV9qSzBzdmU3X0t3X1E?oc=5",
+    "en": "Financial platforms recently updated various stock and options data for ASML. Investors are reviewing interactive **charts** for **call** and put options stretching into December 2026, January 2027, and June 2028. These financial tools help traders analyze seasonal returns and manage risk for the semiconductor equipment giant.",
+    "zh": "金融平臺最近更新了艾司摩爾的各種股票與選擇權數據。投資人正在檢視延續至2026年12月、2027年1月及2028年6月的互動式圖表，這些工具幫助交易員分析季節性報酬並管理風險。",
+    "v": [
+     [
+      "chart",
+      "n.",
+      "圖表",
+      "The analyst showed a price chart during the morning meeting."
+     ],
+     [
+      "call",
+      "n.",
+      "買權、認購選擇權",
+      "He bought a call option expecting the stock price to rise."
+     ]
+    ],
+    "p": [
+     [
+      "Cross-response in correlated financial markets: individual stocks",
+      "arXiv · 2016 · 免費全文",
+      "https://arxiv.org/abs/1603.01580v2"
+     ],
+     [
+      "World stock market: more sizeable trend reversal likely in February/March 2010",
+      "arXiv · 2009 · 免費全文",
+      "https://arxiv.org/abs/0909.0418v3"
+     ],
+     [
+      "A careful re-examination of seasonality in international stock markets: Comment on sentiment and stock returns",
+      "Journal of Banking & Finance · 2011 · 開放取用",
+      "https://utoronto.scholaris.ca/bitstreams/f16b1d42-43e4-43e5-a3d6-41598a57c729/download"
+     ]
+    ],
+    "more": [
+     [
+      "ASML261231C01365000 Interactive Stock Chart | ASML Dec 2026 1365.000 call Stock",
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByMzlpNmZOdUVNRUZHTmlsRWZXT0RIUFJxQUZvT1FObzBuM3g2dGZGWDBNVHQ0UFJYWjFUY2pjN2N0cENHSEhZM1FMdlJHVFd2UXU1MVhndFYwU3J6Qk5yUQ?oc=5"
+     ],
+     [
+      "ASML261211P00910000 Interactive Stock Chart | ASML Dec 2026 910.000 put Stock",
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yQk9IN3Y0dGVLQld1NVIzQWZGclI5ZW80M3hpYWtkQUw5Y3dReWFYSzB4bHFZU3FsSE9fVlVDbi1uXzg1NkdvclJwNEptbDVPNE9ERVBxMDYxZVk3encxbg?oc=5"
+     ],
+     [
+      "ASML Jan 2027 1050.000 call (ASML270108C01050000) Interactive Stock Chart - Yahoo Finance",
+      "Yahoo! Finance Canada",
+      "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IS3dPaEl4cGk2ZE11eXJ1SFpKOVRtaDdyWHNQQi03X2RZMkZ5cE9pQTVldnlQeEY3NjNfT2wxVmNTVG1VdUZ1WmJ3S0JPbnJPZk1iR1U1SUo5ZEdYU0JVQ3NETTJFYzl4azZBbi13?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "New Street調升艾司摩爾與晶片設備股評等",
+    "te": "New Street Upgrades ASML and Chip Equipment Stocks",
+    "src": "The Globe and Mail",
+    "n": 2,
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOVUQxQ0JIcHdZV1ZMT1hyQXkxZkdqN0FWcllzeVhSUUtKd3RabDZkdy1xZEUxV0V5UlVRYXBRcVNNclJUamRlWmtaQzF4OGZrU0NkdVVrblBoT1FZZDJqWkxvYWxFOWhwdHVkbFR5NHNMckJZZlF4YmRINlN3OWh3LUlHSDdnZVF2RmtqZEdjeVItbGd5S3ZKNDl5SW4zc21FYjcyVXY2Rm9ycFZsMExpUE5PMjU5VExyVzNfZEU1MEhyMElTODRCazhXRTZCNzV6Yngzdm5EQnBQNU5LS1h4RVE3VC15bTNDakZZUF9nN1BYTGtkNjVaRlRRRVp6WDljRVR5Vmg1UGhoWEpq?oc=5",
+    "en": "Wall Street is seeing a major shift in the **AI trade**. Financial analysts are moving away from certain tech stocks and upgrading semiconductor equipment manufacturers. Notably, New Street upgraded ASML, showing stronger confidence in the future performance of chipmaking tool suppliers.",
+    "zh": "華爾街的AI交易正在發生重大轉變。金融分析師正逐漸離開某些科技股，轉而調升半導體設備製造商的評等，其中New Street調升了艾司摩爾的評等。",
+    "v": [
+     [
+      "upgrade",
+      "v.",
+      "調升評等",
+      "The bank decided to upgrade the company's stock rating today."
+     ],
+     [
+      "analyst",
+      "n.",
+      "分析師",
+      "Financial analysts predict high demand for advanced chips."
+     ]
+    ],
+    "p": [
+     [
+      "World stock market: more sizeable trend reversal likely in February/March 2010",
+      "arXiv · 2009 · 免費全文",
+      "https://arxiv.org/abs/0909.0418v3"
+     ],
+     [
+      "Survey on log-normally distributed market-technical trend data",
+      "arXiv · 2016 · 免費全文",
+      "https://arxiv.org/abs/1605.03559v1"
+     ],
+     [
+      "A Review of Data Mining Applications in Semiconductor Manufacturing",
+      "Processes · 2021 · 開放取用",
+      "https://www.mdpi.com/2227-9717/9/2/305/pdf?version=1614163724"
+     ]
+    ],
+    "more": [
+     [
+      "ASML upgraded by New Street",
+      "Quantisnow",
+      "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CQkYydlRaNDF1aDlFVV8zeHJraVdnUFVsUmJYbHVabGhENEFGQ2VucC1UdHczMG01VVVxcG8zUVJBN2h5R25GaXotRjhsQUdPMEtvODd5STBqX1NTSFRDcUhQMEVEX1p2aHpGTEVCTkR6dlg1M0RkcWpn?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "New Street調整應用材料與科林研發的目標價",
+    "te": "New Street Adjusts Price Targets for Applied Materials and Lam Research",
+    "src": "Quantisnow",
+    "n": 2,
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObVZyVnNtY1RmS0RCa0x2MEhpaGZrZnBXZWFfQnNIcFZBdEJUNjFramZGYWtWRWFZZTE0ZmFHSUlGSEptbC05SnBOZ0EyMGpFVXp2a3lZdHFYUVpqZHRRR2RJbk50X0I5MjZPODBSZnVwMVVoWE9tVlR5OXFJYVY3U1h0YlRtWk5zYXdEYXdsZXhNYVNLdzZSRm1WY3ZhR2FYNVE?oc=5",
+    "en": "New Street Research has officially **adjusted** its price targets for major equipment makers. The firm raised Applied Materials' price target to $463 from $425 and Lam Research to $270 from $255. Both companies were also **upgraded** alongside KLA Corporation, reflecting positive market **sentiment** for chip tool providers.",
+    "zh": "New Street Research已正式調整主要設備製造商的目標價。該機構將應用材料的目標價從425美元調高至463美元，科林研發從255美元調高至270美元，反映出市場對晶片工具供應商的正向情緒。",
+    "v": [
+     [
+      "adjust",
+      "v.",
+      "調整",
+      "We need to adjust our financial forecasts for next quarter."
+     ],
+     [
+      "sentiment",
+      "n.",
+      "市場情緒",
+      "Market sentiment remains positive despite supply chain challenges."
+     ]
+    ],
+    "p": [
+     [
+      "Extending valuations to formal completions",
+      "arXiv · 2012 · 免費全文",
+      "https://arxiv.org/abs/1211.0398v1"
+     ],
+     [
+      "Understanding the Impacts of Dark Pools on Price Discovery",
+      "arXiv · 2016 · 免費全文",
+      "https://arxiv.org/abs/1612.08486v1"
+     ],
+     [
+      "Comparative Analysis of Financial Ratios of Selected Semiconductor Equipment Firms During 2020-2023",
+      "Advances in Economics Management and Political Sciences · 2024 · 開放取用",
+      "https://aemps.ewapub.com/article/view/15689.pdf"
+     ]
+    ],
+    "more": [
+     [
+      "KLA Corporation upgraded by New Street with a new price target",
+      "Quantisnow",
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaEF6YURoUEhnRExWdUtkU2RVVXp2NjdGMTZ4cDJ4Q2gyOW96ZHJROWY4QVZtbVIyYXRtek9EbjYxWUdDbGhpN215ZHNScHRiOWdFTy1KaE5FWU92T0E4akF0WjFYSFNSUEZGZDhJaTVJS3RTNkR1VWQ3ZWkyNVhZSm5uaXhPVGJmUy1WeWdVWDV4TjdUNlV4al91c091aUU?oc=5"
+     ],
+     [
+      "New Street Research Adjusts Price Target on Applied Materials to $463 From $425",
+      "www.marketscreener.com",
+      "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX0diZVRVVW0tRkhfSEZ3VDVrVWJVZmp5elM2dGVULURkWnlwck9lX1RnVjhfNXQ5NHF5bkVfSFVGUVZaWHdxSUp5VXY5R2NqOEprUkN3bjVBZU1VU1hmQVJBcWZEVERDaFZKOVpuQ0pOSEJzdURITDNuejNkTVJzdkw0VGNJNjB6WjAxcG5tTS1jLU81Q1BNbGdxa1pHMmhISVctWEdkbU5CY0E4TG5oSGtERmtYcTY3QjNiQW5RWnRCZDNUaE5Ec19B?oc=5"
+     ],
+     [
+      "Lam Research upgraded by New Street with a new price target",
+      "Quantisnow",
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcFI1REpHdXVCMUJ1Wk9IMGpGcGFoQWJnblY1Mk82ME0zZW1CX0xxUzlTb3lyTnVCOVQ2NTl2amtKcW9kWTg0dDNGODJsNVlleGNwU3AtX2JuTnRGaHV3NGZuMVJ3Wl9QbUFKbUNhV1ZrRlBLdmluMXNiVHM4QmhVUWRpeEg2MVZYR25OdGVQNjFHdWNfZ1E?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "台積電領導人指出工具短缺是運算危機的幕後原因",
+    "te": "TSMC Leader Points to Tool Shortages Behind Compute Crisis",
+    "src": "Tom's Hardware",
+    "n": 2,
+    "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQeGFtVDVoTG56dTJoQjF4b0lPWktGeUtsMlpfSWc2U19KTmdhUzFqSXlwRVRBZjBpYkxoWXRuc1Z2SFkxQ1Y1NkhfdGxmdVlZdWNvaTBPM0ljNUlHWEtFb3RCNS1ZQjJWRFdzMTJTUHFvQUlLaHNBeG5CYi1HS2N2UWtIdDI3c0xOZmo4bGRkV0dTMnl5YkRmeU5OZ3A1RDJNamw1UUR2cWJRbmRDQnNQWkdPY2dZZ2gwRUk0T3BNUllOeEZCcGQzOXdaWDlBVXhnZ3JoTFh3NGxkdjBJb1ROM1dKSEVCUkhBMlp5a0g5elBZVWZyVjlma1g4cVZKOU5xR0FCRWVUbTJiY2htSm9PejlsaDlpS25kVUxGazd0RGxLZlMwMWd6TlphbXRyZzhMaVNaSmx5d1pVRms5anNDLXhvbGZYbE5GZzFSbGdpbW1Lekh0d1gzWkZGdEpEQkNKNnYxRUgtVHVfcm5ybWh0Vlo0ZHNLazJaV0Y1RXU1ZjE?oc=5",
+    "en": "A top TSMC leader recently put equipment CEOs on the spot during a discussion. He told customers that fab chipmaking tool shortages are the root cause of the global compute shortage and maxed-out wafer supply. Instead of pressuring TSMC, customers should **direct** their demands toward major suppliers like ASML, Lam Research, and Applied Materials.",
+    "zh": "台積電高層最近在一場討論中直接點名設備執行長。他告訴客戶，晶圓廠設備短缺是全球運算短缺與晶圓供應滿載的根本原因，客戶應將需求轉向艾司摩爾、科林研發與應用材料等主要供應商。",
+    "v": [
+     [
+      "shortage",
+      "n.",
+      "短缺",
+      "The industry is still facing a shortage of advanced manufacturing tools."
+     ],
+     [
+      "direct",
+      "v.",
+      "將...導向、指向",
+      "Please direct your questions to the equipment supplier."
+     ]
+    ],
+    "p": [
+     [
+      "Exploitation of material consolidation trade-offs in multi-tier complex supply networks",
+      "arXiv · 2022 · 免費全文",
+      "https://arxiv.org/abs/2210.11479v3"
+     ],
+     [
+      "An Integrated Supply Chain Network Design for Advanced Air Mobility Aircraft Manufacturing Using Stochastic Optimization",
+      "arXiv · 2024 · 免費全文",
+      "https://arxiv.org/abs/2406.07766v1"
+     ],
+     [
+      "Supply Chain Bottlenecks and Inflation: The Role of Semiconductors",
+      "Economic Synopses · 2021 · 開放取用",
+      "https://www.semiconductors.org/wp-content/uploads/2021/09/2021-SIA-State-of-the-Industry-Report.pdf"
+     ]
+    ],
+    "more": [
+     [
+      "TSMC's Wei Tells Customers to Stop Squeezing Him and Go After ASML, Applied Materials, Lam Research",
+      "BigGo Finance",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yNmplNnVXZzJGcVE4S3F0WDNVMWMwLUJka3JFbnpSU2tzamVuMlY2ajluOXpVQnp5RlpXcHpYMWg4UUtJYlJHdGJ3QjhWUjBTMktaVDVOX3QyNTdRQWN1V0ZKTkkxc3JFbDFpN0FZQUEwSFFSd1E?oc=5"
+     ]
+    ]
+   }
+  ],
+  "pkg": [
+   {
+    "t": "聯發科專利結合台積電與英特爾先進封裝技術",
+    "te": "MediaTek Patent Bridges TSMC and Intel Advanced Packaging Technologies",
+    "src": "BigGo Finance",
+    "n": 5,
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBVmoyOGhTT19ITHlCM3RSd0VaSWd3R1R6R1g1NnlkbnduTzgzRW1VQlFxZjB2dFdXQXFtUFlyVjJmbXlvOENzakFPcFRNOXpvaXJOeDc0U181RVoxWFZ1cWdnR0tiMWlQOVlCYVkzOF9zdE9pSGc?oc=5",
+    "en": "A new **patent** by MediaTek combines TSMC's CoWoS-L and Intel's EMIB technologies. This unique **bridge** could potentially unite different semiconductor methods. Meanwhile, reports suggest that Google may adopt a similar chip **packaging** solution for its processors by 2028 or 2029.",
+    "zh": "聯發科的一項新專利結合了台積電與英特爾的先進封裝技術。這項技術未來可能會被Google等公司採用。業界十分關注這項發展。",
+    "v": [
+     [
+      "patent",
+      "n.",
+      "專利",
+      "The company applied for a new patent for its chip design."
+     ],
+     [
+      "bridge",
+      "v.",
+      "連結",
+      "This new technology helps bridge the gap between different systems."
+     ],
+     [
+      "packaging",
+      "n.",
+      "封裝",
+      "Advanced packaging is important for modern processors."
+     ]
+    ],
+    "p": [
+     [
+      "Design Guidelines for In-line X-ray Inspection in Advanced Packaging Technology: A CoWoS Case Study",
+      "arXiv · 2026 · 免費全文",
+      "https://arxiv.org/abs/2606.26430v1"
+     ],
+     [
+      "The application of collagen in advanced wound dressings",
+      "arXiv · 2018 · 免費全文",
+      "https://arxiv.org/abs/1804.09256v2"
+     ],
+     [
+      "A Review of System-in-Package Technologies: Application and Reliability of Advanced Packaging",
+      "Micromachines · 2023 · 開放取用",
+      "https://www.mdpi.com/2072-666X/14/6/1149/pdf?version=1685366895"
+     ]
+    ],
+    "more": [
+     [
+      "[News] MediaTek Patent Combines TSMC CoWoS-L, Intel EMIB; Google Reportedly Eyes EMIB-Like Tech for 2028–29",
+      "TrendForce",
+      "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVkFXMmxNRmNyeTB4TlhRM0JDNzI5MjhUUWJhWEU1cENzRFJMU3M4WmFsX3dqRkFVNWw5V2NpTGhNR0xMVW9PT0R0dHN0dWk4VGhpd1RFMW9XVVJiS2cxclRGYi1JSkh5Ui04c3QwOFJHalc1X0pLY25Xa1dKVk1IXzFKblVPYkN0WjFfVlZMblR0aF94MWw0N0cyU2g5Q1lKR0JsWEZKaTZMWVIydjBxLW5BX2VKTkIwNVd6R19GVTU3QUJzdXBHN3dBbEVzSWgwaUtDMzlXdHRzRUg0ZFM4Xw?oc=5"
+     ],
+     [
+      "MediaTek Patent Blends TSMC and Intel Packaging",
+      "Wisevoter",
+      "https://news.google.com/rss/articles/CBMiigFBVV95cUxNall0TDhUWXA4ME1QN3RKV3FaajR2Qmt2TU5nQWdLdlhhRXFDLVZEdFZPbE10YnVSU2ZrZlB5VFFnOFg3RjJ2NF90ZzBqYlJ1TWZITWZnTVdxMnU2WnJuM3Z0MDhkdU9sSEFmcmZpdGtPU3FIelo4cF9tR21oTFc1MmUtRUFyOWVlTXc?oc=5"
+     ],
+     [
+      "CoWoS vs EMIB: The Chip-Packaging Choice Behind Google’s Ask",
+      "FourWeekMBA",
+      "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUHlXU29MYmdWWjZPVHlVRFFuT0tSNl9BZGVjcjBmWExNZXotLVdsZjh6UjFTdGRncWNPNjNMV19kNndlWjBsOVNrYzd0NmpZcVZLZzFocGtnai1pODgxWEVGekZ3VWd4anMyVklxUnZrSlB1MXhaUGVxYzB3Rjd2QjhyTFBOS0kzZHd0eFBLOA?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "印度透過封測與AI GPU推動晶片產業發展",
+    "te": "India Expands Chip Industry Through OSAT and AI GPU Push",
+    "src": "Limapagi",
+    "n": 3,
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tWjU1WUZQaFZ4VGFaMjUyUjRMeDRsZnFCN3pHZ0w0dEFHMFFia0R3S3MtdnVpYXJjZ2VabGlVTC1NMzFBM180NjFpX04za1VFMXRtdGc1ZDRqeUdoVERfUFh2RFc?oc=5",
+    "en": "India is actively expanding its domestic chip industry. The country is focusing on **osat** services and building homegrown AI GPUs. Government officials state that the roadmap for creating domestic artificial intelligence chips is now clearly **visible**.",
+    "zh": "印度正積極擴大其國內晶片產業。該國專注於半導體封測服務與人工智慧處理器的開發。官員表示，本土AI晶片的發展藍圖已經清晰可見。",
+    "v": [
+     [
+      "osat",
+      "n.",
+      "委外半導體封裝測試",
+      "OSAT companies play a key role in the semiconductor supply chain."
+     ],
+     [
+      "visible",
+      "adj.",
+      "可見的",
+      "The results of the new strategy are now visible."
+     ]
+    ],
+    "p": [
+     [
+      "Uncertainty and Business-Aware Remaining Useful Life Estimation for Semiconductor Manufacturing",
+      "arXiv · 2026 · 免費全文",
+      "https://arxiv.org/abs/2609.22160v2"
+     ],
+     [
+      "Stress Flow Guided Non-Planar Print Trajectory Optimization for Additive Manufacturing of Anisotropic Polymers",
+      "arXiv · 2023 · 免費全文",
+      "https://arxiv.org/abs/2301.04999v3"
+     ],
+     [
+      "Global Semiconductor Industry Development Pattern and Trends",
+      "SpringerBriefs in economics · 2025 · 開放取用",
+      "https://link.springer.com/content/pdf/10.1007/978-981-95-3332-9_2.pdf"
+     ]
+    ],
+    "more": [
+     [
+      "India Expands Chip Industry to Build Domestic AI GPUs",
+      "cwibc.co.id",
+      "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Vb01QSUFUZjJJSHdaemoxQVREbGQwRGtFdEdRTk1jMHh4a3E0WnA1dWhrWW1TZDJHazdUQkxIek1lSjRZWndac2NFLWhzUHhpdHQwQkp0Z25GSGRuUHc?oc=5"
+     ],
+     [
+      "India Expands Chipmaking Through OSAT and AI GPU Development",
+      "Peradaban.id",
+      "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIUUpqdHVKdTVLUzFqWlhWNlB1MlpWc2hEUG5ISDhOTHJJM2sxb2Z0VUNFdUV0bUZnZE85SjQ3REstT2FjM3RibzVZYkVlb1ZSb21RdmRSN21VMDExYmxtVjVn?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "Anderon 與 Rigetti Computing 簽署 300mm 晶圓協議",
+    "te": "Anderon and Rigetti Computing Sign 300mm Wafer Agreement",
+    "src": "Quantum Computing Report",
+    "n": 2,
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOGdFQ2ctRklNWlBqNHVnYkpHa09QS2JJXy0tNThwWGIwa21qMk9URHVsZmRkSlpEVzJyc0VkM0dad1RHNHdrTHN1UEFhYTBicWZFemhaVUwzWUs5a1FXRk82UTFLSlZkZXd6b3NkSmVWNExnVjA4anJZdER1WnFCRDcxVUFjbUlFYXV5NjBWLUFaSE55MTlIbmNGeVludTB6UzBlYmtHUkhNVHpiNVNkV3VQNzhITXVGakQzSnVteGFqbllWNWFLYTRCVFRreWFNd1ZMQ25QTdIB3AFBVV95cUxPc3pYeUo1UWZHMDFaclVqaGdiQWt5Z2hfUUp0SDRCeHJxdnBlNGZzUm5FcnlsWk85ZEJISEpiMjFfNTR5Nks5Z01WaWJMb0FjM2I5NXJ6c0p2U3hoX2hsYVh2NHdmcVBfdGZBSi0zbkdZMVBOTHVfd1FxWTN6VThESTdfY1hKQWhEUm05TVI2UkdzbC05R0ltTzl0SFJVVjFSS013SWNRLURpYlcwRnltc2FCWDB6M0ZrN0toTEF0NkZRUG5mYldiME5WVEdRNDVVY19KRWpuSkNKVWZO?oc=5",
+    "en": "Following their first successful processor **tapeout**, Anderon and Rigetti Computing have signed a 300mm wafer manufacturing **agreement**. Anderon's specialized foundry platform will directly enable Rigetti's upcoming quantum computing developments and production needs.",
+    "zh": "在完成首次處理器設計定案後，兩家公司簽署了300毫米晶圓製造協議。Anderon的代工平台將有助於推動量子運算的生產。",
+    "v": [
+     [
+      "tapeout",
+      "n.",
+      "設計定案",
+      "The team celebrated their successful chip tapeout."
+     ],
+     [
+      "agreement",
+      "n.",
+      "協議",
+      "They signed a business agreement yesterday."
+     ]
+    ],
+    "p": [
+     [
+      "Cqlib: A High-Performance Software Stack for Quantum Computing",
+      "arXiv · 2026 · 免費全文",
+      "https://arxiv.org/abs/2611.29983v1"
+     ],
+     [
+      "Tianyan: Cloud services with quantum advantage",
+      "arXiv · 2025 · 免費全文",
+      "https://arxiv.org/abs/2512.10504v2"
+     ],
+     [
+      "Foundry-Enabled Scalable All-to-All Optical Interconnects Using Silicon Nitride Arrayed Waveguide Router Interposers and Silicon Photonic Transceivers",
+      "IEEE Journal of Selected Topics in Quantum Electronics · 2019 · 開放取用",
+      "https://iris.polito.it/bitstream/11583/2972259/2/JSTQE2910415.pdf"
+     ]
+    ],
+    "more": [
+     [
+      "Anderon's Foundry Platform Enables Rigetti's First Quantum Tapeout",
+      "Quantum Zeitgeist",
+      "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDNkU1duaUFQWko0aXZZM25wVTNBVXRNakxsVmx5RFZHR09tdE50akg5cjktdGNUUUpfbkdFV0N3UWszSjdGYXZ2eDZXYjlKRkdEVjBNSVFpNjhTMWhUZ2NMU2FQTktEZFdheDZCOWdXclNSa01CcGVWQlNKeDhQa293?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "尼康與 Deca 簽署自適應圖案化授權備忘錄",
+    "te": "Nikon and Deca Sign MOU for Adaptive Patterning License",
+    "src": "WebWire",
+    "n": 2,
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02R3cwZDJZLUQtRXhINFVBaDNSRTQxM001TGN0WVNPc1gxTTktM21mUVEtYWJsNVpqTjJsQ2I1RS01NmtZN3VWNkJkaVpuZF9MYWRKZ1lvUnVIT2FRcWxSMA?oc=5",
+    "en": "Nikon Corporation and Deca Technologies have officially signed a memorandum of understanding. This **license** **agreement** focuses on using Deca's advanced adaptive patterning technology in modern digital lithography processes.",
+    "zh": "尼康與 Deca Technologies 已正式簽署合作備忘錄。這項協議主要聚焦於在數位微影製程中使用先進的自適應圖案化技術。",
+    "v": [
+     [
+      "license",
+      "n.",
+      "授權",
+      "The company secured a license for the new software."
+     ],
+     [
+      "agreement",
+      "n.",
+      "合約",
+      "Both parties reached a formal agreement."
+     ]
+    ],
+    "p": [
+     [
+      "Model of the early development of thalamo-cortical connections and area patterning via signaling molecules",
+      "arXiv · 2004 · 免費全文",
+      "https://arxiv.org/abs/q-bio/0410002v1"
+     ],
+     [
+      "Layout Decomposition for Quadruple Patterning Lithography and Beyond",
+      "arXiv · 2014 · 免費全文",
+      "https://arxiv.org/abs/1404.0321v1"
+     ],
+     [
+      "Evolution of Maskless Digital Lithography: Game changer for Advanced Semiconductor Packaging",
+      "MR International Journal of Engineering and Technology · 2023 · 開放取用",
+      "https://mrijet.mrpublishers.com/index.php/mrijet/article/download/10-2-1/10-2-1"
+     ]
+    ],
+    "more": [
+     [
+      "Deca Technologies and Nikon Corporation Sign MOU Regarding the Use of Adaptive Patterning in Digital Lithography",
+      "The Manila Times",
+      "https://news.google.com/rss/articles/CBMimgJBVV95cUxOWXo2VFRhX2dSOHdPT2F0bGdMWThiRl9idTliMW4zN1dJZndhWUUxZlVDbi1NMWRpMWVDVHdkRnk5a2VvVVNyX3ZIUy16Ynp6Y3BLelFvODY1R1RydmVjem5GNjMzbUxiNDZLeTFNMXU3dDFtdDJrVHIxSU5DMHlsVFZmZnJGLWc2NVRMT092SUlVVEdwY0Zhb2szSnZEWlFsaGN4ZTJKa2FhUWZncGFEa3pCREc3aG44N3pXTl8xSW00V0NuLWpZTGE1eklnbGV6SFJWTnFWcGJSRE5RUElNenA3Nkp1TmJad0JhbkdCWWJ5OVp2SHJLXzFwNC13MnBGdUplMUFpTVlSVHBzUE1zc005RV91Y052TXfSAZoCQVVfeXFMTll6NlRUYV9nUjh3T09hdGxnTFk4YkZfYnU5YjFuMzdXSWZ3YVlFMWZVQ24tTTFkaTFlQ1R3ZEZ5OWtlb1VTcl92SFMtemJ6emNwS3pRbzg2NUdUcnZlY3puRjYzM21MYjQ2S3kxTTF1N3QxbXQya1RyMUlOQzB5bFRWZmZyRi1nNjVUTE9PdklJVVRHcGNGYW9rM0p2RFpRbGhjeGUySmthYVFmZ3BhRGt6QkRHN2huODd6V05fMUltNFdDbi1qWUxhNXpJZ2xlekhSVk5xVnBiUkROUVBJTXpwNzZKdU5iWndCYW5HQllieTladkhyS18xcDQtdzJwRnVKZTFBaU1ZUlRwc1BNc3NNOUVfdWNOdk13?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "印度官員表示本土AI晶片發展藍圖已清晰可見",
+    "te": "Vaishnaw Says Roadmap to India Homegrown AI Chips Is Visible",
+    "src": "theopenpress.in",
+    "n": 1,
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS21uVFNtbXdmUDMtTkwyZnhkYU9remxsemFRVXZMNmFIUGpvd3hqWEx5dkJmRDg5eTF2ZTlfT1FYdm1YRnR0MzFhZzJPejhiRzFzSEJkWUhJYU82X0hNWkIxaWZoTjAtclg2a0RqcFhBT3J0X1R0Wl8ycUJMRE9LWnAwUQ?oc=5",
+    "en": "Indian officials report that the roadmap for creating homegrown AI chips is now completely visible. By focusing on advanced AI GPUs and local manufacturing **infrastructure**, the country aims to strengthen its position in the global semiconductor **market**.",
+    "zh": "印度官員指出，發展本土AI晶片的藍圖現在已經十分清晰。透過聚焦先進AI晶片與在地製造基礎設施，該國正努力提升其在全球半導體市場的地位。",
+    "v": [
+     [
+      "infrastructure",
+      "n.",
+      "基礎設施",
+      "Good infrastructure is essential for high-tech manufacturing."
+     ],
+     [
+      "market",
+      "n.",
+      "市場",
+      "The semiconductor market is growing rapidly."
+     ]
+    ],
+    "p": [
+     [
+      "Faith in AI can narrow the futures individuals consider",
+      "arXiv · 2026 · 免費全文",
+      "https://arxiv.org/abs/2603.28944v2"
+     ],
+     [
+      "AI Exposure and the Changing Responsibilities in Job Postings",
+      "arXiv · 2026 · 免費全文",
+      "https://arxiv.org/abs/2611.09870v1"
+     ],
+     [
+      "How middle powers can weather US and Chinese AI dominance : The case for ‘sovereign AI’ strategies",
+      "OpenAlex · 2026 · 開放取用",
+      "https://chathamhouse.soutron.net/Portal/Public/en-GB/DownloadImageFile.ashx?objectId=12665&ownerType=0&ownerId=208921"
+     ]
+    ],
+    "more": []
+   }
+  ],
+  "ai": [
+   {
+    "t": "輝達、OpenAI與微軟組成聯盟以串聯AI代理",
+    "te": "Nvidia, OpenAI, and Microsoft Form Consortium to Connect AI Agents",
+    "src": "Bloomberg.com",
+    "n": 12,
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0NCZXJ1RkNxNDQtcXpVVFVqdXVSS1NXSUlXdVViX0J1X0h3VG0yUnQ2NFhwbkN4Y05rUkJRRTVOelB1MjVLQjByMmI5R0k5b3NGUzcyM192NGJtRFV3eFh2U1JJdzhYajBWZW9oejVpcUtvc1JPZmZ3OW5IZ1A4Vk1nNWpyU2UwdTk1UDlSVFVjZlc4TUkxOHFqZjBhWm9UOG5hNHlZNFZGdkJxaHNJ?oc=5",
+    "en": "Major tech companies including Nvidia, OpenAI, and Microsoft are working together in a new **consortium**. Their goal is to make different AI agents **interoperable** so they can work better across platforms. This **partnership** aims to help users connect various software tools more easily and improve overall artificial intelligence performance in the technology industry.",
+    "zh": "包括輝達、OpenAI與微軟在內的大型科技公司正攜手組成新聯盟。他們的目標是讓不同的AI代理能夠互相連通，以便在各個平台運作得更好。",
+    "v": [
+     [
+      "consortium",
+      "n.",
+      "聯盟",
+      "The companies formed a consortium to work on the new project."
+     ],
+     [
+      "interoperable",
+      "adj.",
+      "可互通的",
+      "We need software systems that are interoperable."
+     ],
+     [
+      "partnership",
+      "n.",
+      "夥伴關係",
+      "The partnership between the two firms was successful."
+     ]
+    ],
+    "p": [
+     [
+      "The Impact of Genomic Variation on Function (IGVF) Consortium",
+      "arXiv · 2023 · 免費全文",
+      "https://arxiv.org/abs/2307.13708v1"
+     ],
+     [
+      "Contributions from the Cherenkov Telescope Array (CTA) Consortium to the ICRC 2011",
+      "arXiv · 2011 · 免費全文",
+      "https://arxiv.org/abs/1111.2183v1"
+     ],
+     [
+      "Interoperable Architecture for Digital Identity Delegation for AI Agents with Blockchain Integration",
+      "instname:Universidad de los Andes · 2026 · 開放取用",
+      "https://hdl.handle.net/1992/78136"
+     ]
+    ],
+    "more": [
+     [
+      "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+      "Reuters",
+      "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5"
+     ],
+     [
+      "Nvidia, OpenAI, and Microsoft are forming a consortium to connect AI agents",
+      "Quartz",
+      "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yMXZzTXBlOE5kZjFYV1d4YTdEMkhfaF9peXFaVV9uRGEzN0VuaGlINUdhdzhUN3plTGctNkRLbU14c0RPMC1uRzBYV05JMkhyX1BHZk9QN2dES3hyUi1acnZSdExHZk1vRDlDOVRhM3lrWmda?oc=5"
+     ],
+     [
+      "Nvidia, OpenAI, Microsoft Reportedly Form New Consortium To Make AI Agents Work Better",
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdWlvM2d5M1Yzbk1FNlk4ZkR4OXBwWVpFR0RhNlFCQlNPdkl5SGQwUDVXUzJMTVVtQ3BKRF9BbzJiQkU5cmcyYXZTSDdzWm4waEl1YURabFBkbmpEeXJkYnlXbUdLdFhFdkxXakZuMTE1QjhJUDFPQl9nY1ZjcXBHcUNTUW9FcFY0NkNQTXk3MnRlRG1xQnhBZmpXZEtmZ09NZVdhZHNR?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "人工智慧與輝達恐慌情緒為交易日定下陰霾基調",
+    "te": "AI and Nvidia Jitters Set Gloomy Tone for Trading Day",
+    "src": "Reuters",
+    "n": 3,
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYlFfNGpLQ1JWV2NLSFhxMVlhQ1lJWmxiYllqNDJPdWpvUVN3b1JBYjlhQnJad0Q1VTNKa2ZrUVBuelBWdHBPQU9XOTMwUmEzWDlXS2paNGl6dHRDdXh6bl9nWkhLd2VJZmRicm5reHBLRF9vQ2xkMW5RVFJXdDdIRzJaRHliaWRkLTlvWU1ibGthNm1sNEd0bTRmZXJNdzVGSjZtbU9n?oc=5",
+    "en": "Recent **jitters** related to artificial intelligence and Nvidia have created a negative **mood** in the financial markets. Investors are feeling **uncertain** about future technology spending and stock performance. This cautious market behavior shows that people are closely watching how AI developments will impact business results.",
+    "zh": "近期與人工智慧和輝達相關的恐慌情緒，在金融市場中營造出負面氛圍。投資人對未來的科技支出與股票表現感到不確定。",
+    "v": [
+     [
+      "jitters",
+      "n.",
+      "緊張不安",
+      "Market jitters caused stock prices to drop quickly."
+     ],
+     [
+      "mood",
+      "n.",
+      "情緒",
+      "The overall market mood was quite pessimistic today."
+     ],
+     [
+      "uncertain",
+      "adj.",
+      "不確定的",
+      "The economic future remains uncertain for many businesses."
+     ]
+    ],
+    "p": [
+     [
+      "The Homogenous Properties of Automated Market Makers",
+      "arXiv · 2021 · 免費全文",
+      "https://arxiv.org/abs/2105.02782v1"
+     ],
+     [
+      "Understanding stock market instability via graph auto-encoders",
+      "arXiv · 2022 · 免費全文",
+      "https://arxiv.org/abs/2212.04974v1"
+     ],
+     [
+      "The impact of sentiment and attention measures on stock market volatility",
+      "International Journal of Forecasting · 2019 · 開放取用",
+      "https://www.sciencedirect.com/science/article/pii/S0169207019301645/pdf"
+     ]
+    ],
+    "more": [
+     [
+      "Trading Day: AI, Nvidia jitters set gloomy tone",
+      "The Lufkin Daily News",
+      "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVlJGcjQ0VUc4S3lFQmtrekdIdmxkNU5ybGhPOGhLZFAtMi0zYXNKU016eHFjRl9BYlRRZjRpMDJYdEJnRGgxNVNXZ19UT1didmZsY2pXeFN2QnliaEtsYXJIQkJFQjhGemNUM1BHT1JpUU1EWEF1MVlrLTFLYnlvYXU0Vll1eVdJNTFyN0pNSlNxUmtpYlJBeUVFclQwck1RTDlfVkV4dXJSOGtCNTZKX0lVam9XTEJoNWdSdTh4M3hYSzB5OHlZcTJrNUpBVkREUERieHQ2dThmWkplLUE?oc=5"
+     ],
+     [
+      "AI, Nvidia jitters set gloomy tone",
+      "TradingView",
+      "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcC1Yc3pYVlpNX1RhMzBPVG5zUEFyQXU2NkJGTjQtUVRqQUNBS1BlM2dmNmNieHViWjJXU0tqWHM2Q3BPREFKTEtTOXp2OHdRWGZQVWJQVWpabFlpdHBwRHVoWHkzWEhkR0VfTk1qUFR5d3gxNEtadURiNC1JVTdrV0lrN0pmbU1ibWpyczExVDFzajA5S1VWdWV6ZjJ3WjJGRElVclRB?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "開源人工智慧隨著新模型發布而蓬勃發展",
+    "te": "Open Source AI Blossoms with New Model Releases",
+    "src": "TechTarget",
+    "n": 3,
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMGJJQjV3V0N0bkJrN1pjWlVBNDVTLVJGSlByUmpXdnVQTGtpdjc3Z29RRUt3TmdqZTZISVhJMVFVODRTc084RVowOFh2TWxsQzZrT2tNZFZZcE1RaVVua2xFWnZWWGN6MnRvdmZBUVFZcjM0UUE4VUE1bm1oVlNFRVE0UkZVamZwSWZLYUplNW84X0tJcUF1bE5IdHVVLVVvWlpFbw?oc=5",
+    "en": "The open source artificial intelligence community is growing fast with fresh model **releases** from the US and China. Companies like Cohere have updated their transcription software and introduced new versions. These **advancements** give developers more choices to build **innovative** speech-to-text applications.",
+    "zh": "隨著美國與中國發布全新模型，開源人工智慧社群正在快速成長。像Cohere這樣的公司已經更新其轉錄軟體並推出新版本。",
+    "v": [
+     [
+      "releases",
+      "n.",
+      "發布",
+      "The software company announced several new releases this year."
+     ],
+     [
+      "advancements",
+      "n.",
+      "進步",
+      "Technological advancements have changed how we live."
+     ],
+     [
+      "innovative",
+      "adj.",
+      "創新的",
+      "She proposed an innovative solution to the problem."
+     ]
+    ],
+    "p": [
+     [
+      "BotHawk: An Approach for Bots Detection in Open Source Software Projects",
+      "arXiv · 2023 · 免費全文",
+      "https://arxiv.org/abs/2307.13386v1"
+     ],
+     [
+      "SpecpolFlow: a new software package for spectropolarimetry using Python",
+      "arXiv · 2025 · 免費全文",
+      "https://arxiv.org/abs/2505.18476v1"
+     ],
+     [
+      "Open source platform for Estonian speech transcription",
+      "Language Resources and Evaluation · 2024 · 開放取用",
+      "https://link.springer.com/content/pdf/10.1007/s10579-024-09777-1.pdf"
+     ]
+    ],
+    "more": [
+     [
+      "Cohere updates its open source transcription model, launches a nano version",
+      "TechCrunch",
+      "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNU55WDBrUGZIU3ViTG1SSkpqanhKaVR5OFQ4MGxJa3M4MmFVR0pnaW9xZXJ1R3pubkt4WnQ5UUtLcy1UWm1vRjhWMWNnZkxyX05ka3ZfaXdKQTBrUl9jNzV0TWRvX2xzbm9qR3hkb3ZPcWVJQk5UXy1UWUlFVEVhakJ1MWtZYll3X3IyYjZLTXhOcnR0NFdsUXdvdFFKMW5wX1NpbTNNeS1oMnVEOHc?oc=5"
+     ],
+     [
+      "Cohere Launches Transcribe 2 Speech-to-Text Model",
+      "Wisevoter",
+      "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeXozSnB1OUdpVk1NdHJNamxOaDZlekp6d0otSEN4TUhiZWxRTXVNSV9aMEhCMlNyLUNBWk93eHFGcnBsY09KYlNnLVctVHQ3MWpUTW5YeGhOZXhJckpTaFRRODA4Z1B2U0pDTFRtUnU1MW1SMjNXY3pZWVc1RFM0UVpMY0RCenpVVGc?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "科技股因輝達文件延遲與AI支出擔憂而下滑",
+    "te": "Tech Stocks Slide on Nvidia Filing Delay and AI Spending Worries",
+    "src": "marketscreener.com",
+    "n": 2,
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWUt5QnpxaDBRVC1vY1VfYk9lWFJGWUtXZV9Qc2V4c2tNanF5UXFwVktZUTcyWDFDSGVYYkZBX21PZmZqazdDQnQ4Y191UTByaTBpQmlZc1R1MzVQaTIyUENUemxyMEZwN0FIb0tWWjkwSTRHYWl0a1ZVVG1RMlpZbU83dWprV1M5V2VyVklQV1k5M3F6ZzJESHJvZW8wT0MtVHhtUE1B?oc=5",
+    "en": "Technology shares dropped because of concerns over artificial intelligence spending and news about Nvidia. Supply risks and a filing delay added more **pressure** to the market. Major companies like Dell also saw their stock values **decline** as investors worried about future **revenue** growth.",
+    "zh": "由於對人工智慧支出的疑慮以及輝達相關消息，科技股紛紛下跌。供應風險與文件延遲為市場增加了更多壓力。",
+    "v": [
+     [
+      "pressure",
+      "n.",
+      "壓力",
+      "High inflation puts extra pressure on the economy."
+     ],
+     [
+      "decline",
+      "v.",
+      "下降",
+      "Sales began to decline in the third quarter."
+     ],
+     [
+      "revenue",
+      "n.",
+      "營收",
+      "The company reported higher revenue this year."
+     ]
+    ],
+    "p": [
+     [
+      "Exploitation of material consolidation trade-offs in multi-tier complex supply networks",
+      "arXiv · 2022 · 免費全文",
+      "https://arxiv.org/abs/2210.11479v3"
+     ],
+     [
+      "Identifying the Supply Chain of AI for Trustworthiness and Risk Management in Critical Applications",
+      "arXiv · 2025 · 免費全文",
+      "https://arxiv.org/abs/2511.15763v1"
+     ],
+     [
+      "The rise of the \"smart\" supply chain: How AI and automation are revolutionizing logistics",
+      "International Journal of Science and Research Archive · 2024 · 開放取用",
+      "https://ijsra.net/sites/default/files/IJSRA-2024-1304.pdf"
+     ]
+    ],
+    "more": [
+     [
+      "Dell Stock Slides as Nvidia Filing Delay, Supply Risks Fuel AI Spending Worries",
+      "Benzinga",
+      "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdE5uYTU1VGV5Q3dTY3BmaTlSeUpsaG13QmhiS0diLUdKY19uVkp4TXhvZFpPTHVhYl9oem55UFZiVkZhYU9zaDlQTnFXMmo2UkdPMXNnYlpvMmE5bl9OdW1Idnc5Yi1pbktxT3VVcUZRQmhLeU5fUzNKdlVfUUkxTWRJazF4WDVRWHNMU1J2UkIzNkpibmI1aFN4bW5BMXBFeFZGY0YzUkF3dHZQV2xIa21CY0pTbVhCMkZSTTNoWmk2WlpNZHI1cklWbw?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "那斯達克指數下跌，因執行長爭議與AI放緩警告震撼華爾街",
+    "te": "Nasdaq Tumbles as CEO Controversy and AI Slowdown Warning Rattle Wall Street",
+    "src": "The Globe and Mail",
+    "n": 2,
+    "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPNFVUNE9BWE9LdkhseVRxVlo4MWtCSDUtbDhNR2tvczdQTFhWejNaS01uc0ljc1p0LUpqR1Z2Y2tja21iUDQwcjFyblY2am1ES1RVOGd2dEVNeTJmSERqWEFYUG8zVjR5V1JCMm83V2NoX2Q3UUFDUjhlWDBwZEJuWktDZnVaVGtIVktSOGtmdGlqN0FucE9jTTAxbmFJODN5bFdGM0t2TkVaS21VeWdMYWZXazkzdGRucDBXVFluSUN4RVBfRkJKSTQybEQ2Zm1fSXhEWDh6UF82RGViU3NpbE1wZVBOMGZ6UEJOb2o3TzhrZ1NfQzdTMVp1WlY0eDNRaDI3bk1wNWVwc3o4RVVIdDRVQ0VvSm1PcGF6ZGdHdlN4YW03cmdfWlRhVWpHRmd0QXRJ?oc=5",
+    "en": "Wall Street experienced a major **drop** as the Nasdaq index tumbled. A controversy involving Nvidia's CEO and a warning from Anthropic about slowing AI growth **frightened** investors. These events created widespread **anxiety** among traders regarding the short-term future of artificial intelligence companies.",
+    "zh": "隨著那斯達克指數暴跌，華爾街經歷了重大跌幅。輝達執行長的爭議以及Anthropic關於AI成長放緩的警告嚇壞了投資人。",
+    "v": [
+     [
+      "drop",
+      "n.",
+      "下跌",
+      "There was a sudden drop in consumer spending."
+     ],
+     [
+      "frightened",
+      "adj.",
+      "害怕的",
+      "The loud noise frightened the small children."
+     ],
+     [
+      "anxiety",
+      "n.",
+      "焦慮",
+      "Investors showed high anxiety during the market crash."
+     ]
+    ],
+    "p": [
+     [
+      "Causality between investor sentiment and the shares return on the Moroccan and Tunisian financial markets",
+      "arXiv · 2023 · 免費全文",
+      "https://arxiv.org/abs/2305.16632v1"
+     ],
+     [
+      "A time-varying study of Chinese investor sentiment, stock market liquidity and volatility: Based on deep learning BERT model and TVP-VAR model",
+      "arXiv · 2022 · 免費全文",
+      "https://arxiv.org/abs/2205.05719v2"
+     ],
+     [
+      "Geopolitical risks, market volatility, and tech firms involved in quantum computing",
+      "Journal of Business Economics and Management · 2026 · 開放取用",
+      "https://journals.vilniustech.lt/index.php/JBEM/article/download/26193/13327"
+     ]
+    ],
+    "more": [
+     [
+      "Why Anthropic Stock Was Falling Today",
+      "Nasdaq",
+      "https://news.google.com/rss/articles/CBMieEFVX3lxTE81ekt2MmgwX0Z2QVRkSkFQN2hlZ29BaC1VcjIycnJjc2F6VElwMnlma21UVC1Jajg2bllSamNIVzRHNzlBb0dNNTdZdTBLcWpXNm5VajRrOExGRTg5NGF4WWZ6WHg4T3duYVI4S1dtS2s0cnhma1JDeA?oc=5"
+     ]
+    ]
+   }
+  ]
+ }
+}
