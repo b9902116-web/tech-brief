@@ -38,6 +38,8 @@ def get(url, data=None, headers=None, tries=3):
             print(f"  ! HTTP {e.code} ({url[:90]})", file=sys.stderr)
             if e.code in (400, 401, 403, 404):
                 return None          # 重試也沒用，直接放棄
+            if e.code == 429 and "generativelanguage" in url:
+                return None          # 這個模型今天額度用完，直接換下一個模型
             time.sleep(15 * (i + 1))  # 429 / 503：伺服器忙，等久一點
         except Exception as e:
             print(f"  ! {e} ({url[:90]})", file=sys.stderr)
@@ -117,7 +119,7 @@ def pick_models():
     if os.environ.get("GEMINI_MODEL"):
         names.insert(0, os.environ["GEMINI_MODEL"])
     print("可用模型：", names[:5])
-    return names[:3] or ["gemini-flash-latest"]
+    return names[:5] or ["gemini-flash-latest"]
 
 
 def gemini(prompt):
@@ -137,12 +139,12 @@ def gemini(prompt):
 
 
 PROMPT = """You are an editor writing a morning tech brief for a Taiwanese reader learning English (TOEIC ~550).
-Category: {cat}. Below are headlines from different outlets about ONE news event in the past 24 hours.
+Category: {cat}. Below are {n} news events from the past 24 hours. Each event lists headlines from different outlets.
 Only use facts present in these headlines; do not invent numbers or details.
 
-{heads}
+{events}
 
-Return JSON with these keys:
+Return a JSON object {{"items": [...]}} with exactly {n} items, in the same order as the events. Each item has:
 "te": a clear English headline (max 14 words)
 "t": the same headline in Traditional Chinese (Taiwan usage)
 "en": an English summary of about 60-90 words, plain B1-B2 English. Wrap 3-5 useful vocabulary words in **double asterisks**.
@@ -214,19 +216,28 @@ def main():
                     seen.add(it["title"]); items.append(it)
             time.sleep(1)
         groups = [g for g in cluster(items) if g["lead"]["title"] not in used][:PER_CAT]
+        events = "\n\n".join(
+            f"Event {k+1}:\n" + "\n".join(f"- {i['title']} ({i['src']})" for i in g["items"][:8])
+            for k, g in enumerate(groups))
+        res = gemini(PROMPT.format(cat=CAT_EN[cid], n=len(groups), events=events)) if groups else None
+        if isinstance(res, dict):
+            res = res.get("items", [])
+        if not isinstance(res, list):
+            res = []
+        time.sleep(10)  # 免費額度：放慢請求速度
         arts = []
-        for g in groups:
+        for k, g in enumerate(groups):
             used.add(g["lead"]["title"])
-            heads = "\n".join(f"- {i['title']} ({i['src']})" for i in g["items"][:8])
-            s = gemini(PROMPT.format(cat=CAT_EN[cid], heads=heads))
-            time.sleep(7)  # 免費額度：放慢請求速度
-            if not s:
-                s = {"te": g["lead"]["title"], "t": g["lead"]["title"], "en": "", "zh": "（今天的 AI 摘要失敗，請看原文）", "v": [], "q": []}
+            s = res[k] if k < len(res) and isinstance(res[k], dict) else {}
+            if not s.get("en"):
+                s = {"te": g["lead"]["title"], "t": s.get("t") or g["lead"]["title"], "en": "",
+                     "zh": "（今天的 AI 摘要失敗，請看原文）", "v": [], "q": []}
+            q = s.get("q") if isinstance(s.get("q"), list) else []
             arts.append({
-                "t": s.get("t", ""), "te": s.get("te", ""), "src": g["lead"]["src"], "n": g["n"],
-                "url": g["lead"]["url"], "en": s.get("en", ""), "zh": s.get("zh", ""),
-                "v": [v for v in s.get("v", []) if isinstance(v, list) and len(v) >= 4][:6],
-                "p": papers(s.get("q", [])),
+                "t": str(s.get("t", "")), "te": str(s.get("te", "")), "src": g["lead"]["src"], "n": g["n"],
+                "url": g["lead"]["url"], "en": str(s.get("en", "")), "zh": str(s.get("zh", "")),
+                "v": [[str(x) for x in v[:4]] for v in (s.get("v") or []) if isinstance(v, list) and len(v) >= 4][:6],
+                "p": papers([str(x) for x in q]),
                 "more": [[i["title"], i["src"], i["url"]] for i in g["items"][1:4]],
             })
             print(f"  [{g['n']}] {arts[-1]['te']}")
