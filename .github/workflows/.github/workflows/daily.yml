@@ -1,1 +1,30 @@
+name: 每日科技晨報
 
+on:
+  schedule:
+    - cron: "30 22 * * *"   # 台北時間 06:30
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 抓新聞並產生摘要
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python build.py
+      - name: 存檔並發布
+        run: |
+          git config user.name "tech-brief-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "晨報 $(TZ=Asia/Taipei date +%F)"
+          git push
