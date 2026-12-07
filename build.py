@@ -10,6 +10,7 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+sys.stdout.reconfigure(line_buffering=True)  # 進度即時顯示在 GitHub 記錄裡
 DATA = ROOT / "data"
 TPE = timezone(timedelta(hours=8))
 PER_CAT = 5          # 每類幾篇
