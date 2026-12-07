@@ -3,7 +3,7 @@
 只用 Python 標準函式庫，GitHub Actions 上不用安裝任何套件。
 需要環境變數 GEMINI_API_KEY（存在 GitHub Secrets）。
 """
-import json, os, re, sys, time, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -33,9 +33,14 @@ def get(url, data=None, headers=None, tries=3):
             req = urllib.request.Request(url, data=data, headers={**UA, **(headers or {})})
             with urllib.request.urlopen(req, timeout=60) as r:
                 return r.read()
+        except urllib.error.HTTPError as e:
+            print(f"  ! HTTP {e.code} ({url[:90]})", file=sys.stderr)
+            if e.code in (400, 401, 403, 404):
+                return None          # 重試也沒用，直接放棄
+            time.sleep(15 * (i + 1))  # 429 / 503：伺服器忙，等久一點
         except Exception as e:
-            print(f"  ! {e} ({url[:80]})", file=sys.stderr)
-            time.sleep(5 * (i + 1))
+            print(f"  ! {e} ({url[:90]})", file=sys.stderr)
+            time.sleep(10 * (i + 1))
     return None
 
 
@@ -90,7 +95,28 @@ def cluster(items):
 
 
 # ---------- 3. Gemini 摘要 ----------
-MODELS = [os.environ.get("GEMINI_MODEL") or "gemini-flash-latest", "gemini-2.5-flash"]
+MODELS = []
+
+
+def pick_models():
+    """向 Gemini 問目前有哪些模型可用，挑 Flash 系列，避免模型改名或下架造成 404。"""
+    key = os.environ["GEMINI_API_KEY"]
+    raw = get("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers={"x-goog-api-key": key})
+    names = []
+    if raw:
+        for m in json.loads(raw).get("models", []):
+            n = m.get("name", "").replace("models/", "")
+            if ("generateContent" in m.get("supportedGenerationMethods", []) and "flash" in n
+                    and not any(x in n for x in ("image", "tts", "audio", "live", "thinking", "exp", "embedding"))):
+                names.append(n)
+    def score(n):
+        v = [float(x) for x in re.findall(r"(\d+(?:\.\d+)?)", n)[:1]] or [0]
+        return (n.endswith("-latest"), "preview" not in n, "lite" not in n, v[0])
+    names.sort(key=score, reverse=True)
+    if os.environ.get("GEMINI_MODEL"):
+        names.insert(0, os.environ["GEMINI_MODEL"])
+    print("可用模型：", names[:5])
+    return names[:3] or ["gemini-flash-latest"]
 
 
 def gemini(prompt):
@@ -99,7 +125,7 @@ def gemini(prompt):
                        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.3}}).encode()
     for m in MODELS:
         raw = get(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", body,
-                  {"Content-Type": "application/json", "x-goog-api-key": key}, tries=2)
+                  {"Content-Type": "application/json", "x-goog-api-key": key}, tries=3)
         if raw:
             try:
                 txt = json.loads(raw)["candidates"][0]["content"]["parts"][0]["text"]
@@ -177,6 +203,7 @@ def main():
     today = datetime.now(TPE).strftime("%Y-%m-%d")
     result = {"date": today, "generated": datetime.now(TPE).isoformat(timespec="minutes"), "cats": {}}
     used = set()
+    MODELS[:] = pick_models()
     for cid, queries in CATS.items():
         print(f"== {cid}")
         items, seen = [], set()
