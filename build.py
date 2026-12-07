@@ -1,0 +1,218 @@
+"""每日科技晨報：抓新聞 → 依熱度排序 → Gemini 摘要 → 找學術資料 → 寫出 data/*.json
+
+只用 Python 標準函式庫，GitHub Actions 上不用安裝任何套件。
+需要環境變數 GEMINI_API_KEY（存在 GitHub Secrets）。
+"""
+import json, os, re, sys, time, urllib.parse, urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT / "data"
+TPE = timezone(timedelta(hours=8))
+PER_CAT = 5          # 每類幾篇
+KEEP_DAYS = 30       # 保留幾天的紀錄
+UA = {"User-Agent": "tech-brief/1.0 (GitHub Actions)"}
+
+CATS = {
+    "semi":  ["semiconductor chip", "TSMC OR Samsung foundry OR Intel foundry", "DRAM OR NAND OR HBM memory chip"],
+    "optic": ["optical transceiver", "silicon photonics OR co-packaged optics", "optical networking data center"],
+    "equip": ["semiconductor equipment", "ASML OR \"Applied Materials\" OR \"Lam Research\" OR \"Tokyo Electron\" OR KLA", "lithography EUV"],
+    "pkg":   ["advanced packaging chip", "CoWoS OR chiplet OR \"hybrid bonding\"", "SoIC OR \"fan-out\" packaging"],
+    "ai":    ["artificial intelligence", "OpenAI OR Anthropic OR \"Google DeepMind\" OR Nvidia AI", "AI model launch"],
+}
+CAT_EN = {"semi": "semiconductors", "optic": "optical communications", "equip": "semiconductor equipment",
+          "pkg": "advanced chip packaging", "ai": "artificial intelligence"}
+
+
+def get(url, data=None, headers=None, tries=3):
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, data=data, headers={**UA, **(headers or {})})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read()
+        except Exception as e:
+            print(f"  ! {e} ({url[:80]})", file=sys.stderr)
+            time.sleep(5 * (i + 1))
+    return None
+
+
+# ---------- 1. 抓新聞 ----------
+def google_news(q):
+    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+        {"q": f"{q} when:1d", "hl": "en-US", "gl": "US", "ceid": "US:en"})
+    raw = get(url)
+    if not raw:
+        return []
+    out, cutoff = [], datetime.now(timezone.utc) - timedelta(hours=24)
+    for it in ET.fromstring(raw).iter("item"):
+        title = (it.findtext("title") or "").strip()
+        src_el = it.find("source")
+        src = (src_el.text or "").strip() if src_el is not None else ""
+        if src and title.endswith(" - " + src):
+            title = title[: -len(src) - 3]
+        try:
+            pub = parsedate_to_datetime(it.findtext("pubDate"))
+        except Exception:
+            pub = datetime.now(timezone.utc)
+        if pub < cutoff or not title:
+            continue
+        out.append({"title": title, "src": src, "url": it.findtext("link") or "", "pub": pub.isoformat()})
+    return out
+
+
+STOP = set("a an the of to in on for and or with by at from as is are be its it this that new says said will after over".split())
+
+
+def words(t):
+    return {w for w in re.findall(r"[a-z0-9]+", t.lower()) if w not in STOP and len(w) > 2}
+
+
+# ---------- 2. 合併同一事件、依報導家數排序 ----------
+def cluster(items):
+    groups = []
+    for it in items:
+        w = words(it["title"])
+        for g in groups:
+            inter = len(w & g["w"])
+            if w and inter / max(1, min(len(w), len(g["w"]))) >= 0.5 and inter >= 2:
+                g["items"].append(it); g["w"] |= w
+                break
+        else:
+            groups.append({"w": set(w), "items": [it]})
+    for g in groups:
+        g["n"] = len({i["src"] or i["url"] for i in g["items"]})
+        g["lead"] = g["items"][0]
+    groups.sort(key=lambda g: (g["n"], g["lead"]["pub"]), reverse=True)
+    return groups
+
+
+# ---------- 3. Gemini 摘要 ----------
+MODELS = [os.environ.get("GEMINI_MODEL") or "gemini-flash-latest", "gemini-2.5-flash"]
+
+
+def gemini(prompt):
+    key = os.environ["GEMINI_API_KEY"]
+    body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
+                       "generationConfig": {"responseMimeType": "application/json", "temperature": 0.3}}).encode()
+    for m in MODELS:
+        raw = get(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", body,
+                  {"Content-Type": "application/json", "x-goog-api-key": key}, tries=2)
+        if raw:
+            try:
+                txt = json.loads(raw)["candidates"][0]["content"]["parts"][0]["text"]
+                return json.loads(txt)
+            except Exception as e:
+                print(f"  ! parse {m}: {e}", file=sys.stderr)
+    return None
+
+
+PROMPT = """You are an editor writing a morning tech brief for a Taiwanese reader learning English (TOEIC ~550).
+Category: {cat}. Below are headlines from different outlets about ONE news event in the past 24 hours.
+Only use facts present in these headlines; do not invent numbers or details.
+
+{heads}
+
+Return JSON with these keys:
+"te": a clear English headline (max 14 words)
+"t": the same headline in Traditional Chinese (Taiwan usage)
+"en": an English summary of about 60-90 words, plain B1-B2 English. Wrap 3-5 useful vocabulary words in **double asterisks**.
+"zh": a Traditional Chinese summary (Taiwan usage), 2-3 sentences.
+"v": list of the starred words, each as [word, part of speech like "n."/"v."/"adj.", Traditional Chinese meaning, a short new example sentence]
+"q": 3-5 English keywords for searching related academic papers (technical terms, no company names)"""
+
+
+# ---------- 4. 免費學術資料 ----------
+def arxiv(q, n=2):
+    url = "https://export.arxiv.org/api/query?" + urllib.parse.urlencode(
+        {"search_query": "all:" + q, "start": 0, "max_results": n, "sortBy": "relevance"})
+    raw = get(url)
+    if not raw:
+        return []
+    ns = {"a": "http://www.w3.org/2005/Atom"}
+    out = []
+    for e in ET.fromstring(raw).findall("a:entry", ns):
+        t = re.sub(r"\s+", " ", e.findtext("a:title", "", ns)).strip()
+        link = e.findtext("a:id", "", ns).replace("http://", "https://")
+        year = e.findtext("a:published", "", ns)[:4]
+        if t and link:
+            out.append([t, f"arXiv · {year} · 免費全文", link])
+    return out
+
+
+def openalex(q, n=1):
+    url = "https://api.openalex.org/works?" + urllib.parse.urlencode(
+        {"search": q, "filter": "is_oa:true", "per-page": n, "sort": "relevance_score:desc"})
+    raw = get(url)
+    if not raw:
+        return []
+    out = []
+    for w in json.loads(raw).get("results", []):
+        link = (w.get("open_access") or {}).get("oa_url") or w.get("doi") or w.get("id")
+        venue = ((w.get("primary_location") or {}).get("source") or {}).get("display_name") or "OpenAlex"
+        if w.get("title") and link:
+            out.append([w["title"], f"{venue} · {w.get('publication_year', '')} · 開放取用", link])
+    return out
+
+
+def papers(keys):
+    q = " ".join(keys[:3]) if keys else ""
+    if not q:
+        return []
+    res = arxiv(q)
+    time.sleep(3)  # arXiv 要求請求之間要間隔
+    res += openalex(q)
+    seen, out = set(), []
+    for p in res:
+        k = p[0].lower()
+        if k not in seen:
+            seen.add(k); out.append(p)
+    return out[:3]
+
+
+# ---------- 主流程 ----------
+def main():
+    today = datetime.now(TPE).strftime("%Y-%m-%d")
+    result = {"date": today, "generated": datetime.now(TPE).isoformat(timespec="minutes"), "cats": {}}
+    used = set()
+    for cid, queries in CATS.items():
+        print(f"== {cid}")
+        items, seen = [], set()
+        for q in queries:
+            for it in google_news(q):
+                if it["title"] not in seen:
+                    seen.add(it["title"]); items.append(it)
+            time.sleep(1)
+        groups = [g for g in cluster(items) if g["lead"]["title"] not in used][:PER_CAT]
+        arts = []
+        for g in groups:
+            used.add(g["lead"]["title"])
+            heads = "\n".join(f"- {i['title']} ({i['src']})" for i in g["items"][:8])
+            s = gemini(PROMPT.format(cat=CAT_EN[cid], heads=heads))
+            time.sleep(7)  # 免費額度：放慢請求速度
+            if not s:
+                s = {"te": g["lead"]["title"], "t": g["lead"]["title"], "en": "", "zh": "（今天的 AI 摘要失敗，請看原文）", "v": [], "q": []}
+            arts.append({
+                "t": s.get("t", ""), "te": s.get("te", ""), "src": g["lead"]["src"], "n": g["n"],
+                "url": g["lead"]["url"], "en": s.get("en", ""), "zh": s.get("zh", ""),
+                "v": [v for v in s.get("v", []) if isinstance(v, list) and len(v) >= 4][:6],
+                "p": papers(s.get("q", [])),
+                "more": [[i["title"], i["src"], i["url"]] for i in g["items"][1:4]],
+            })
+            print(f"  [{g['n']}] {arts[-1]['te']}")
+        result["cats"][cid] = arts
+
+    DATA.mkdir(exist_ok=True)
+    (DATA / f"{today}.json").write_text(json.dumps(result, ensure_ascii=False, indent=1), "utf-8")
+    (DATA / "latest.json").write_text(json.dumps(result, ensure_ascii=False, indent=1), "utf-8")
+    days = sorted((p.stem for p in DATA.glob("20*.json")), reverse=True)
+    for old in days[KEEP_DAYS:]:
+        (DATA / f"{old}.json").unlink()
+    (DATA / "index.json").write_text(json.dumps(days[:KEEP_DAYS]), "utf-8")
+    print("done", today)
+
+
+if __name__ == "__main__":
+    main()

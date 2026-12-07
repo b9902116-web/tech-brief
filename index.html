@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日科技晨報</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 早報編輯台，冷靜、可信、一眼看到重點
+   IDEA: 一份每天早上印好的產業晨報，五個版面
+   PICTURE: 首頁五個大版塊，每塊放當日頭條
+   COLOUR and TYPE: 淡粉紙面、墨黑、藍綠與酒紅；Libre Franklin + Noto Sans TC
+   LAYOUT: 手機單欄；寬螢幕兩欄格狀，文章頁單欄閱讀 */
+:root{color-scheme:light;--bg:light-dark(#ffffff,#1c1512);--card:light-dark(#f5f5f4,#2a201b);--ink:light-dark(#1a1817,#f4ece8);--mute:light-dark(#5e5450,#b9aca6);--teal:light-dark(#0d7680,#4fc1c9);--claret:light-dark(#990f3d,#ff7aa0);--line:light-dark(#e4e4e2,#43342d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Libre Franklin","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.15;text-wrap:balance;margin:0}
+a{color:var(--teal)}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(4vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.mast{border-bottom:3px double var(--ink);padding:20px 0 14px}
+.mast h1{font-size:clamp(32px,7vw,48px);letter-spacing:-.01em}
+.meta{display:flex;flex-wrap:wrap;gap:6px 16px;color:var(--mute);font-size:14px;margin-top:6px}
+.sample{display:inline-block;font-size:13px;color:var(--claret);margin-top:6px}
+#day{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;min-height:40px}
+</style>
+<header class="wrap mast">
+  <h1>每日科技晨報</h1>
+  <div class="meta"><span id="date"></span><span>過去 24 小時 · 依報導熱度排序</span></div>
+  <div class="meta"><select id="day" hidden aria-label="選擇日期"></select></div>
+  <div class="sample">目前顯示的是範例資料，用來確認版面；正式版每天 06:30 自動更新。</div>
+</header>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;padding:20px 0 40px}
+.tile{display:block;text-align:left;width:100%;background:var(--c);color:#fff;border:0;border-radius:14px;padding:18px 18px 16px;min-height:170px;box-shadow:0 2px 0 color-mix(in srgb,var(--c) 60%,#000);transition:transform .15s}
+.tile:active{transform:scale(.98)}
+.tile .k{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.tile .k h2{font-size:26px}
+.tile .n{font-size:13px;opacity:.85;white-space:nowrap}
+.tile .en{font-size:13px;font-weight:600;opacity:.85}
+.tile .top{margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.35);font-size:17px;font-weight:600;line-height:1.4}
+.tile .src{margin-top:6px;font-size:13px;opacity:.85}
+.view{--tc:light-dark(var(--c),color-mix(in srgb,var(--c) 50%,#fff))}
+.view h2,.view .back,.view .rk,.view .blk h3,.view .cen{color:var(--tc)!important}
+.view .chip{display:inline-block;width:14px;height:14px;border-radius:4px;background:var(--c);margin-right:8px;vertical-align:2px}
+.view .vc{border-left:4px solid var(--c)}
+.view .orig{background:var(--c)}
+</style>
+<main class="wrap" id="home"><div class="grid" id="tiles"></div></main>
+
+<style>
+.view{display:none;padding:16px 0 56px}
+.back{background:none;border:0;padding:10px 0;min-height:44px;color:var(--teal);font-weight:600}
+.view h2{font-size:clamp(28px,6vw,40px);margin:4px 0 4px}
+.list{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid var(--line)}
+.list button{display:grid;grid-template-columns:2.2em 1fr;gap:4px 10px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:16px 0;min-height:44px}
+.list .rk{font-size:26px;font-weight:800;color:var(--claret);line-height:1}
+.list .t{font-weight:600;font-size:17px;line-height:1.4}
+.list .s{grid-column:2;font-size:13px;color:var(--mute)}
+.list .read .t{color:var(--mute)}
+</style>
+<section class="wrap view" id="catView"></section>
+
+<style>
+.art{max-width:680px}
+.art .ten{font-size:15px;color:var(--mute);margin:6px 0 0}
+.art .by{font-size:13px;color:var(--mute);margin:10px 0 0;display:flex;flex-wrap:wrap;gap:4px 14px}
+.blk{margin-top:26px}
+.blk h3{font-size:15px;color:var(--claret);margin-bottom:8px}
+.blk p{margin:0}
+.en-sum{font-size:17px;line-height:1.7}
+.en-sum b{background:linear-gradient(transparent 60%,color-mix(in srgb,var(--teal) 25%,transparent) 0);font-weight:600}
+.vocab{display:grid;gap:10px}
+.vc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-align:left;width:100%;min-height:44px}
+.vc .w{font-weight:800;font-size:18px}.vc .p{color:var(--mute);font-size:13px;margin-left:6px}
+.vc .m{display:none;margin-top:6px;font-size:15px}
+.vc .ex{display:block;color:var(--mute);font-size:14px;margin-top:4px;font-style:italic}
+.vc.open .m{display:block}
+.vc .hint{font-size:13px;color:var(--teal);margin-left:6px}.vc.open .hint{display:none}
+.refs{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.refs a{display:block;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.refs small{display:block;color:var(--mute)}
+.orig{display:inline-block;margin-top:10px;padding:12px 18px;border-radius:10px;background:var(--teal);color:#fff;text-decoration:none;font-weight:600}
+</style>
+<section class="wrap view" id="artView"></section>
+
+<script>
+{
+const CATS=[
+ {id:'semi',zh:'半導體',en:'Semiconductors',c:'#0d7680'},
+ {id:'optic',zh:'光通訊',en:'Optical Communications',c:'#990f3d'},
+ {id:'equip',zh:'半導體設備',en:'Semiconductor Equipment',c:'#3d6b2f'},
+ {id:'pkg',zh:'高階封裝',en:'Advanced Packaging',c:'#a3541a'},
+ {id:'ai',zh:'AI',en:'Artificial Intelligence',c:'#3b4cc0'}];
+const ax=q=>'https://arxiv.org/search/?searchtype=all&query='+encodeURIComponent(q);
+// 範例資料：正式版由 GitHub Actions 每天產生 data/今天日期.json，格式相同
+let DATA={
+ semi:[
+  {t:'晶圓代工大廠上調先進製程資本支出',te:'Foundry leader raises capex for leading-edge nodes',src:'範例來源',n:14,
+   en:'A major foundry said it will **boost** spending on 2nm capacity as AI chip **demand** stays strong. Analysts expect the move to tighten supply for **mature** nodes next year.',
+   zh:'某晶圓代工龍頭表示，因 AI 晶片需求強勁，將提高 2 奈米產能的投資。分析師預估此舉會讓明年成熟製程的供給更吃緊。',
+   v:[['boost','v.','提高、增加','The plan will boost output.'],['demand','n.','需求','Demand for GPUs is high.'],['mature','adj.','成熟的','Mature nodes are cheaper.']],
+   p:[['2nm process technology 相關論文','arXiv 搜尋',ax('2nm transistor gate-all-around')]]},
+  {t:'記憶體報價連續第三季上漲',te:'Memory prices rise for third straight quarter',src:'範例來源',n:9,
+   en:'DRAM contract prices **climbed** again as data centers **stockpile** high-bandwidth memory.',
+   zh:'因資料中心大量囤積高頻寬記憶體，DRAM 合約價再度上漲。',
+   v:[['climb','v.','攀升','Prices climbed 10%.'],['stockpile','v.','囤積','Firms stockpile chips.']],
+   p:[['High-bandwidth memory 相關論文','arXiv 搜尋',ax('high bandwidth memory HBM')]]}],
+ optic:[
+  {t:'共同封裝光學（CPO）交換器開始量產出貨',te:'Co-packaged optics switches enter volume shipment',src:'範例來源',n:11,
+   en:'Switch makers began shipping **co-packaged** optics, cutting power use per bit in AI **clusters**.',
+   zh:'交換器廠開始出貨共同封裝光學產品，降低 AI 叢集每位元傳輸的耗電。',
+   v:[['co-packaged','adj.','共同封裝的','Co-packaged optics save power.'],['cluster','n.','叢集','The AI cluster has 10,000 GPUs.']],
+   p:[['Co-packaged optics 相關論文','arXiv 搜尋',ax('co-packaged optics')]]}],
+ equip:[
+  {t:'微影設備大廠訂單優於預期',te:'Lithography toolmaker beats order expectations',src:'範例來源',n:8,
+   en:'Orders for EUV **scanners** came in above **forecasts**, driven by logic and memory customers.',
+   zh:'受邏輯與記憶體客戶帶動，EUV 曝光機訂單高於市場預期。',
+   v:[['scanner','n.','曝光機（微影設備）','Each scanner costs millions.'],['forecast','n.','預測','Sales beat the forecast.']],
+   p:[['EUV lithography 相關論文','arXiv 搜尋',ax('EUV lithography')]]}],
+ pkg:[
+  {t:'CoWoS 產能明年再擴充',te:'CoWoS capacity to expand again next year',src:'範例來源',n:10,
+   en:'Packaging **capacity** remains a **bottleneck** for AI accelerators, prompting another expansion.',
+   zh:'先進封裝產能仍是 AI 加速器的瓶頸，因此再度擴產。',
+   v:[['capacity','n.','產能','Capacity is sold out.'],['bottleneck','n.','瓶頸','Packaging is the bottleneck.']],
+   p:[['2.5D / chiplet packaging 相關論文','arXiv 搜尋',ax('chiplet 2.5D interposer packaging')]]}],
+ ai:[
+  {t:'大型模型推論成本持續下降',te:'Inference costs for large models keep falling',src:'範例來源',n:16,
+   en:'New chips and software **optimizations** are making AI answers cheaper to **deploy** at scale.',
+   zh:'新晶片與軟體最佳化，讓大規模部署 AI 的成本持續降低。',
+   v:[['optimization','n.','最佳化','Small optimizations add up.'],['deploy','v.','部署','They deploy the model worldwide.']],
+   p:[['LLM inference efficiency 相關論文','arXiv 搜尋',ax('efficient LLM inference')]]}]
+};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let read={};try{read=JSON.parse(localStorage.getItem('tb-read')||'{}')}catch(e){}
+const mark=k=>{read[k]=1;try{localStorage.setItem('tb-read',JSON.stringify(read))}catch(e){}};
+let DAY='sample';
+const fmtDate=s=>{const [y,m,dd]=s.split('-').map(Number),d=new Date(y,m-1,dd);return `${y} 年 ${m} 月 ${dd} 日 週${'日一二三四五六'[d.getDay()]}`};
+const fmt=s=>esc(s||'').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+const safe=u=>/^https?:\/\//.test(u||'')?esc(u):'';
+const rk=(id,i)=>DAY+':'+id+'-'+i;
+{const d=new Date();$('#date').textContent=fmtDate(`${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`)}
+
+function renderHome(){$('#tiles').innerHTML=CATS.map(c=>{const a=DATA[c.id]||[],t=a[0];return `<button class="tile" style="--c:${c.c}" data-go="${c.id}">
+ <div class="k"><h2>${c.zh}</h2><span class="n">${a.length} 篇</span></div>
+ <div class="en">${c.en}</div>
+ <div class="top">${t?esc(t.t):'今天沒有重大事件'}</div>
+ <div class="src">${t?`頭條 · ${t.n} 家媒體報導`:''}</div>
+</button>`}).join('')}
+
+function showCat(id){const c=CATS.find(x=>x.id===id),a=DATA[id]||[];
+ $('#catView').style.setProperty('--c',c.c);
+ $('#catView').innerHTML=`<button class="back" data-go="">← 回首頁</button><h2><span class="chip"></span>${c.zh}</h2><div class="cen" style="font-weight:600">${c.en} · 今日 ${a.length} 篇</div>
+ <ol class="list">${a.map((x,i)=>`<li><button class="${read[rk(id,i)]?'read':''}" data-go="${id}-${i}"><span class="rk">${i+1}</span><span class="t">${esc(x.t)}</span><span class="s">${esc(x.src)} · ${x.n} 家媒體報導${read[rk(id,i)]?' · 已讀':''}</span></button></li>`).join('')}</ol>`}
+
+function showArt(id,i){const c=CATS.find(x=>x.id===id),x=(DATA[id]||[])[i];if(!x)return showCat(id);mark(rk(id,i));
+ $('#artView').style.setProperty('--c',c.c);
+ $('#artView').innerHTML=`<div class="art"><button class="back" data-go="${id}">← ${c.zh}</button>
+ <h2>${esc(x.t)}</h2><p class="ten">${esc(x.te)}</p>
+ <div class="by"><span>${esc(x.src)}</span><span>${x.n} 家媒體報導</span></div>
+ <div class="blk"><h3>英文摘要</h3><p class="en-sum">${fmt(x.en)}</p></div>
+ <div class="blk"><h3>中文摘要</h3><p>${esc(x.zh)}</p></div>
+ <div class="blk"><h3>重點單字（點一下看意思）</h3><div class="vocab">${(x.v||[]).map(v=>`<button class="vc"><span class="w">${esc(v[0])}</span><span class="p">${esc(v[1])}</span><span class="hint">看意思</span><span class="m">${esc(v[2])}<span class="ex">${esc(v[3])}</span></span></button>`).join('')}</div></div>
+ <div class="blk"><h3>延伸學術資料（免費）</h3><ul class="refs">${(x.p||[]).length?'':'<li style="color:var(--mute);font-size:14px">今天這則沒有找到相關的公開論文。</li>'}${(x.p||[]).map(p=>`<li><a href="${safe(p[2])}">${esc(p[0])}<small>${esc(p[1])}</small></a></li>`).join('')}</ul></div>
+ <div class="blk"><h3>原文</h3>${safe(x.url)?`<a class="orig" href="${safe(x.url)}">閱讀原文（${esc(x.src)}）</a>`:'<p style="color:var(--mute);font-size:14px">範例資料沒有真實原文連結；正式版會連到新聞原始頁面。</p>'}
+ ${(x.more||[]).length?`<ul class="refs" style="margin-top:14px">${x.more.map(m=>`<li><a href="${safe(m[2])}">${esc(m[0])}<small>其他報導 · ${esc(m[1])}</small></a></li>`).join('')}</ul>`:''}</div></div>`}
+
+function route(){const h=location.hash.slice(1);['home','catView','artView'].forEach(v=>$('#'+v).style.display='none');
+ const m=h.match(/^([a-z]+)(?:-(\d+))?$/);
+ if(m&&CATS.some(c=>c.id===m[1])){if(m[2]!=null){showArt(m[1],+m[2]);$('#artView').style.display='block'}else{showCat(m[1]);$('#catView').style.display='block'}}
+ else $('#home').style.display='block';window.scrollTo(0,0)}
+
+document.addEventListener('click',e=>{const v=e.target.closest('.vc');if(v){v.classList.toggle('open');return}
+ const g=e.target.closest('[data-go]');if(g){const k=g.dataset.go;if(k)location.hash=k;else{try{history.pushState('',document.title,location.pathname)}catch(_){location.hash=''}}route()}});
+window.addEventListener('hashchange',route);
+
+async function loadDay(f){try{const r=await fetch('data/'+f+'.json',{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();
+ DATA=j.cats;DAY=j.date;$('#date').textContent=fmtDate(j.date);$('.sample').textContent='每天台北時間 06:30 自動更新';renderHome();route();return true}catch(e){return false}}
+$('#day').addEventListener('change',e=>{loadDay(e.target.value);history.replaceState&&location.hash&&(location.hash='')});
+renderHome();route();
+loadDay('latest').then(async ok=>{if(!ok)return;try{const r=await fetch('data/index.json',{cache:'no-store'});const days=await r.json();
+ if(days.length>1){const sel=$('#day');sel.innerHTML=days.map((d,i)=>`<option value="${esc(d)}">${i?esc(d):'今天 '+esc(d)}</option>`).join('');sel.hidden=false}}catch(e){}});
+}
+</script>
+</body>
+</html>
