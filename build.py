@@ -71,6 +71,33 @@ def google_news(q):
     return out
 
 
+# 可信度：主要媒體／產業專業媒體／官方新聞稿（以 Google News 顯示的媒體名稱比對）
+MAJOR = ["reuters", "bloomberg", "financial times", "wall street journal", "wsj", "nikkei", "associated press",
+         "ap news", "cnbc", "new york times", "the economist", "barron", "marketwatch", "bbc", "the guardian",
+         "focus taiwan", "central news agency", "taipei times", "economic daily", "經濟日報", "工商時報", "中央社"]
+TRADE = ["ee times", "eetimes", "semiconductor engineering", "ieee spectrum", "digitimes", "trendforce",
+         "tom's hardware", "anandtech", "the register", "ars technica", "the verge", "techcrunch", "wired",
+         "mit technology review", "light reading", "lightwave", "fierce", "datacenterdynamics", "data center dynamics",
+         "the information", "semianalysis", "eenews", "electronics weekly", "techinsights", "zdnet", "venturebeat"]
+OFFICIAL = ["business wire", "businesswire", "pr newswire", "prnewswire", "globenewswire", "newsroom", "investor"]
+
+
+def tier(src):
+    s = (src or "").lower()
+    if any(k in s for k in MAJOR): return 3
+    if any(k in s for k in OFFICIAL): return 2
+    if any(k in s for k in TRADE): return 2
+    return 0
+
+
+def kind(src):
+    s = (src or "").lower()
+    if any(k in s for k in MAJOR): return "主要媒體"
+    if any(k in s for k in OFFICIAL): return "官方新聞稿"
+    if any(k in s for k in TRADE): return "產業專業媒體"
+    return ""
+
+
 STOP = set("a an the of to in on for and or with by at from as is are be its it this that new says said will after over".split())
 
 
@@ -92,8 +119,10 @@ def cluster(items):
             groups.append({"w": set(w), "items": [it]})
     for g in groups:
         g["n"] = len({i["src"] or i["url"] for i in g["items"]})
-        g["lead"] = g["items"][0]
-    groups.sort(key=lambda g: (g["n"], g["lead"]["pub"]), reverse=True)
+        g["lead"] = max(g["items"], key=lambda i: tier(i["src"]))
+        g["trusted"] = sorted({i["src"] for i in g["items"] if tier(i["src"])})
+        g["score"] = g["n"] + 2 * min(len(g["trusted"]), 2)
+    groups.sort(key=lambda g: (g["score"], g["lead"]["pub"]), reverse=True)
     return groups
 
 
@@ -167,13 +196,15 @@ def arxiv(q, n=2):
         link = e.findtext("a:id", "", ns).replace("http://", "https://")
         year = e.findtext("a:published", "", ns)[:4]
         if t and link:
-            out.append([t, f"arXiv · {year} · 免費全文", link])
+            out.append([t, f"arXiv 預印本 · {year} · 尚未經過同行審查", link, "pre"])
     return out
 
 
 def openalex(q, n=1):
     url = "https://api.openalex.org/works?" + urllib.parse.urlencode(
-        {"search": q, "filter": "is_oa:true", "per-page": n, "sort": "relevance_score:desc"})
+        {"search": q, "per-page": n, "sort": "relevance_score:desc",
+         # 只要：開放取用、未撤稿、有 DOI、期刊論文或回顧文、至少被引用 5 次
+         "filter": "is_oa:true,is_retracted:false,has_doi:true,type:article|review,cited_by_count:>4"})
     raw = get(url)
     if not raw:
         return []
@@ -182,7 +213,7 @@ def openalex(q, n=1):
         link = (w.get("open_access") or {}).get("oa_url") or w.get("doi") or w.get("id")
         venue = ((w.get("primary_location") or {}).get("source") or {}).get("display_name") or "OpenAlex"
         if w.get("title") and link:
-            out.append([w["title"], f"{venue} · {w.get('publication_year', '')} · 開放取用", link])
+            out.append([w["title"], f"{venue} · {w.get('publication_year', '')} · 被引用 {w.get('cited_by_count', 0)} 次", link, "peer"])
     return out
 
 
@@ -190,9 +221,9 @@ def papers(keys):
     q = " ".join(keys[:3]) if keys else ""
     if not q:
         return []
-    res = arxiv(q)
+    res = openalex(q, 2)          # 已發表的期刊論文排前面
+    res += arxiv(q, 1)
     time.sleep(3)  # arXiv 要求請求之間要間隔
-    res += openalex(q)
     seen, out = set(), []
     for p in res:
         k = p[0].lower()
@@ -205,7 +236,7 @@ def papers(keys):
 def main():
     today = datetime.now(TPE).strftime("%Y-%m-%d")
     result = {"date": today, "generated": datetime.now(TPE).isoformat(timespec="minutes"), "cats": {}}
-    used = set()
+    used = []   # 已用過的新聞事件（關鍵字集合），避免同一事件出現在兩個類別
     MODELS[:] = pick_models()
     for cid, queries in CATS.items():
         print(f"== {cid}")
@@ -215,7 +246,11 @@ def main():
                 if it["title"] not in seen:
                     seen.add(it["title"]); items.append(it)
             time.sleep(1)
-        groups = [g for g in cluster(items) if g["lead"]["title"] not in used][:PER_CAT]
+        def seen_before(g):
+            return any(len(g["w"] & u) >= 3 and len(g["w"] & u) / max(1, min(len(g["w"]), len(u))) >= 0.5 for u in used)
+        groups = [g for g in cluster(items) if not seen_before(g)][:PER_CAT]
+        for g in groups:
+            used.append(set(g["w"]))
         events = "\n\n".join(
             f"Event {k+1}:\n" + "\n".join(f"- {i['title']} ({i['src']})" for i in g["items"][:8])
             for k, g in enumerate(groups))
@@ -227,7 +262,6 @@ def main():
         time.sleep(10)  # 免費額度：放慢請求速度
         arts = []
         for k, g in enumerate(groups):
-            used.add(g["lead"]["title"])
             s = res[k] if k < len(res) and isinstance(res[k], dict) else {}
             if not s.get("en"):
                 s = {"te": g["lead"]["title"], "t": s.get("t") or g["lead"]["title"], "en": "",
@@ -235,10 +269,11 @@ def main():
             q = s.get("q") if isinstance(s.get("q"), list) else []
             arts.append({
                 "t": str(s.get("t", "")), "te": str(s.get("te", "")), "src": g["lead"]["src"], "n": g["n"],
+                "kind": kind(g["lead"]["src"]), "trusted": g["trusted"][:4],
                 "url": g["lead"]["url"], "en": str(s.get("en", "")), "zh": str(s.get("zh", "")),
                 "v": [[str(x) for x in v[:4]] for v in (s.get("v") or []) if isinstance(v, list) and len(v) >= 4][:6],
                 "p": papers([str(x) for x in q]),
-                "more": [[i["title"], i["src"], i["url"]] for i in g["items"][1:4]],
+                "more": [[i["title"], i["src"], i["url"]] for i in g["items"] if i is not g["lead"]][:3],
             })
             print(f"  [{g['n']}] {arts[-1]['te']}")
         result["cats"][cid] = arts
