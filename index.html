@@ -31,12 +31,18 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offse
 .mast h1{font-size:clamp(32px,7vw,48px);letter-spacing:-.01em}
 .meta{display:flex;flex-wrap:wrap;gap:6px 16px;color:var(--mute);font-size:14px;margin-top:6px}
 .sample{display:inline-block;font-size:13px;color:var(--claret);margin-top:6px}
+.note{font-size:13px;color:var(--mute);margin:8px 0 0;max-width:62ch}
+.badge{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;border-radius:6px;white-space:nowrap}
+.b-ok{background:#dff3e4;color:#1d6b35}.b-mid{background:#e6eefc;color:#2a4f9a}.b-warn{background:#fdf0d5;color:#8a5a00}
+.trust{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px}
+.trust p{margin:6px 0 0;color:var(--mute)}
 #day{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;min-height:40px}
 </style>
 <header class="wrap mast">
   <h1>每日科技晨報</h1>
   <div class="meta"><span id="date"></span><span>過去 24 小時 · 依報導熱度排序</span></div>
   <div class="meta"><select id="day" hidden aria-label="選擇日期"></select></div>
+  <p class="note">標題與摘要由 AI 依新聞標題整理，可能有誤，請以原文為準。學術資料直接取自 OpenAlex 與 arXiv 資料庫，不是 AI 產生的。</p>
   <div class="sample">目前顯示的是範例資料，用來確認版面；正式版每天 06:30 自動更新。</div>
 </header>
 
@@ -150,6 +156,8 @@ const fmtDate=s=>{const [y,m,dd]=s.split('-').map(Number),d=new Date(y,m-1,dd);r
 const fmt=s=>esc(s||'').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
 const safe=u=>/^https?:\/\//.test(u||'')?esc(u):'';
 const rk=(id,i)=>DAY+':'+id+'-'+i;
+const tb=x=>x.kind==='主要媒體'?['b-ok','主要媒體']:x.kind?['b-mid',x.kind]:x.n>1?['b-mid','多家媒體報導']:['b-warn','單一來源・待查證'];
+const pb=p=>p[3]==='peer'?'<span class="badge b-ok">已發表・同行審查</span>':p[3]==='pre'?'<span class="badge b-warn">預印本・未審查</span>':'';
 {const d=new Date();$('#date').textContent=fmtDate(`${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`)}
 
 function renderHome(){$('#tiles').innerHTML=CATS.map(c=>{const a=DATA[c.id]||[],t=a[0];return `<button class="tile" style="--c:${c.c}" data-go="${c.id}">
@@ -162,17 +170,19 @@ function renderHome(){$('#tiles').innerHTML=CATS.map(c=>{const a=DATA[c.id]||[],
 function showCat(id){const c=CATS.find(x=>x.id===id),a=DATA[id]||[];
  $('#catView').style.setProperty('--c',c.c);
  $('#catView').innerHTML=`<button class="back" data-go="">← 回首頁</button><h2><span class="chip"></span>${c.zh}</h2><div class="cen" style="font-weight:600">${c.en} · 今日 ${a.length} 篇</div>
- <ol class="list">${a.map((x,i)=>`<li><button class="${read[rk(id,i)]?'read':''}" data-go="${id}-${i}"><span class="rk">${i+1}</span><span class="t">${esc(x.t)}</span><span class="s">${esc(x.src)} · ${x.n} 家媒體報導${read[rk(id,i)]?' · 已讀':''}</span></button></li>`).join('')}</ol>`}
+ <ol class="list">${a.map((x,i)=>`<li><button class="${read[rk(id,i)]?'read':''}" data-go="${id}-${i}"><span class="rk">${i+1}</span><span class="t">${esc(x.t)}</span><span class="s"><span class="badge ${tb(x)[0]}">${tb(x)[1]}</span> ${esc(x.src)} · ${x.n} 家媒體報導${read[rk(id,i)]?' · 已讀':''}</span></button></li>`).join('')}</ol>`}
 
 function showArt(id,i){const c=CATS.find(x=>x.id===id),x=(DATA[id]||[])[i];if(!x)return showCat(id);mark(rk(id,i));
  $('#artView').style.setProperty('--c',c.c);
  $('#artView').innerHTML=`<div class="art"><button class="back" data-go="${id}">← ${c.zh}</button>
  <h2>${esc(x.t)}</h2><p class="ten">${esc(x.te)}</p>
  <div class="by"><span>${esc(x.src)}</span><span>${x.n} 家媒體報導</span></div>
+ <div class="blk trust"><span class="badge ${tb(x)[0]}">${tb(x)[1]}</span> 共 ${x.n} 家媒體報導這件事
+  ${(x.trusted||[]).length?`<p>可信來源：${x.trusted.map(esc).join('、')}</p>`:'<p>這則沒有主要或專業媒體報導，請先查證原文再引用。</p>'}</div>
  <div class="blk"><h3>英文摘要</h3><p class="en-sum">${fmt(x.en)}</p></div>
  <div class="blk"><h3>中文摘要</h3><p>${esc(x.zh)}</p></div>
  <div class="blk"><h3>重點單字（點一下看意思）</h3><div class="vocab">${(x.v||[]).map(v=>`<button class="vc"><span class="w">${esc(v[0])}</span><span class="p">${esc(v[1])}</span><span class="hint">看意思</span><span class="m">${esc(v[2])}<span class="ex">${esc(v[3])}</span></span></button>`).join('')}</div></div>
- <div class="blk"><h3>延伸學術資料（免費）</h3><ul class="refs">${(x.p||[]).length?'':'<li style="color:var(--mute);font-size:14px">今天這則沒有找到相關的公開論文。</li>'}${(x.p||[]).map(p=>`<li><a href="${safe(p[2])}">${esc(p[0])}<small>${esc(p[1])}</small></a></li>`).join('')}</ul></div>
+ <div class="blk"><h3>延伸學術資料（免費，依關鍵字自動找出，與新聞未必直接相關）</h3><ul class="refs">${(x.p||[]).length?'':'<li style="color:var(--mute);font-size:14px">今天這則沒有找到相關的公開論文。</li>'}${(x.p||[]).map(p=>`<li><a href="${safe(p[2])}">${pb(p)} ${esc(p[0])}<small>${esc(p[1])}</small></a></li>`).join('')}</ul></div>
  <div class="blk"><h3>原文</h3>${safe(x.url)?`<a class="orig" href="${safe(x.url)}">閱讀原文（${esc(x.src)}）</a>`:'<p style="color:var(--mute);font-size:14px">範例資料沒有真實原文連結；正式版會連到新聞原始頁面。</p>'}
  ${(x.more||[]).length?`<ul class="refs" style="margin-top:14px">${x.more.map(m=>`<li><a href="${safe(m[2])}">${esc(m[0])}<small>其他報導 · ${esc(m[1])}</small></a></li>`).join('')}</ul>`:''}</div></div>`}
 
