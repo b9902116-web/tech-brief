@@ -1,121 +1,191 @@
 {
- "date": "2026-12-11",
- "generated": "2026-12-11T07:45+08:00",
+ "date": "2026-12-12",
+ "generated": "2026-12-12T07:31+08:00",
  "cats": {
   "semi": [
    {
-    "t": "博通受惠於AI晶片與軟體強勁表現 Q4財報超預期並調升股利",
-    "te": "Broadcom Beats Q4 Earnings and Raises Dividend Amid Strong AI Demand",
-    "src": "Barron's",
-    "n": 5,
-    "kind": "主要媒體",
-    "trusted": [
-     "Barron's"
-    ],
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeE54QTR2TjdiVzFjSWplUGxpYTlBZDBPbUhrUXM3a0JGcDNPVVNESEJLZmNTbC15UFlmYnJ3MjEtbTQ3dWhMRnlPLVNscHdRelFMMGl2NEtOZ1V5cXdCNlFaUVdqNGIwZkxsMF85bjdGMDNCVDF3bVNvSXRHYnJSS0JvZEtrZElBRWVvWA?oc=5",
-    "en": "Broadcom reported strong fourth-quarter earnings that beat market expectations, driven by solid demand for AI chips and software. Following this success, the company raised its **dividend** by 10.8%. Financial analysts at Citi also named Broadcom as one of their top five chip picks for 2027. Experts highlight that several top AI chip stocks continue to **generate** strong earnings growth exceeding 27%, showing positive **momentum** for long-term investors.",
-    "zh": "博通第四季財報受惠於AI晶片與軟體需求強勁，表現超出市場預期，並將股利調升10.8%。花旗也將其列為2027年首選的五檔晶片股之一。分析指出，多家AI晶片大廠獲利成長超過27%，展現長期投資的正面動能。",
+    "t": "福斯汽車將於德勒斯登新研發中心自主研發車用晶片",
+    "te": "Volkswagen Develops Own Automotive Chips at New Dresden Hub",
+    "src": "Automotive Logistics",
+    "n": 4,
+    "kind": "",
+    "trusted": [],
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTDlESFVFLVZqVlVJS0d3M09kZnRkZmgzNWVCQ1p3X1ZtUzdWd016bG5HZlg5WHYzVmdwZGRfUUk2SHNNa2tiR01zRXRNOXB2ejRIeGNZY09PLWdva2xHVU9aZVVrMXBDcmdlRExUR2JYMWdIZDZpNVhxbEhwcmlSaEk2aEwwZnRUWkZtVVJaaEI2d1ZpVTF5ZEh1cERNTXhxS1FEZmVhM0JtQWo5eDlLSjlLcXIyRUJoRWdzMTMyLW90ZEVRdzgxenAwVVRoZGxNVXVLRg?oc=5",
+    "en": "Volkswagen is working to develop its own automotive chips through a new project called the Lambda 51° Program. The carmaker plans to establish a semiconductor research and development **hub** in Dresden. By creating its own chips, the company wants to **strengthen** its control over the automotive **supply chain**. This move helps the automaker secure essential components directly instead of relying entirely on outside suppliers.",
+    "zh": "福斯汽車啟動「Lambda 51°」計畫，預計在德勒斯登設立半導體研發中心以自主開發車用晶片。此舉旨在強化其對汽車供應鏈的掌控能力，降低對外部供應商的依賴。",
     "v": [
      [
-      "dividend",
+      "hub",
       "n.",
-      "股利、股息",
-      "The company decided to increase its quarterly dividend after strong sales."
+      "中心、樞紐",
+      "The city became a major logistics hub for international trade."
      ],
      [
-      "generate",
+      "strengthen",
       "v.",
-      "產生、創造",
-      "The new data center projects are expected to generate substantial profits."
+      "加強、強化",
+      "The company introduced new rules to strengthen workplace safety."
      ],
      [
-      "momentum",
+      "supply chain",
       "n.",
-      "動能、氣勢",
-      "Strong investor demand provided positive momentum for semiconductor stocks."
+      "供應鏈",
+      "Global events can easily disrupt the electronics supply chain."
      ]
     ],
     "p": [
      [
-      "Unveiling Outperformance: A Portfolio Analysis of Top AI-Related Stocks against IT Indices and Robotics ETFs",
-      "Risks · 2024 · 被引用 26 次",
-      "https://www.mdpi.com/2227-9091/12/3/52/pdf?version=1710348776",
+      "The “Semiconductor Crisis” as a Result of the COVID-19 Pandemic and Impacts on the Automotive Industry and Its Supply Chains",
+      "World Electric Vehicle Journal · 2022 · 被引用 158 次",
+      "https://www.mdpi.com/2032-6653/13/10/189/pdf?version=1666691891",
       "peer"
      ],
      [
-      "AI-Powered Investment Decision Support Systems: Building Smart Data Products with Embedded Governance Controls",
-      "Journal for ReAttach Therapy and Developmental Diversities · 2023 · 被引用 10 次",
-      "https://jrtdd.com/index.php/journal/article/download/3671/2776",
+      "Counterfeit Integrated Circuits: A Rising Threat in the Global Semiconductor Supply Chain",
+      "Proceedings of the IEEE · 2014 · 被引用 649 次",
+      "https://ieeexplore.ieee.org/ielx7/5/6860340/06856206.pdf?arnumber=6856206",
       "peer"
      ],
      [
-      "Benchmarking End-To-End Performance of AI-Based Chip Placement Algorithms",
-      "arXiv 預印本 · 2024 · 尚未經過同行審查",
-      "https://arxiv.org/abs/2407.15026v2",
+      "Exploitation of material consolidation trade-offs in multi-tier complex supply networks",
+      "arXiv 預印本 · 2022 · 尚未經過同行審查",
+      "https://arxiv.org/abs/2210.11479v3",
       "pre"
      ]
     ],
     "more": [
      [
-      "Broadcom Just Raised Its Dividend 10.8%. 3 Chip Dividend Growers to Buy for 2027",
-      "24/7 Wall St.",
-      "https://news.google.com/rss/articles/CBMivwFBVV95cUxNekdmZHUxeWFuYkhGYkpXaHdNTGZjQjQwLUZlUy1ZUmw3cWFwSUtIbUhMS2JaWjFEQ1J5clVSMkh1OVZyNkpKUWFlVVZaQ1RQdVY3SDNMSFpjNGt1b054NTVCdC1GZktSQXdpYktuU2d5Ylpaa2t3MHdXOVY5alA4TFNNejRiR2JRX2lIMGp3SnQ2OWx4R0drMldpNmlaekJ0UDVhYU1NamJNMzBLRktMbXA1U0xJNGhmSG1ZeUc5cw?oc=5"
+      "Volkswagen Develops Its Own Automotive Chips With New Lambda 51° Program",
+      "Electric Cars Report",
+      "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWUNhMXlGRTZvenJkTURMR1FSYm1PcmZlZnVwSUEtNTB1SWNPZkxsY2JjSXV1MEtScHRUUmFvMWgzdDVZTW9mdlg3LVFielZ5NjJPOHpUNlJuYWd3RGVOZ0drb1hCYm5SR3V0ckVfdnR4c2Zid1VXUjUzYzBFOWVYYTA4TQ?oc=5"
      ],
      [
-      "3 AI Chip Stocks With Earnings Growth Over 27%",
-      "Yahoo Finance Australia",
-      "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MalcwS2daVWtvSmlCS2xYQlk3UDRQQU9BWi1HdmM5cUwzMEZEOEpiczNucDVmeUJJWVhwdFRSNmx2c0NNSkZOTjd6WGQ1Qkp3VTFhaUxEOXFPSU1qZ2RvMl9fMjN3STl1Z19BQUI2eWlyZnh0UU9wUGpSWVhlc2c?oc=5"
+      "Volkswagen to develop own automotive chips at Dresden hub",
+      "electronics.economictimes.indiatimes.com",
+      "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWDFraHc0ajNwNFBVZFVYMXRDRUFlOVZkQVdEQlZIMG5iMi1UYS1TWkstSEhnNHk3SFloSVFGdF92QTc4aG9fV0pEenZlbGtzSmNOV0d2Qk5EZ3I3czBWdW0yTE1CX3U1UFJQd0pNZFJ0V1JvVFVueDJSMUxiUlUxNW5iNjB5T2ExcndnR1J1eDhScUljUTd5RW1XYzloNlJtalM0blpkbGNRaVZMbGhkckNjTzlvLU41QmlFUnlFZjhhc0JpbXVkNXhOM0lyT3ZlN0HSAdcBQVVfeXFMTjdxOFo1ZDR2aUVRMlVBdzNKbmtXTVJHWjhDMnZHRmZTUlpPVHlsaDdDSUluRWxFN3dSUjhnTkpXVUpqYzdvc3dyS0R1aVgyLVcwVXFIZzV1TkxKbDJQUFJvVHE4aTNEbk85YVdyRmg5ckRRcDVjWkRSUnpCSFVOd3U1SEhXNFgtbWUzWjRfWnllUHpHVlhKbmdFWjQ4TTZDQjRTY0g4RjZXYkhhVWxRQWNOVTZjVXlraHNIS3hUdWxFSWliaXVyUUdiVllObkhVV3gtQnFOUEE?oc=5"
      ],
      [
-      "Citi names its top 5 chip picks for 2027",
-      "StreetInsider",
-      "https://news.google.com/rss/articles/CBMingFBVV95cUxNUWo0aXhycGpLWFJBNXg3Tk1xTzZaMlFialB2Y0pxRl9rek1XMHhDbFdBWTl5R3NNSjRXUVdhZWhnODNzaW51MFVkNEd6eWNFb3owVXpwY09fNjJFWXNjYklIU3B0aEI1clh6c1c0VDdVU1d6SldZMm1oYkl6YkxkY0piZEd0Y0pfNHR5TV9KVV9vVDFMTW1yTHhUNjdxZw?oc=5"
+      "Volkswagen To Set Up Semiconductor R&D Hub In Dresden: Reuters",
+      "Autocar Professional",
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX0NncTV4UUNJcEswczZzX2dZY2RuNEJ1MFJMdzdtenpUa1Y3TU9pd0QwdmJrNjJUSUYxQVlIOVZfSFI5RjIxT1VQeHh1NTRselhzeEdIRjNQWWUzWFo2Y0FNWWZCeXBzUWFfdEVaa2pzMGc1WHZVRy1nYUp3MWtyaWdzX21lRGtEUzdUX2JWVi1OSHNfeGFISDh2Y0tiUGfSAacBQVVfeXFMTzVZbTIzRnhyeUtfdk1pNVM1SDZiLXo1QzRMYVRzdEVaWUg4U3hPNEFQaHg2SzM2dkRmelIwOEVkbGtNVEVod2RsUXh2QVJ4dG9lYkU4eV9ta2V1dmxBT2xRaDBGM0VyajdxTVlDMElPZERicllTVGVJam5ucUpsT284R1FBZl96WmRiQXBXWHJXSTJ2RE4xMXMxZ2tsMl9SY3BEcHJWYWM?oc=5"
      ]
     ]
    },
    {
-    "t": "受惠AI晶片強勁需求 台積電11月營收大增逾63%創紀錄",
-    "te": "TSMC Posts Record November Revenue Surging Over 63% on AI Demand",
-    "src": "CNBC",
-    "n": 5,
+    "t": "福斯汽車計畫在德勒斯登「薩克森矽谷」設立半導體研發中心",
+    "te": "Volkswagen Plans Semiconductor R&D Hub in Dresden's Silicon Saxony",
+    "src": "Reuters",
+    "n": 2,
     "kind": "主要媒體",
     "trusted": [
-     "CNBC"
+     "Reuters"
     ],
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aUTdQb044OFFuZ25FZHVUYWhUUUR6a0Z2NUhnV2Q1ZWpxQmM0cHJQbEVya1BiN1VFQTZwVGEycGJWN3RsQWtJNEdEekpzdEMyUE8yT1MxUk9WY29EeVZwR3JsRzZzd3lIdGVMbDYwenXSAXZBVV95cUxNSUhydXlMTFlreXNKM3JaaXlTZ1V4dE91dGJkQXMydXFkVUVic19TYVpzbXd4VDRRRGZqWFZNR19oX0kxYnVsYk44LU9lbDNPNkZFTms3QUcwdWp5MDQyZUxwY3BlSzJ0R0NlVXlnY1R5MU5uWGVn?oc=5",
-    "en": "Taiwan chipmaker TSMC achieved a record-breaking performance in November. Driven by **relentless** demand for artificial intelligence chips, the company's monthly revenue surged by about 63.5% to reach 16.99 billion US dollars. Market reports indicate that the ongoing AI **boom** continues to boost chip orders worldwide. This impressive growth demonstrates TSMC's strong **market position** as advanced technology customers aggressively purchase chips for data centers and machine learning applications.",
-    "zh": "受惠於AI晶片持續強勁的需求，台積電11月營收暴增約63.5%至169.9億美元，創下歷史新高。全球AI熱潮持續推動先進製程晶片訂單大增。這項營收表現再次突顯台積電在資料中心與機器學習領域的穩固市場地位。",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORENrNXRnSFIxMjIwaWk3S3lGWUlRdUJtZEVVLTljTDZzMFhjb3FudS1Yb2NsZlJYRTdDbm12SktnNEpMQWN2VjdLTDFQTUkxTUNJM0gzdnZGT3lZbHF1YWprR1F1QUo5QnNxVUt3ZC15elpDNGtGNTd2WVdRRWt4NTJaZ3d0amRwRW85aW9UQlV2bGtQM0xCRDFrN1JPZUtfNzBUUWpnX09XeENkb3ktUHl2SQ?oc=5",
+    "en": "Volkswagen plans to set up a new semiconductor research and development hub in Dresden's famous Silicon Saxony **region**. The automaker **intends** to develop its own automotive chips at this location. By establishing a dedicated **facility** in this technology area, the company aims to support its future vehicle designs. Working directly on automotive semiconductors will help the carmaker **expand** its technical capabilities in Europe.",
+    "zh": "福斯汽車計畫在德勒斯登著名的「薩克森矽谷」設立半導體研發中心，自行開發車用晶片。藉由在該區域建立專門設施，該車廠期望能進一步拓展其在歐洲的晶片技術與研發實力。",
     "v": [
      [
-      "relentless",
-      "adj.",
-      "持續不斷的、不減弱的",
-      "The tech industry experienced relentless demand for advanced processors."
+      "region",
+      "n.",
+      "地區、區域",
+      "Many technology firms have set up offices in this region."
      ],
      [
-      "boom",
-      "n.",
-      "繁榮、暴增",
-      "The rapid AI boom has created massive opportunities for foundries."
+      "intend",
+      "v.",
+      "打算、企圖",
+      "The firm intends to release its new product next month."
      ],
      [
-      "market position",
+      "facility",
       "n.",
-      "市場地位",
-      "Leading manufacturing efficiency helped secure the firm's market position."
+      "設施、場所",
+      "The company built a modern testing facility near the factory."
+     ],
+     [
+      "expand",
+      "v.",
+      "擴展、擴大",
+      "The automaker wants to expand its presence in foreign markets."
      ]
     ],
     "p": [
      [
-      "Wide-bandgap semiconductors and power electronics as pathways to carbon neutrality",
-      "Nature Reviews Electrical Engineering · 2025 · 被引用 154 次",
-      "https://vtechworks.lib.vt.edu/bitstreams/e39e016a-b51c-4a5f-b974-7109ccf1ab81/download",
+      "The Identification of Emerging Technologies of Automotive Semiconductor",
+      "KSII Transactions on Internet and Information Systems · 2023 · 被引用 9 次",
+      "https://itiis.org/digital-library/manuscript/file/38408/TIIS Vol 17, No 2-21.pdf",
       "peer"
      ],
      [
-      "resurgence of industrial policies in the age of advanced manufacturing: an international comparison of industrial policy documents",
-      "Revista Brasileira de Inovação · 2020 · 被引用 23 次",
-      "https://periodicos.sbu.unicamp.br/ojs/index.php/rbi/article/download/8658753/25787",
+      "The “Semiconductor Crisis” as a Result of the COVID-19 Pandemic and Impacts on the Automotive Industry and Its Supply Chains",
+      "World Electric Vehicle Journal · 2022 · 被引用 158 次",
+      "https://www.mdpi.com/2032-6653/13/10/189/pdf?version=1666691891",
+      "peer"
+     ],
+     [
+      "Back to the Future: Rethinking EDA Infrastructure for Agentic Systems in Chip Design Verification",
+      "arXiv 預印本 · 2026 · 尚未經過同行審查",
+      "https://arxiv.org/abs/2610.06790v2",
+      "pre"
+     ]
+    ],
+    "more": [
+     [
+      "Volkswagen plans semiconductor R&D hub in Dresden’s Silicon Saxony",
+      "Crypto Briefing",
+      "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYkQwdFpVVl9pdkxHb0RyVDhtVExXc2JsTXVtUWZWZVdOVWJma0hwNUN4ZDVSS0dJeFFtLWZhWHA4OEE4YVc5OE1LZnFXZGJVR04ySGZLSndCR1dxQ2wtblpzMFVCMndGTjlXclRnMUVXbXN1R1Rndy1kcVZEaC1KZjdOZ3pJdw?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "全球晶片價格再度上漲，人工智慧重塑半導體定價體系",
+    "te": "Global Chip Price Hikes Resurge as AI Changes Industry Pricing",
+    "src": "Semiconductor Engineering",
+    "n": 2,
+    "kind": "產業專業媒體",
+    "trusted": [
+     "Semiconductor Engineering"
+    ],
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tejhNUERVQ2J5Sko2TkUxZXZDUk5xVk5MaG5wMUpXSnB0WF8yVDd5NlBaZEpCTmhHQmkzV2NPVG1DUTA0bmhycTJmWDFTZnhIdHdiZnltMjFyMTYtY3ZuZGZCMzhVSVM5MXFoOGVn?oc=5",
+    "en": "Global chip price hikes are starting to **resurge** across the tech sector. Analysts report that artificial intelligence is actively **rewriting** the semiconductor industry's traditional pricing system. Rising **demand** for advanced chips used in AI applications is driving costs higher worldwide. This major shift shows how modern AI technology has become a powerful **factor** that influences global semiconductor pricing and market dynamics.",
+    "zh": "全球晶片價格再度出現上漲趨勢，人工智慧正在重塑半導體產業的定價機制。對 AI 晶片的需求推升了整體成本，顯示人工智慧已成為主導半導體市場價格變化的關鍵因素。",
+    "v": [
+     [
+      "resurge",
+      "v.",
+      "復甦、再次興起",
+      "Inflation fears resurge after energy prices increase suddenly."
+     ],
+     [
+      "rewrite",
+      "v.",
+      "重寫、改寫",
+      "New technologies continue to rewrite everyday business practices."
+     ],
+     [
+      "demand",
+      "n.",
+      "需求",
+      "High demand for mobile phones pushed manufacturing costs up."
+     ],
+     [
+      "factor",
+      "n.",
+      "因素、要素",
+      "Production speed was an important factor in their decision."
+     ]
+    ],
+    "p": [
+     [
+      "Application of Artificial Intelligence in Automation of Supply Chain Management",
+      "Journal of Strategic Innovation and Sustainability · 2019 · 被引用 528 次",
+      "https://articlegateway.com/index.php/JSIS/article/download/2105/1999",
+      "peer"
+     ],
+     [
+      "A review of artificial intelligence applications in manufacturing operations",
+      "Journal of Advanced Manufacturing and Processing · 2023 · 被引用 417 次",
+      "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/amp2.10159",
       "peer"
      ],
      [
@@ -127,59 +197,51 @@
     ],
     "more": [
      [
-      "TSMC's November Sales Surge on Relentless AI Chip Demand",
-      "The Tech Buzz",
-      "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc2dpNUsySlJBUlpFOEd1OXU5MXhVV2JvLXNNNTBtSzBYZTZuWU1Fc2ZFcmE1d0Z0OWlYOXVsREx5OG9PcjJIdUJjR2VxZDFuSlplYV9MOC0zZHhRZFFGZU9JN0p6bDJxdVR4a3g0d2hvaldoRF9CTFZXbWpSdFFBblBNZjZmbkNhc2owM0NsTWlOMUE?oc=5"
-     ],
-     [
-      "TSMC Revenue Surges 64% as AI Chip Demand Remains Strong",
-      "Dawan Africa",
-      "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVHo1LUdlTVdYYXBrWnJXYlBoRVlmUElzdDI5SHNENnlXdzEwajl2SHJMeTU4ZjRIUl9raTl3eFFFdWVEcl8tT2RWR2hZWmZ0aGZjUUNDUkt4UHZfamJqbW5sd055NDJ1bEsxZ1JzQzd4N01lMnVRRGNfbWV5Z3FaNFVvdlh0amRuMmg1MXVXQldmcW8zWEJ3?oc=5"
-     ],
-     [
-      "Taiwan chipmaker TSMC's November revenue surges 63.5% to USD 16.99 billion",
-      "ANI News",
-      "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdkd5OERYRmtZbmpyQVFuY2U4NkJQYlVhRjlsUWI3QTJtcXlNX2JLeVc4MUYyaHZUampWdUctbGxNYkxUazJQS24yU1NWNE5xMDZONHZmYU1aNEp0dGlsTmtEbEtPZDlSOW5HSEZGUV8yOVptMlpDS1c4aUhOT21Tb1hRdUtTQ2VTVmY2UEZ4M0dmdFo4a0Z2a1NuNDZNdWZNZl9nQjl4Ty1Kdlo4M0p6OUlOSFVod3VhVmFBZmtqc9IBxgFBVV95cUxQQXlxNGFzQ1VxNHpaN1pVeDQ0Rndnb2txT2RSQnFQam43ZUdxcldGN3NWdTJFNEtsWmNnc3ZNTDNicWpKQWpYejJVMExhX3F2bVp6eEdWd192SFRrMW1nTk15Ri01THVsRW8tZzhKa3dDSzBhMHRVTDd5Y3ZvaFBmbEZXSkVpVzRNTlJIZDNXNXRYZmJuTFoxMmdrUTNtVzZUOVBDRmozajJ5WVBjUGpOZnVCdFNmZExGNm9Nelp2X0ZpRFlRTUE?oc=5"
+      "Global Chip Price Hikes Resurge: AI is Rewriting the Semiconductor Industry Pricing System",
+      "36Kr",
+      "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fWVdYbGQ5TXQzTmtyTEJHVmdiVTN6RHgxSTVXcXRJcDBFMmQwMUVYR2NEVUNNWUZ5REFkR29yczFpV1BtUXpqUmt2SFhEckZibUhJ?oc=5"
      ]
     ]
    },
    {
-    "t": "台積電擴大晶圓代工領先優勢 中芯國際拉近與三星差距",
-    "te": "TSMC Widens Foundry Lead as SMIC Closes Gap on Samsung",
-    "src": "Semiecosystem",
-    "n": 4,
-    "kind": "",
-    "trusted": [],
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZcExnQkVQZlhGclhZdTBnZU9Yd0dURzBIS2NaY2U0aENlVW83eFdkWUxBck1WbUtmVTJMWVNRTzVTb2dGSGJpSy1KNkU0bDhIdWNLZk9VcXBDZWNGdHFpay1PNkpEdUpxbi05Z0VYVFktSFM0cmdYMDMzUGd6SHc?oc=5",
-    "en": "Recent foundry reports show that TSMC has widened its lead in the global market, with reports citing a 74% share in Q3 2026. Meanwhile, Samsung saw its market share slip even though its overall revenue grew. At the same time, Chinese chipmaker SMIC is gaining ground and closing the **gap** on Samsung. These shifts **reflect** increasing **competition** among major contract chipmakers as companies compete for global fabrication orders.",
-    "zh": "最新晶圓代工數據顯示，台積電進一步擴大領先優勢，報導指出其市占率達到74%。三星儘管營收有所成長，但代工市占率卻出現下滑。與此同時，中芯國際正加速追趕並拉近與三星的差距，反映出全球代工市場競爭日趨激烈。",
+    "t": "美國對中國晶片設備之管制恐延長記憶體短缺情況",
+    "te": "US Chip Tool Curbs on China Could Prolong Memory Shortages",
+    "src": "digitimes",
+    "n": 2,
+    "kind": "產業專業媒體",
+    "trusted": [
+     "digitimes"
+    ],
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWRPbmpySVlBc1N6SWEtb0FQS2hQSEZNWVFfaVNlQ29OdlRYMDRFWFRMc0N5OGE3eVFTVnlKQ1VULUZjcnJVLTJJSU83Yy1VWktQWHNCcU9HRk8tOTUyTVoxN2FXUV9MelR4Tjc2bk1mb2pmVW1BeXBFZDgwNC1DMVZYdV9wandlek5XSFI1SWNIZXdpakFNTEhXU3BFVG11a2d1NlJ2VHJRZEt4LTc2Y0liOA?oc=5",
+    "en": "Recent **curbs** imposed by the United States on chipmaking tools exported to China could **prolong** existing memory shortages. Financial analysts from KB Securities **warn** that restrictions targeting Chinese chipmakers may limit overall production capacity. Because these trade barriers **restrict** essential manufacturing equipment, the global memory market might take much longer to recover and stabilize its component supplies.",
+    "zh": "根據券商分析，美國對中國實施的晶片製造設備出口管制，可能導致記憶體短缺現象進一步延長。這些限制削弱了產能供給，使全球記憶體市場需要更多時間才能恢復供需穩定。",
     "v": [
      [
-      "gap",
+      "curb",
       "n.",
-      "差距、隔閡",
-      "Innovative manufacturing techniques helped the firm narrow the gap with competitors."
+      "限制、約束",
+      "New government curbs aim to reduce unnecessary energy waste."
      ],
      [
-      "reflect",
+      "prolong",
       "v.",
-      "反映、顯示",
-      "Quarterly earnings reflect current shifts in customer purchasing behavior."
+      "延長、拉長",
+      "Supply delays may prolong the completion of the project."
      ],
      [
-      "competition",
-      "n.",
-      "競爭",
-      "Intense competition among foundries pushes firms to develop better technology."
+      "warn",
+      "v.",
+      "警告、提醒",
+      "Experts warn that winter storms could cause power outages."
+     ],
+     [
+      "restrict",
+      "v.",
+      "限制、約束",
+      "Tighter export rules restrict the sale of advanced machinery."
      ]
     ],
     "p": [
-     [
-      "Offshoring in the Semiconductor Industry: A Historical Perspective",
-      "Brookings Trade Forum · 2005 · 被引用 115 次",
-      "https://muse.jhu.edu/article/194674/pdf",
-      "peer"
-     ],
      [
       "Semiconductors and Modern Industrial Policy",
       "The Journal of Economic Perspectives · 2024 · 被引用 61 次",
@@ -187,861 +249,9 @@
       "peer"
      ],
      [
-      "Spatial Foundry: A Multimodal Dataset for Spatial Intelligence",
-      "arXiv 預印本 · 2026 · 尚未經過同行審查",
-      "https://arxiv.org/abs/2611.17318v1",
-      "pre"
-     ]
-    ],
-    "more": [
-     [
-      "TSMC Widens Foundry Lead as Samsung Slips Amid SMIC Closing In",
-      "Businesskorea",
-      "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Sd00yVE9fTXpoZ0poMUIyak91TWV6eklGMWNPa0FVc1Z3Qmc1ejlINHJ5Y3hMTzJQTG85a2xqcDZ2MXNUdFdVRExhTXUtbVdBUjVUa2dDbFhycW9sTEhPTUxQQ3hkOGk0RjNreHlqVDkycGpE?oc=5"
-     ],
-     [
-      "Samsung's foundry share slips as SMIC closes gap despite revenue growth",
-      "Chosunbiz",
-      "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WLW10UFVuTmU0RW15UDZHQXhkZkpSNHZxZElmN2NZdlUtOFpYTDhsMkNpSHFTUjFEMGtxbnR4em9LY051eWxlMHgzcW1yQ0NGUVl6MFFyZkpONEQ1dlJ5Mkl3QUFUOHFmaGp1QXVqUU80ckVDR29oaTRB0gGOAUFVX3lxTE5jRUM5MVI1RWItRmVpcWV1b2NBbnV3NTdxMUZYNTVmcDdQYjRyc3huWldRQXdiSzBia203R1ppNGtnMWZHT2dGNDQ1R0dhOVI5cndya3MtWjlTZGxUR1ppMDIyT1ppNlNmT2VqVVpsQ0lwNVdYcGZiQTQyR0pub0EtZlliU3JuZEF3dzdFY1E?oc=5"
-     ],
-     [
-      "TSMC Foundry Share in Q3 2026: 74% Reported",
-      "NeoTeo",
-      "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWmZMUmZ1VldPbDkxTTVEOHdqRy1jR1VnbXc3anN4R3ZiYTAwRjRod2dpT3dxZDc0SU1KU09zQlZ6NENxcnQxNTlYd0U0UWJHV2xTeGVUNV9mdFpESXhUdjBQMTlhOXpqbnJING1WaDV5YktYYnQ5VFpRWWw3bVFmYg?oc=5"
-     ]
-    ]
-   },
-   {
-    "t": "Cyient與CG Semi攜手合作 於印度推展晶片測試業務",
-    "te": "Cyient Semiconductors and CG Semi Partner for Chip Testing in India",
-    "src": "EE Times India",
-    "n": 1,
-    "kind": "產業專業媒體",
-    "trusted": [
-     "EE Times India"
-    ],
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVjhJaVZIbVd1bS1KaVI4SXlOU0d1aVRwWE9vb040N29fNDZHU0xDaEVaUnltaktnaEZEcXkyNWpPOU1JWUJlWF9ZVjBCRDJTRnkzVzl0VkZNUnR2M3N2Qm9UNXcxLTRoZkFwQ015cWlCbDZ5T2xydGNNYmktYlUxdmVNeU1GRVFsVDlRQUJETl9qaHNoU3ZJMg?oc=5",
-    "en": "Cyient Semiconductors has formed a new **partnership** with CG Semi to establish chip testing operations in India. Under this agreement, both companies will **collaborate** to support the growing local semiconductor ecosystem. Chip testing is an **essential** step in semiconductor manufacturing that ensures devices work correctly before shipping. This joint effort marks another important step toward expanding chip packaging and testing capabilities in the Indian market.",
-    "zh": "Cyient Semiconductors與CG Semi展開合作，共同在印度推動晶片測試業務。兩家公司將攜手合作，支持當地持續成長的半導體產業生態系。晶片測試是半導體出貨前確保功能正常的關鍵環節，該合作有助於擴展印度的封測實力。",
-    "v": [
-     [
-      "partnership",
-      "n.",
-      "合夥關係、合作夥伴關係",
-      "The two engineering companies formed a partnership to build new facilities."
-     ],
-     [
-      "collaborate",
-      "v.",
-      "合作、協作",
-      "Engineers collaborate closely with software developers to verify chip designs."
-     ],
-     [
-      "essential",
-      "adj.",
-      "必不可少的、關鍵的",
-      "Accurate electrical testing is essential to prevent defective chips from reaching buyers."
-     ]
-    ],
-    "p": [
-     [
-      "Novel Materials and Processes for Miniaturization in Semiconductor Packaging",
-      "Journal of Artificial Intelligence General science (JAIGS) · 2024 · 被引用 5 次",
-      "https://ojs.boulibrary.com/index.php/JAIGS/article/download/112/80",
-      "peer"
-     ],
-     [
-      "Roadmap on atomic-scale semiconductor devices",
-      "Nano Futures · 2025 · 被引用 36 次",
-      "https://doi.org/10.1088/2399-1984/ada901",
-      "peer"
-     ],
-     [
-      "Integrating Inspection and Test Processes Based on Context-Specific Assumptions",
-      "arXiv 預印本 · 2013 · 尚未經過同行審查",
-      "https://arxiv.org/abs/1311.3798v1",
-      "pre"
-     ]
-    ],
-    "more": []
-   },
-   {
-    "t": "SK海力士重組後段封測網路 布局韓美HBM與東南亞一般記憶體",
-    "te": "SK Hynix Reshapes Back-End Network Across Korea, the US, and Southeast Asia",
-    "src": "Seoul Economic Daily",
-    "n": 1,
-    "kind": "主要媒體",
-    "trusted": [
-     "Seoul Economic Daily"
-    ],
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3J0bzZvWk1qY3JmM0RJblNyZTZDTF9nc19MaE43dnUzYjV5NFNoQVZDeDlWWVNGdlhVSjRFbU5FS0d0ZllLZUFuVTE1T2JHZFFlY3NFenktTnJjNVFJX2ZxM240U3hpOFBobEFCUzlqYnZ0Vjd1cXRsOUxIVnhRMFVmb0MzZ1doQnhQUkxRc2tuZjNQdEJfVnpidl8xWmZTRWc?oc=5",
-    "en": "Memory giant SK hynix is actively reshaping its global back-end network. According to reports, the chipmaker plans to focus its high-bandwidth memory (HBM) operations in South Korea and the United States. Meanwhile, the company is **allocating** standard commodity memory production to Southeast Asia. This strategic **realignment** helps optimize **supply chain** efficiency and meets distinct regional market needs for both cutting-edge AI memory and standard consumer electronics.",
-    "zh": "記憶體大廠SK海力士正積極重組其全球後段封測網路。根據報導，該公司計劃將高頻寬記憶體（HBM）業務集中在南韓與美國，並將一般標準型記憶體分配至東南亞生產。此項策略性調整旨在最佳化供應鏈效率，滿足高階AI與消費性市場的不同需求。",
-    "v": [
-     [
-      "allocate",
-      "v.",
-      "分配、分派",
-      "Management decided to allocate additional manufacturing lines to high-demand chips."
-     ],
-     [
-      "realignment",
-      "n.",
-      "重組、重新調整",
-      "The strategic realignment helped the company lower international production costs."
-     ],
-     [
-      "supply chain",
-      "n.",
-      "供應鏈",
-      "Maintaining a stable supply chain is critical for worldwide electronics production."
-     ]
-    ],
-    "p": [
-     [
-      "Thermal Issues Related to Hybrid Bonding of 3D-Stacked High Bandwidth Memory: A Comprehensive Review",
-      "Electronics · 2025 · 被引用 60 次",
-      "https://www.mdpi.com/2079-9292/14/13/2682/pdf?version=1751459879",
-      "peer"
-     ],
-     [
-      "Overview of emerging nonvolatile memory technologies",
-      "Nanoscale Research Letters · 2014 · 被引用 1024 次",
-      "https://nanoscalereslett.springeropen.com/counter/pdf/10.1186/1556-276X-9-526",
-      "peer"
-     ],
-     [
-      "Exploitation of material consolidation trade-offs in multi-tier complex supply networks",
-      "arXiv 預印本 · 2022 · 尚未經過同行審查",
-      "https://arxiv.org/abs/2210.11479v3",
-      "pre"
-     ]
-    ],
-    "more": []
-   }
-  ],
-  "optic": [
-   {
-    "t": "Lucidean獲得4400萬美元A輪融資以推進光互連技術",
-    "te": "Lucidean Raises $44 Million Series A to Advance Optical Interconnects",
-    "src": "Business Wire",
-    "n": 3,
-    "kind": "官方新聞稿",
-    "trusted": [
-     "Business Wire"
-    ],
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbGVFODV4NloyVlNadFFxNVNnWEE5ZEFxUl9BSWd0WXFSeTdYVk1QaWw0c3h1V3pxWVFYT3NoWFlraU1FWFBRS0ZoQWtpb0ZuNzJZNVZ6dFNfcm5QVTBxb2pEX3huUklDMmpTRVFpWjY2eGZnUjRfYTJrbk9FWEh3TXVwU2ZESk1UUno3SWt1MVRfMEEzaGlkT1BRc0JzamMzc3ZsLTlMYURSRnNJRXFCcmJrRms5U2Rna2ZzUC1PYnNXbG5YdjVwb002aWgwMmtOUlczTA?oc=5",
-    "en": "Lucidean has successfully secured $44 million in Series A funding. The company wants to break the **bottleneck** inside artificial intelligence data centers. By using advanced optical interconnects, they plan to **commercialize** new technology that helps data move faster. This investment will significantly **advance** their research and development efforts for modern AI infrastructure.",
-    "zh": "Lucidean成功獲得4400萬美元的A輪融資。該公司旨在打破人工智慧資料中心的資料瓶頸，透過先進的光互連技術推動商業化進程。",
-    "v": [
-     [
-      "bottleneck",
-      "n.",
-      "瓶頸",
-      "Traffic is a major bottleneck during rush hour."
-     ],
-     [
-      "commercialize",
-      "v.",
-      "商業化",
-      "The firm plans to commercialize the new software next year."
-     ],
-     [
-      "advance",
-      "v.",
-      "推進",
-      "We need to advance our technology to stay competitive."
-     ]
-    ],
-    "p": [
-     [
-      "Meta‐optics for spatial optical analog computing",
-      "Nanophotonics · 2018 · 被引用 172 次",
-      "https://www.degruyter.com/document/doi/10.1515/nanoph-2020-0285/pdf",
-      "peer"
-     ],
-     [
-      "200 Gbps/Lane IM/DD Technologies for Short Reach Optical Interconnects",
-      "Journal of Lightwave Technology · 2019 · 被引用 243 次",
-      "https://research.chalmers.se/publication/515212/file/515212_Fulltext.pdf",
-      "peer"
-     ],
-     [
-      "Observation of the rare $B^0_s\\toμ^+μ^-$ decay from the combined analysis of CMS and LHCb data",
-      "arXiv 預印本 · 2014 · 尚未經過同行審查",
-      "https://arxiv.org/abs/1411.4413v2",
-      "pre"
-     ]
-    ],
-    "more": [
-     [
-      "Lucidean Raises $44 Million Series A To Advance Optical Interconnects For AI Data Centers",
-      "Pulse 2.0",
-      "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSHJESlM2b3FWUVd6ZUNxSGlSMFQ3VjNlM3MyYjJEMUtPNkNJNlJkYUNQRGd4cWxmR3FMNzFLS2g5RE9yTkNha3lCLW9sM05jWGl2eHo2S3ZtR18tRDd0OFdGZjRYLXV3c2FNdWRNc2R3U1ctNFJoT1djdVFZS2lfT1daeDdKZHlwWkdORmJLYlVvaS1abHpWaWl0MUk1c3JPYVVjeWhTNG5ZQ0Fm?oc=5"
-     ],
-     [
-      "Lucidean Raises $44M Series A to Commercialize AI Data Center Optics",
-      "Unite.AI",
-      "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT2dDUTB0c1IwaEhhcU9JczN0dV9acFJsc0FLY09lZGluYXo3eHl5b0ZMdk1Gd1BJYldZMWFvWDZpMHA0U1lHYWpYMFRCYVJFVF9vQkNGaWJ6S0pWUDhWNWpCeDhqakdrMTF6NEFZRG1sV0taQUtGdmk5MnlrTlNUQ01aODBiQXU0Zk5KMDlJc2tOVUE?oc=5"
-     ]
-    ]
-   },
-   {
-    "t": "探索光纖在實體人工智慧中的角色",
-    "te": "Exploring the Role of Fiber Optics in Physical AI",
-    "src": "Lightwave Online",
-    "n": 1,
-    "kind": "產業專業媒體",
-    "trusted": [
-     "Lightwave Online"
-    ],
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYUVTc3dkeEc1YUZZeERxNlJtV0xzVDc4M0Z1endwSVdha1p0ZjlWMWdRMWhLZVZ0bS1Wa0J3MXRrNnlWMjc2X2oydGd6aGxVczk5d2ZMaW53WVY1VmlLRHZUemZPbGZnQU51d1kzWEh3cUxkWTVaaWxyM3E5MHlLZHRkSmRhbktFXzBtS1lOMA?oc=5",
-    "en": "New industry discussions highlight how fiber optics are deeply woven into physical artificial intelligence. As physical AI systems grow, they require high-speed communication networks to process massive amounts of information. Fiber technology provides the **essential** bandwidth and reliability required for these complex setups. Industry experts continue to **analyze** how optical networks can support next-generation physical AI applications.",
-    "zh": "最新的產業討論強調了光纖如何緊密織入實體人工智慧中。隨著實體AI系統的成長，它們需要高速通訊網路來處理大量資訊。",
-    "v": [
-     [
-      "essential",
-      "adj.",
-      "必要的",
-      "Water is essential for all living things."
-     ],
-     [
-      "analyze",
-      "v.",
-      "分析",
-      "The scientist will analyze the data from the experiment."
-     ]
-    ],
-    "p": [
-     [
-      "Artificial intelligence (AI) methods in optical networks: A comprehensive survey",
-      "Optical Switching and Networking · 2018 · 被引用 488 次",
-      "https://doi.org/10.1016/j.osn.2017.12.006",
-      "peer"
-     ],
-     [
-      "Analysis of Optical Communications, Fiber Optics, Sensors and Laser Applications",
-      "Journal of Machine and Computing · 2023 · 被引用 32 次",
-      "https://anapub.co.ke/journals/jmc/jmc_pdf/2023/jmc_volume_3-issue_2/JMC202303012.pdf",
-      "peer"
-     ],
-     [
-      "Photovoltaic-ferroelectric materials for the realization of all-optical devices",
-      "arXiv 預印本 · 2022 · 尚未經過同行審查",
-      "https://arxiv.org/abs/2203.06515v1",
-      "pre"
-     ]
-    ],
-    "more": []
-   },
-   {
-    "t": "Ciena公佈2026年第四季營收跳升與庫存挑戰",
-    "te": "Ciena Reports Q4 2026 Revenue Jump and Inventory Challenges",
-    "src": "The Motley Fool",
-    "n": 3,
-    "kind": "",
-    "trusted": [],
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWtrNENnM0R4QjRlMVBWNGFaVGNGcFhyQnA1TE5oOHpRTXZVYy1JMzFIVENDT29SNWNGWFEwNllZbHZVLUNtMExwUnFIbnItNzh1eGUwdTVxN0JWV2tpeHVqOTQwUDBpaFhFMG5TNkF1UUFDZld4SjZOQVp1XzJQMmhjaXV0VEZfRzh5VTMtckg4Q0tiV3Y1OXVkODF3SUhtTnFVRA?oc=5",
-    "en": "Ciena recently shared its Q4 2026 financial results, showing that **revenue** jumped by 33 percent to reach $1.8 billion. However, the company also faced a $128 million inventory charge, which affected its gross **margin**. Looking ahead, Ciena has **guided** its fiscal year 2027 revenue to reach $8.6 billion, showing confidence despite current financial costs.",
-    "zh": "Ciena最近分享了2026年第四季財務業績，顯示營收跳增33%達到18億美元。然而該公司也面臨1.28億美元的庫存費用，影響了毛利率。",
-    "v": [
-     [
-      "revenue",
-      "n.",
-      "營收",
-      "The company reported higher revenue this quarter."
-     ],
-     [
-      "margin",
-      "n.",
-      "利潤率",
-      "Our profit margin increased after cutting costs."
-     ],
-     [
-      "guide",
-      "v.",
-      "預估",
-      "The CEO guided the annual revenue to three billion dollars."
-     ]
-    ],
-    "p": [
-     [
-      "Earnings Quality and Stock Returns",
-      "The Journal of Business · 2001 · 被引用 530 次",
-      "https://doi.org/10.3386/w8308",
-      "peer"
-     ],
-     [
-      "Real earnings management: A review of the international literature",
-      "Accounting and Finance · 2022 · 被引用 287 次",
-      "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/acfi.12968",
-      "peer"
-     ],
-     [
-      "Risk-dependent centrality in economic and financial networks",
-      "arXiv 預印本 · 2019 · 尚未經過同行審查",
-      "https://arxiv.org/abs/1907.07908v4",
-      "pre"
-     ]
-    ],
-    "more": [
-     [
-      "What Ciena (CIEN) Said on Its Q4 Earnings Call",
-      "Yahoo Finance",
-      "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYVh2ZDdUMmZkTUJYaEUzNWp1OGI4ekxuU0NyMGZEUTkzX0lZSEhqbDhIN2M3cWtvT20yTDZFRXVsLVdfQmF5aDF3SHk1c2hUc0ZFN2ZTdmI4aGJYZnhRbDhlZEs1UmpWQk4xZnNUVml3VTN5blc0UEVxOVZpN1FoZ3JTcjljdmhoM3ZFZUhJVzlZZmlpV0hR?oc=5"
-     ],
-     [
-      "[Ciena Q4 2026 Earnings Call] Ciena Revenue Jumps 33% to $1.8B but $128M Inventory Charge Ties Gross Margin to 41.5%, FY27 Revenue Guided to $8.6B",
-      "BigGo Finance",
-      "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WQjBFVXp6NnRTQmxoazY0Vm9WbXlPVEJKQlpmbzQ4WVR6dXZqTTNNVHFqa3pTaVQtZ1phUXU3T0pPNkdVUnlZVEQ3V3Z6M3ljU3loWU5GbzFray1qYnc?oc=5"
-     ]
-    ]
-   },
-   {
-    "t": "儘管股價下跌，Ciena仍宣布50億美元股票回購",
-    "te": "Ciena Announces $5 Billion Share Buyback Despite Stock Drop",
-    "src": "Fierce Network",
-    "n": 1,
-    "kind": "產業專業媒體",
-    "trusted": [
-     "Fierce Network"
-    ],
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUzhpcXZfOGFUT3hGeTdNQngzU0RCa0VaU2IxYmdwd2RwTXF2dzNZdlVyb3hUTkUwTExSTWw3YXo5SWVHX2NyQ3ZqVmdfT0sxZkJ2YnhpN3Qzc1pSYlNWSmNyTGxHZW8zM0hVakp5Y21nenNxQTBZM0JWbTJqTkVXM0o2alJTV1d3b3dfWm81aEJZTzlvRzA3QUlaR2otVzJB?oc=5",
-    "en": "Ciena experienced a drop in its stock price recently. Even with this market reaction, the company remains **optimistic** about its future business. To show this confidence, Ciena announced a massive $5 billion share buyback program. Investors are watching closely to see how this financial strategy will **impact** the company's market value over time.",
-    "zh": "Ciena最近經歷了股價下跌。即便有此市場反應，該公司對其未來業務依然保持樂觀，並宣布了高達50億美元的股票回購計畫。",
-    "v": [
-     [
-      "optimistic",
-      "adj.",
-      "樂觀的",
-      "She is optimistic about getting the new job."
-     ],
-     [
-      "impact",
-      "v.",
-      "影響",
-      "The new policy will impact local businesses."
-     ]
-    ],
-    "p": [
-     [
-      "Share buybacks and gender diversity",
-      "Journal of Corporate Finance · 2017 · 被引用 57 次",
-      "https://www.ecgi.global/sites/default/files/2026-08/3129_share_buybacks_and_gender_diversity.pdf",
-      "peer"
-     ],
-     [
-      "The attack on share buybacks",
-      "European Financial Management · 2022 · 被引用 18 次",
-      "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/eufm.12407",
-      "peer"
-     ],
-     [
-      "Machine learning approach to stock price crash risk",
-      "arXiv 預印本 · 2025 · 尚未經過同行審查",
-      "https://arxiv.org/abs/2505.16287v1",
-      "pre"
-     ]
-    ],
-    "more": []
-   },
-   {
-    "t": "IBM預測量子營收十年內每年可達300億美元",
-    "te": "IBM Projects Quantum Revenue Could Reach $30 Billion Annually",
-    "src": "Fierce Network",
-    "n": 1,
-    "kind": "產業專業媒體",
-    "trusted": [
-     "Fierce Network"
-    ],
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT1EyQUtYZF9kaEUtdHVpUlVmRTVqQ3diX3cxZWtYMGZKTXFSSW05M29mUndFbldaWkJEdmFJcUJuQWotemJYdm1ZRjM5ME1pMWRJZG1hUEpFVDF5QUJIZHBqck5rSkFhQ00zUjhUcHFEUThVZy1uNUp3SW9ITTBmT0hRWXJyOWl6aEFMeWtNOXdYeXZsVkRPb0ZoaG8?oc=5",
-    "en": "IBM has shared new **predictions** regarding the future of quantum computing. According to the company, quantum revenue could hit $30 billion annually within a decade. This major **growth** shows the incredible economic potential of quantum technology. Researchers around the world are working hard to **achieve** the technological breakthroughs needed to make this future a reality.",
-    "zh": "IBM分享了關於量子運算未來的新預測。根據該公司說法，量子營收在十年內每年可能達到300億美元，顯示出巨大的經濟潛力。",
-    "v": [
-     [
-      "prediction",
-      "n.",
-      "預測",
-      "His prediction about the weather was correct."
-     ],
-     [
-      "growth",
-      "n.",
-      "成長",
-      "The city has experienced rapid economic growth."
-     ],
-     [
-      "achieve",
-      "v.",
-      "實現",
-      "We worked hard to achieve our goals."
-     ]
-    ],
-    "p": [
-     [
-      "Quantum Computing for Healthcare: A Review",
-      "Future Internet · 2023 · 被引用 319 次",
-      "https://www.mdpi.com/1999-5903/15/3/94/pdf?version=1677666349",
-      "peer"
-     ],
-     [
-      "Quantum computing for smart grid applications",
-      "IET Generation Transmission & Distribution · 2022 · 被引用 144 次",
-      "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/gtd2.12602",
-      "peer"
-     ],
-     [
-      "Cqlib: A High-Performance Software Stack for Quantum Computing",
-      "arXiv 預印本 · 2026 · 尚未經過同行審查",
-      "https://arxiv.org/abs/2611.29983v1",
-      "pre"
-     ]
-    ],
-    "more": []
-   }
-  ],
-  "equip": [
-   {
-    "t": "科林研發與柏克萊大學擴大合作以推動晶片創新",
-    "te": "Lam Research and UC Berkeley Expand **Partnership** for Chip Innovation",
-    "src": "Lam Research Newsroom",
-    "n": 3,
-    "kind": "官方新聞稿",
-    "trusted": [
-     "Lam Research Newsroom"
-    ],
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObzBYT1N6cC1QVkdvU3FOcW5TMGxCVTMyY2VJVFFLeVR1bXlDTkpyaUE0WmdfXzBsQ2gtREJUQXphdHhKZm5GcWxoQzRab19VbXV6Z0NlTWJyQlR3Z0JOaXB3T3NCbDJMQXh2ZTFVazVWOFF6UW51ZjI3MXd2NUFKQ19KRjExZkQxdUpWMXNmMmc?oc=5",
-    "en": "Lam Research and UC Berkeley Engineering have announced an **expanded** partnership. The goal is to support semiconductor innovation and develop the future workforce. This collaboration brings together industry expertise and academic research to help students and professionals build essential **skills** in the rapidly changing technology sector. Both institutions aim to drive progress and solve complex challenges in modern chip manufacturing.",
-    "zh": "科林研發與柏克萊大學工程學院宣佈擴大合作夥伴關係。此計畫旨在支援半導體創新並培育未來的勞動力，結合產學資源來推動技術發展。",
-    "v": [
-     [
-      "partnership",
-      "n.",
-      "夥伴關係",
-      "The two companies formed a strong partnership."
-     ],
-     [
-      "expanded",
-      "adj.",
-      "擴大的",
-      "They announced an expanded program for students."
-     ],
-     [
-      "skills",
-      "n.",
-      "技能",
-      "Good technical skills are important for engineers."
-     ]
-    ],
-    "p": [
-     [
-      "Multicultural Diversity Workforce and Global Technology Collaboration Empowered Semiconductor Manufacturing Excellence in Taiwan: A Manufacturing Engineer’s Perspective",
-      "Journal of Manufacturing Science and Engineering · 2023 · 被引用 12 次",
-      "https://asmedigitalcollection.asme.org/manufacturingscience/article-pdf/doi/10.1115/1.4062729/7017735/manu-23-1179.pdf",
-      "peer"
-     ],
-     [
-      "Exploring Innovations, Sustainability and Future Opportunities in Semiconductor Technologies",
-      "International Journal of Advanced Nano Computing and Analytics · 2024 · 被引用 19 次",
-      "https://researchlakejournals.com/index.php/IJANCA/article/download/348/310",
-      "peer"
-     ],
-     [
-      "Multi-messenger Observations of a Binary Neutron Star Merger",
-      "arXiv 預印本 · 2017 · 尚未經過同行審查",
-      "https://arxiv.org/abs/1710.05833v2",
-      "pre"
-     ]
-    ],
-    "more": [
-     [
-      "Lam Research, UC Berkeley Engineering Expand Partnership to Support Semiconductor Innovation and Develop Future Workforce",
-      "TradingView",
-      "https://news.google.com/rss/articles/CBMijgJBVV95cUxPZl9rRFpCUFR5Uk55Yl9sTF9oWmVTZ0JUSVZEeFZvc3JfUEJWd1pzQ0thZ3BWdmxPNEJHR1ZRRGlGZkEwcnBRc0htMnZrMEpKVFhjM0RsbXNHbXhnLWl1cndBZnphU0I2c2hKMGdHUS16UlFFend6eGRpXzlaTFlxamJzeHY2Rm9xNDYwYTBIakx5NnNEWEQwLWFTa1B2OWFLQVdhOXdOQmg2eEFMTVJJaUFKcHE1bEp3d2JXQlhhX2tRaXk2TDVGRHZ6RzFjbDE3eEdyeGcwSGVYOU9ndDBoa2gwdk54bWRlck16OTR1LVJZZWJoU214cXdBX3F2Y0tfN0p0eHhHMXNsZGVlMVE?oc=5"
-     ],
-     [
-      "Lam Research, UC Berkeley Engineering expand partnership to support semiconductor innovation and develop future workforce - Berkeley Engineering",
-      "Berkeley Engineering",
-      "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVnozeEFQdXVFaVplSVllNzcwVVA1dHZjTzNqcTZIb2N0MWhaWEJTTWRXRlVmTkxBa2h2UVlzSko4M042djRuVi0zaE1pcXlQRjNBX3RNOFdjdUszSUw2UFNxcURZcFJfNHYyX0NOZFp5ZXlBLVlkcEhKN2JzbDF6Q3phMVJwZ1ozM1ZDRWk0am9KTUNnM3MtZE5vNGhjbXR3RENFaHdHWVVqUUo3cC1CWHRNMWRTY1ltWHYyOWQ1blJnWjA?oc=5"
-     ],
-     [
-      "Lam Research, Uc Berkeley Engineering Expand Partnership To Support Semiconductor Innovation And Develop Future Workforce",
-      "TradingView",
-      "https://news.google.com/rss/articles/CBMimgJBVV95cUxQdi0tWGpSQzRrZWVHUTR5d3JsaEx5UnpXRFR4bUMzdzBGZFZaaVJqNmR1Zk5lM19FTzlaZDYzXzBHNHNaMmRHWHQ5V1RRZVhudHZ0YmZUOHZLSnVaUFoxeFNuLXZQa05WUlo2bTVILVhKQTRXSlNaZTNZZllPQ21lV1E2eTFzNi1VZTlLdF91SDBDNVA0czhES2hiNmZvVVhHWjdZOWVDblR6UWdOdzN4cTVLOG5ja3k2Z3pPNC1YdmVCNl9GSXlMOEpfekp4ZFRHMTFLRlBvMmE0c19BQ0piZUxIWmU4YV80MlNqNGFmU1VFUXFhZ2FSTlJienNFVTFlMWJ6UVQ1MU1jdVMzUzFNMUxoWUZ0ci1QZWc?oc=5"
-     ]
-    ]
-   },
-   {
-    "t": "花旗將科林研發的目標價下調至 335 美元",
-    "te": "Citigroup **Lowers** Lam Research Price Target to $335",
-    "src": "ad-hoc-news.de",
-    "n": 5,
-    "kind": "",
-    "trusted": [],
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb1NESUpydFBLajBjQjFWeG9POW9KcDVRNWFkemVMRGJ6a2c4OW8xQVRjZmdjSmFVbEc0MmlnR2xRa1hxemswaVR6UUxBTS1BNHozeG5ZYndXdW5FYkdwSGcwMjI3NHpvT09JN2toWWh3TzRRUFBnRU1NaWg5TkNFTmdFY0lRY0taSmxZTmlqdmEwT0htcWR5MVJtT0QwUXdqWVFYY0d4a1J2dkQySWpsYWpwZUo?oc=5",
-    "en": "Citigroup has adjusted its price target for Lam Research down to $335 from $435 while **maintaining** a buy rating. Despite the target **reduction**, the bank remains **positive** about the company's long-term stock performance. Additionally, Citigroup adjusted the price target for Applied Materials from $580 to $525 while also keeping a buy rating.",
-    "zh": "花旗銀行將科林研發的目標價從 435 美元下調至 335 美元，但維持買進評級。同時，花旗也將應材的目標價進行了調整。",
-    "v": [
-     [
-      "lowers",
-      "v.",
-      "降低",
-      "The store lowers prices every weekend."
-     ],
-     [
-      "maintaining",
-      "v.",
-      "維持",
-      "She is maintaining a high grade in class."
-     ],
-     [
-      "reduction",
-      "n.",
-      "減少",
-      "There was a price reduction on laptops."
-     ],
-     [
-      "positive",
-      "adj.",
-      "積極的",
-      "He has a positive attitude toward work."
-     ]
-    ],
-    "p": [
-     [
-      "Financial analysts’ use of industry specific stock valuation models",
-      "Journal of Applied Accounting Research · 2024 · 被引用 24 次",
-      "https://www.emerald.com/jaar/article-pdf/26/6/108/10860649/jaar-11-2023-0365en.pdf",
-      "peer"
-     ],
-     [
-      "Offshoring in the Semiconductor Industry: A Historical Perspective",
-      "Brookings Trade Forum · 2005 · 被引用 115 次",
-      "https://muse.jhu.edu/article/194674/pdf",
-      "peer"
-     ],
-     [
-      "Cross-response in correlated financial markets: individual stocks",
-      "arXiv 預印本 · 2016 · 尚未經過同行審查",
-      "https://arxiv.org/abs/1603.01580v2",
-      "pre"
-     ]
-    ],
-    "more": [
-     [
-      "Lam Research Stocks Fall 4.13% as Citi Cuts Its Target to $335",
-      "TradingView",
-      "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQkdxOGpiLVRwaWY5VWsyMVdFVndXLUJnNDFlbFNlT3BBTGxrWXZub0gxVldmemoxYjAyVHc4dHowd1A3U3dPNGNQenR2eC1XZ2NlRk9EX1JTZVh4M2h4LUZmUUVCZldkZzU5MjdDVU1obTJiZUdocW5VMUZZeUhXeFREVXB1dWVubXBIeEtHS2gtRHp4UFhEeUFFTG5hdGk2WlNMXy1lQ0NyVlAtSHY3WlFDaVphMXJHekdmYQ?oc=5"
-     ],
-     [
-      "Citigroup maintains Lam Research at Buy, lowers price target to $335 from $435",
-      "TradingView",
-      "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbEUtNmJBY21tX1dxTFVoZVRYRmNLQkZPQ3FsOFFsZF93ZXlpNXF1Tm5NR2xhd1FfaTA2VndfbVJqLTI1X1VkdDlhWUxpSUNhNW84SkVVS3JkcUxBRTEwQXpVeE41bTM2NW82bFhZaWczTHJtRTZuaW9kZGhBWjFsUGh0ZEcxRVpvZmZmR2NKNVhyVEgtRGFqSVlrMzd5ekVOcHhyOVRXcWlPcWlkSEVJaERCOWlmWWRnTjdyZlI1MllSSmhRRUpqRms3LVBON21IUGRr?oc=5"
-     ],
-     [
-      "Citigroup Adjusts Price Target on Lam Research to $335 From $435, Keeps Buy Rating",
-      "marketscreener.com",
-      "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSkw4NFFsTUVEY3BiNnZwSC0wc00wUWFaa1VubDlKLWJ4RGVlUWhCWF9FTDBMUDJTN2NoQi1URFJoZDhpRDhRS25aQzVkQVBOX19CejJFVURMWG1lWTNZSjhBUUdkdEZPOE5LM252WFV2TDlURlBpVHJua2Q5X19SNjhhTm1yQjVwaTJKUjFpeGM5aE9BWGZaRkVTdkdzb013V0t2cmh0MzBlVy1YaXlZaTJlcHVLUDZ5ZElsVjJFdkhwNXlweGUzTDhXbDI?oc=5"
-     ]
-    ]
-   },
-   {
-    "t": "艾司摩爾期權市場顯示活躍的長期交易",
-    "te": "ASML **Options** Market Shows Active Long-Term **Trading**",
-    "src": "Yahoo Finance",
-    "n": 4,
-    "kind": "",
-    "trusted": [],
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjX1YzVi1YRDBET2ZxUjFEVmtNMWJTSEhmYTVzc0xRQlhXN25kc2tfQm9LRFFyZ0VfUWZPdlgxYkpBaW9mTXliOTZ1eTBBaEVtcVpXYmtlSUs4R1hmdUtaOS0zTFNrZEh0M2c?oc=5",
-    "en": "Recent financial market data reveals various options trading activities for ASML, featuring call and put **options** set for December 2026 and January 2028. Investors are **monitoring** these charts closely as they evaluate future market trends and stock price movements. Such financial data helps traders understand market sentiment and long-term expectations for major semiconductor equipment makers.",
-    "zh": "近期金融市場數據顯示艾司摩爾的選擇權交易相當活躍，包含多個遠期買權與賣權。投資人正密切關注這些圖表以評估未來的市場趨勢。",
-    "v": [
-     [
-      "options",
-      "n.",
-      "選擇權",
-      "He bought stock options to protect his investment."
-     ],
-     [
-      "trading",
-      "n.",
-      "交易",
-      "Stock trading can be very risky."
-     ],
-     [
-      "monitoring",
-      "v.",
-      "監控",
-      "Managers are monitoring the production process."
-     ]
-    ],
-    "p": [
-     [
-      "Financial news predicts stock market volatility better than close price",
-      "The Journal of Finance and Data Science · 2018 · 被引用 223 次",
-      "https://www.sciencedirect.com/science/article/pii/S240591881730048X/pdf",
-      "peer"
-     ],
-     [
-      "Investor Sentiment in the Stock Market",
-      "The Journal of Economic Perspectives · 2007 · 被引用 4856 次",
-      "https://doi.org/10.3386/w13189",
-      "peer"
-     ],
-     [
-      "World stock market: more sizeable trend reversal likely in February/March 2010",
-      "arXiv 預印本 · 2009 · 尚未經過同行審查",
-      "https://arxiv.org/abs/0909.0418v3",
-      "pre"
-     ]
-    ],
-    "more": [
-     [
-      "ASML Dec 2026 1342.500 call (ASML261211C01342500) Interactive Stock Chart - Yahoo Finance",
-      "Yahoo! Finance Canada",
-      "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zMFc0OEZhNkNMZGZTRU5yVW5kcEVtNFpnaVhxT19JSGtWWldnWnQ0OW1lczhRYUNucTdCQ2cwMl9mRTlWc2dOS3NRM0xIbnFEWURfUkNBeWROWkptd2pQalhJWUtMa2NwLVhCYkZn?oc=5"
-     ],
-     [
-      "ASML Dec 2026 1480.000 call (ASML261211C01480000) interactive stock chart",
-      "Yahoo Finance UK",
-      "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNalRFemtlWHpPeUJib3BlcFc3SGE1QUlpM3pud3pOdkhfcUhnU1BfaG94M2diZ0R4RXp6blhJZDNFdDJvbVptQVJTajMyN1NJTUFySTk1cEF6VjZUbXAtVlpOTEVBdTJPVzFyYlJB?oc=5"
-     ],
-     [
-      "ASML Dec 2026 800.000 put (ASML261211P00800000) Interactive Stock Chart",
-      "Yahoo Finance",
-      "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wOFptWVdIdXNKTDlFd1Z0MURLelFSLVZ0VVpwNU9VX2RKdWtqTnd0amx3bjM2TjE0ajUyX2R6Q0c1am91aDUzVkFrVnA3eFh0MWQyd24ydU5abnB5OEFfb1JVdzJfYU5KeVE?oc=5"
-     ]
-    ]
-   },
-   {
-    "t": "科磊股票目標價遭到花旗調降",
-    "te": "KLA Stock Price Target **Cut** by Citigroup",
-    "src": "Yahoo Finance UK",
-    "n": 4,
-    "kind": "",
-    "trusted": [],
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RUHJyMWJ0emVHWTAta0s3Y3lDQTVRR2UwTjRNWVE5bTh5ZTVrRjRjbkl1YVpudDcwYkZvUVdiY1JUVTRWdkJKOUo0SHp3UDlFaWc?oc=5",
-    "en": "KLA Corporation has recently **attracted** market attention alongside other industry peers like Disco Corporation, Onto Innovation, and Aehr Test Systems. However, financial updates show that Citigroup has cut its stock price target for KLA. Investors are carefully observing how these equipment suppliers will **perform** in the coming quarters amidst changing market demands.",
-    "zh": "科磊公司近期與其他同業一同受到市場關注。不過最新財務報告指出，花旗已調降科磊的股票目標價，投資人正密切觀察其後續表現。",
-    "v": [
-     [
-      "cut",
-      "v.",
-      "削減",
-      "The company had to cut its budget."
-     ],
-     [
-      "attracted",
-      "v.",
-      "吸引",
-      "The new product attracted many buyers."
-     ],
-     [
-      "perform",
-      "v.",
-      "表現",
-      "How will the new machine perform?"
-     ]
-    ],
-    "p": [
-     [
-      "Taking Stock: Monetary Policy Transmission to Equity Markets",
-      "Journal of money credit and banking · 2004 · 被引用 556 次",
-      "https://muse.jhu.edu/pub/30/article/171225",
-      "peer"
-     ],
-     [
-      "Equity Prices, Productivity Growth and ‘The New Economy’",
-      "The Economic Journal · 2006 · 被引用 51 次",
-      "http://bura.brunel.ac.uk/bitstream/2438/948/1/FullText.pdf",
-      "peer"
-     ],
-     [
-      "Slow decay of impact in equity markets",
-      "arXiv 預印本 · 2014 · 尚未經過同行審查",
-      "https://arxiv.org/abs/1407.3390v1",
-      "pre"
-     ]
-    ],
-    "more": [
-     [
-      "Disco Corporation (6146.T) stock price, news, quote and history",
-      "Yahoo Finance Singapore",
-      "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9reWNxM0d2NTROdU9haTA0LXl1aXhEVjhaVlgtb09ha1lVcEhiRmFnYnBnTjRNRGYyY3ZESElDYzNPRmFfU1dJNkcwQWhTU182M3NfVg?oc=5"
-     ],
-     [
-      "Onto Innovation Inc. (ONTO) stock price, news, quote and history",
-      "Yahoo Finance Singapore",
-      "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ySGFZZjN0NkhWQklQeUw2ZHdORDcyNldTX1lzVElYODVqWkVWUl9uS3ZhV0xVQ1NiWXpOamlCeGtqSjlfclVjLXRhZHhCa2lvclE?oc=5"
-     ],
-     [
-      "KLA Corporation (KLAC) Stock Price, News, Quote & History",
-      "Yahoo! Finance Canada",
-      "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BdnFybmVGRnk0UW1rWjdPU2lFdkRvTWdnVzBscXUwOHBLZWlPNm5fNkRCcVVpLVpzWGJMSGNsdGd6dVpUMHNHeUs3WC1xbjVNSnNUdXkwUXJxZXBMamYxWkRjMWJldk5LWHc?oc=5"
-     ]
-    ]
-   },
-   {
-    "t": "通快擴大極紫外光雷射與人工智慧晶片封裝佈局",
-    "te": "Trumpf **Expands** EUV Laser and AI Chip Packaging Push",
-    "src": "BigGo Finance",
-    "n": 4,
-    "kind": "",
-    "trusted": [],
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VRm5ZM0d0bXQ4bUZKRTByNW5RcnFzVzAydXRrWFEyZGVpb1h2SXlPTFZkOFJpRFBvQTk4NXpRcllZNWxzcGZ4YlgwbzJyVjk1QlM0QjVVSUkyOUVzVDBSckhfaGZTLTFlbl9XUjBVMl9nbFdRSlE?oc=5",
-    "en": "Germany-based Trumpf is expanding its South Korean semiconductor investment and **boosting** EUV laser production. The company is **introducing** synthetic diamond and optical packaging solutions to help chipmakers solve advanced AI chip challenges. By focusing on optical packaging, Trumpf aims to capture new growth opportunities in the high-performance computing market.",
-    "zh": "德國通快公司正在擴大其在南韓的半導體投資並提升極紫外光雷射產量。該公司透過推出人工智慧晶片封裝解決方案，協助晶片製造商克服先進技術挑戰。",
-    "v": [
-     [
-      "expands",
-      "v.",
-      "擴大",
-      "The factory expands its production line this year."
-     ],
-     [
-      "boosting",
-      "v.",
-      "促進、提高",
-      "New policies are boosting local business."
-     ],
-     [
-      "introducing",
-      "v.",
-      "介紹、推出",
-      "They are introducing a new technology."
-     ]
-    ],
-    "p": [
-     [
-      "Advanced Optical Integration Processes for Photonic‐Integrated Circuit Packaging",
-      "Advanced Materials Technologies · 2025 · 被引用 32 次",
-      "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/admt.202401848",
-      "peer"
-     ],
-     [
-      "Circularity of Semiconductor Chip Value Chains: Advancing AI Sustainability Amid Geopolitical Tensions",
-      "Journal of Circular Economy · 2025 · 被引用 13 次",
-      "https://circulareconomyjournal.org/wp-content/uploads/2025/04/Schroder_et_al_Circularity-of-Semiconductor-Chip-Value-Chains-Advancing-AI-Sustainability-Amid-Geopolitical-Tensions.pdf",
-      "peer"
-     ],
-     [
-      "Photovoltaic-ferroelectric materials for the realization of all-optical devices",
-      "arXiv 預印本 · 2022 · 尚未經過同行審查",
-      "https://arxiv.org/abs/2203.06515v1",
-      "pre"
-     ]
-    ],
-    "more": [
-     [
-      "Trumpf targets Korean chipmakers with laser AI chip packaging push",
-      "디지털투데이",
-      "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVk16QTd4X0UzV3lscHJYUTBDMG51UUZ4WkNSQWNIQXN1SFJIYzlRdHQ1Q3hoUnBJUnkwQ3FXWEw5RmRZZTI3X0hmRHB0bTZnWkxNR2lvdmdIdG5jV1JXcjRlZWpLVHJDc0pRaURneFE2NUJYTmZtRjlfVUoweTYwdDhBcHhaMTUzNUpPZDNLV3ZZYU5qRnYzMmxhOEdfNkRMVUJnUm1ZbG5vVnJMQzNBZTFB?oc=5"
-     ],
-     [
-      "EUV Laser Supplier TRUMPF Targets Optical Packaging Market",
-      "THE ELEC, Korea Electronics Industry Media",
-      "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oR2lKUnFCbTJlT2VGRTR5RFJzdU4ybUxJZ25UZVphNjRaZ3U2SFRYTTBxYjgzVTNnMHJMYnZvZEFfUlhCSmtLTFdLUFREQURYbWtycl9xNmZLR0lWbTNHYWNFSFpPbWM?oc=5"
-     ],
-     [
-      "Trumpf expands EUV laser production and targets advanced chip packaging",
-      "Chosunbiz",
-      "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmZWpFLTY3T04wVkxTMS01M194TllMOHFtYVhLZW9GVHo1a3Z2NUZ0dXZ6X01Oa3lHZXZsM3FmUEVXYjhaWEx1MHZsam9vTEdCT0Z0blF0aXJ5ZUlmck5fMmFYQlpWdEtGWmNRQnoxbFRLQUFVTHJJTEZn0gGOAUFVX3lxTE52bkdzclNMdnFzbjdrTGxjTmhUNHZ4TVBJeHV4RnpoOUxYOFY5WElJUWkybkw2Vi1POFFuY1oxczFDdVJfS19OZUU5V1NEdkQzTEg3aHUtN3BPNEhaUzRGRUREbk5qbjdCdHhtUDRLMkgwQmY5MHQ5LVRNY1ZZMi10WjhxdXp6ejFPUDIwU0E?oc=5"
-     ]
-    ]
-   }
-  ],
-  "pkg": [
-   {
-    "t": "TechInsights 分析揭曉 NVIDIA HGX B200 之 HBM3E 供應商",
-    "te": "TechInsights Analysis Reveals HBM3E Supplier for NVIDIA HGX B200",
-    "src": "TechInsights",
-    "n": 1,
-    "kind": "產業專業媒體",
-    "trusted": [
-     "TechInsights"
-    ],
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX05QdkI0Si1DZml3c1REa0FhRVhGbXphUEg3eTlTcVNaczdSQkM2b3VOVnVhV21rV3I2Z0hKOVVVQVE5QVFLTmpURWRpeTdHYW1Sdkx2SGJSWm52M1FlbDRuUmYzTGNCOU1xMnRadjJBQ0c3Zm1yLTBfX2hpRWJUWkdtT0ZON21Sb2tkMnY3YzZwSDBDc3hpUVp1OFZtU0hSdDBkWkFzWjNUbGpIa1Q4anQzYzZoeERsSURZM2NTaF8yVV9SSEFB?oc=5",
-    "en": "A recent market **analysis** of the NVIDIA HGX B200 hardware by TechInsights has **revealed** key information regarding its HBM3E memory supplier. The report also highlights significant **innovation** in advanced packaging techniques used in the system. As demand for advanced computing hardware increases, understanding these manufacturing developments becomes essential for industry observers monitoring global supply chains.",
-    "zh": "TechInsights 對 NVIDIA HGX B200 進行的最新分析揭露了其 HBM3E 記憶體供應商。該報告同時強調了系統中所採用的先進封裝技術創新。",
-    "v": [
-     [
-      "analysis",
-      "n.",
-      "分析",
-      "The company conducted a detailed market analysis before launching the product."
-     ],
-     [
-      "revealed",
-      "v.",
-      "揭露；透露",
-      "The investigation revealed new facts about the project."
-     ],
-     [
-      "innovation",
-      "n.",
-      "創新",
-      "Technological innovation is key to staying competitive in the market."
-     ]
-    ],
-    "p": [
-     [
-      "Thermal Issues Related to Hybrid Bonding of 3D-Stacked High Bandwidth Memory: A Comprehensive Review",
-      "Electronics · 2025 · 被引用 60 次",
-      "https://www.mdpi.com/2079-9292/14/13/2682/pdf?version=1751459879",
-      "peer"
-     ],
-     [
-      "High-Bandwidth and Energy-Efficient Memory Interfaces for the Data-Centric Era: Recent Advances, Design Challenges, and Future Prospects",
-      "IEEE Open Journal of the Solid-State Circuits Society · 2024 · 被引用 42 次",
-      "https://ieeexplore.ieee.org/ielx8/8782712/10381508/10677348.pdf?arnumber=10677348",
-      "peer"
-     ],
-     [
-      "Scaling Routers with In-Package Optics and High-Bandwidth Memories",
-      "arXiv 預印本 · 2026 · 尚未經過同行審查",
-      "https://arxiv.org/abs/2602.10505v1",
-      "pre"
-     ]
-    ],
-    "more": []
-   },
-   {
-    "t": "TechInsights 透過線上研討會與報告提供 2027 半導體展望",
-    "te": "TechInsights Offers 2027 Semiconductor Outlook via Webinars and Reports",
-    "src": "TechInsights",
-    "n": 1,
-    "kind": "產業專業媒體",
-    "trusted": [
-     "TechInsights"
-    ],
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WeEM3a3E5bHk2ZUkyajM0Njl4QlBGYmJ5UVZFR2R0LW0tRUZwT1F0aUxFTWRhdC1oMW41aS1nYndIR1F1T1hiWEJXbWxYdVUtUGp3?oc=5",
-    "en": "TechInsights is presenting its 2027 semiconductor industry **outlook** through a series of upcoming **webinars** and detailed analytical reports. These educational resources aim to help global businesses understand future market trends and technology developments in the chip sector. By attending these scheduled events, industry professionals can gain valuable insights into long-term market forecasts and strategic planning.",
-    "zh": "TechInsights 正透過一系列線上研討會與詳細的分析報告，分享其對 2027 年半導體產業的展望。這些資源旨在協助全球企業了解晶片領域未來的市場趨勢與技術發展。",
-    "v": [
-     [
-      "outlook",
-      "n.",
-      "前景；展望",
-      "The economic outlook for the technology sector remains positive."
-     ],
-     [
-      "webinars",
-      "n.",
-      "線上研討會",
-      "Many experts will present their research during the upcoming webinars."
-     ]
-    ],
-    "p": [
-     [
-      "Human vs. Machines: Who wins in semiconductor market forecasting?",
-      "Expert Systems with Applications · 2024 · 被引用 5 次",
-      "https://doi.org/10.1016/j.eswa.2024.125719",
-      "peer"
-     ],
-     [
-      "Chipping in: Critical minerals for semiconductor manufacturing in the U.S.",
-      "MIT Science Policy Review · 2023 · 被引用 9 次",
-      "https://sciencepolicyreview.org/wp-content/uploads/securepdfs/2023/08/MITSPR-v4-191618004005.pdf",
+      "The United States Announces Export Controls to Restrict China's Ability to Purchase and Manufacture High-End Chips",
+      "American Journal of International Law · 2023 · 被引用 14 次",
+      "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A5295D4E8C992F024040F84EB1B471C5/S0002930022000896a.pdf/div-class-title-the-united-states-announces-export-controls-to-restrict-china-s-ability-to-purchase-and-manufacture-high-end-chips-div.pdf",
       "peer"
      ],
      [
@@ -1051,159 +261,63 @@
       "pre"
      ]
     ],
-    "more": []
+    "more": [
+     [
+      "US chip curbs on China could prolong memory shortage: KB Securities",
+      "Aju Press",
+      "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12RllJLUdwWmhuQ3RLMzFzUk92LTJFakxwVmZ2ckZOaTgwbExMR1hqalA1SXJhOWlGN0hBakFmWjRIcExWOThGZk5UQ0tXT2UxZ1gxTnItVy1NQnM?oc=5"
+     ]
+    ]
    },
    {
-    "t": "Rapidus 展示配備八個 HBM 堆疊的晶片組原型",
-    "te": "Rapidus Unveils New Chiplet Prototype Featuring Eight HBM Stacks",
-    "src": "digitimes",
+    "t": "加拿大推動軍民兩用晶片，成敗關鍵在於能否將測試轉化為訂單",
+    "te": "Canada's Dual-Use Chip Push Hinges on Turning Tests into Orders",
+    "src": "EE Times",
     "n": 1,
     "kind": "產業專業媒體",
     "trusted": [
-     "digitimes"
+     "EE Times"
     ],
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbkh5UWduUmhRRDQ5d1dyeDE0QnZmcnNNc3lFOHRHck1Zem5Rbjc5NldRVzlpSDY5UFdzcHFwWk1VeEhHcEhNVlduNUxWME9hVWxVOHFLU0xOckFuVDRmM3k2RlM4Vk53akJGbE1TTngweUg1RFh5WllNSWtCUzBKcGZIVmN3dmV2NGZZbjJCQlBNa3c?oc=5",
-    "en": "Japanese company Rapidus has **unveiled** an advanced chiplet **prototype** featuring eight high-bandwidth memory (HBM) stacks. This news shows technical progress in multi-chip module integration designed for demanding computing tasks. The innovative design aims to **enhance** overall processing efficiency by connecting multiple memory units together, marking an important step forward in next-generation hardware development.",
-    "zh": "日本晶片商 Rapidus 展示了一款配備八個高頻寬記憶體（HBM）堆疊的新型小晶片原型。這項進展展現了針對高負載運算需求所設計的多晶片模組整合技術成果。",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa3JaNklXTVFNRHkzQ0NoU28xWjNCUHh2ZENPZ2x5ZENLQTJ3dUlXdzhMeFo5NGt5c0RnSUQtTUphNTlwUDRfeUQ2azV5OElvdjNncVItTGt3djk1dVh0cnRSTW9kNGZEWjRxb1Jvckc3Z0VXVkhhZVFPZVJGTXVkMGpXUkZpQXg1b1pXZHU2QzU?oc=5",
+    "en": "Canada is making a new **push** to develop dual-use chips, which can serve both civilian and defense purposes. However, the ultimate success of this effort **hinges** on the country's ability to turn successful lab tests into real commercial **orders**. Moving beyond the testing stage is critical if Canada wants to build a sustainable domestic semiconductor ecosystem and generate real **revenue**.",
+    "zh": "加拿大正積極推動軍民兩用晶片發展，但這項努力的成敗關鍵在於能否將測試成果轉化為實際商業訂單。唯有順利跨越測試階段並取得訂單，才能建立可持續發展的半導體產業生態。",
     "v": [
      [
-      "unveiled",
-      "v.",
-      "發表；公開",
-      "The engineering team unveiled their latest robot design yesterday."
-     ],
-     [
-      "prototype",
+      "push",
       "n.",
-      "原型；樣機",
-      "Engineers built a working prototype to test the new features."
+      "推動、推進",
+      "The government launched a major push to develop clean energy."
      ],
      [
-      "enhance",
+      "hinge",
       "v.",
-      "提升；增強",
-      "Using modern software tools can enhance overall worker productivity."
+      "取決於（常與 on 連用）",
+      "The final contract hinges on the outcome of the meeting."
+     ],
+     [
+      "order",
+      "n.",
+      "訂單",
+      "The factory received a large order for automotive components."
+     ],
+     [
+      "revenue",
+      "n.",
+      "營收、收益",
+      "Software sales generated strong revenue for the company last year."
      ]
     ],
     "p": [
      [
-      "Chiplet Heterogeneous Integration Technology—Status and Challenges",
-      "Electronics · 2020 · 被引用 299 次",
-      "https://www.mdpi.com/2079-9292/9/4/670/pdf?version=1587899492",
+      "Electrochemiluminescence with semiconductor (nano)materials",
+      "Chemical Science · 2022 · 被引用 207 次",
+      "https://pubs.rsc.org/en/content/articlepdf/2022/sc/d1sc06987j",
       "peer"
      ],
      [
-      "Emerging Chiplet-Based Architectures for Heterogeneous Integration",
-      "International Journal of Scientific Research in Computer Science Engineering and Information Technology · 2025 · 被引用 10 次",
-      "https://ijsrcseit.com/index.php/home/article/download/CSEIT25112439/CSEIT25112439",
-      "peer"
-     ],
-     [
-      "Dalorex: A Data-Local Program Execution and Architecture for Memory-bound Applications",
-      "arXiv 預印本 · 2022 · 尚未經過同行審查",
-      "https://arxiv.org/abs/2207.13219v4",
-      "pre"
-     ]
-    ],
-    "more": []
-   },
-   {
-    "t": "尼康瞄準 AI 晶片封裝 導入大面板曝光技術",
-    "te": "Nikon Targets AI Chip Packaging Using Large-Panel Lithography",
-    "src": "digitimes",
-    "n": 1,
-    "kind": "產業專業媒體",
-    "trusted": [
-     "digitimes"
-    ],
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNXYxWkVDQlliZVQ5bmVoMXdMdUlNMjAzV2FQZzlRLThsWE9ENVdTVjFqMTBWQ1ZxdGNuQjI3aXJjbXBlc002QXVYSEwya0k5d2c1UjFERTZ2Q0JqUnRUSm1fejk5eEdxNUZmbnNmdjRmWG5sYXNjcVhHcUEzTDJ2LXMtSGdXT3MzVTI2c19Gd19ObC1u?oc=5",
-    "en": "Nikon is **targeting** the expanding AI chip packaging sector by introducing large-panel **lithography** equipment. This specialized manufacturing solution allows semiconductor producers to process larger panel sizes more efficiently during production. As global artificial intelligence hardware demand increases, equipment suppliers are focusing on specialized methods to **optimize** packaging efficiency and meet advanced manufacturing requirements.",
-    "zh": "尼康正透過引進大面板曝光設備，瞄準快速成長的 AI 晶片封裝領域。這項專業製造解決方案使晶片製造商能在生產過程中更有效率地處理更大尺寸的基板面板。",
-    "v": [
-     [
-      "targeting",
-      "v.",
-      "以……為目標",
-      "The campaign is targeting young professionals interested in technology."
-     ],
-     [
-      "lithography",
-      "n.",
-      "微影技術；曝光技術",
-      "Advanced lithography is essential for producing small computer chips."
-     ],
-     [
-      "optimize",
-      "v.",
-      "優化；最佳化",
-      "Engineers work hard to optimize system performance under heavy use."
-     ]
-    ],
-    "p": [
-     [
-      "A Review of Polymer Dielectrics for Redistribution Layers in Interposers and Package Substrates",
-      "Polymers · 2023 · 被引用 78 次",
-      "https://www.mdpi.com/2073-4360/15/19/3895/pdf?version=1695737531",
-      "peer"
-     ],
-     [
-      "Signal Crosstalk in a Flip-Chip Quantum Processor",
-      "PRX Quantum · 2024 · 被引用 64 次",
-      "https://doi.org/10.1103/prxquantum.5.030350",
-      "peer"
-     ],
-     [
-      "Benchmarking End-To-End Performance of AI-Based Chip Placement Algorithms",
-      "arXiv 預印本 · 2024 · 尚未經過同行審查",
-      "https://arxiv.org/abs/2407.15026v2",
-      "pre"
-     ]
-    ],
-    "more": []
-   },
-   {
-    "t": "SK 海力士考慮於馬來西亞設立晶片後段製程設施",
-    "te": "SK Hynix Considers New Chip Back-End Processing Facility in Malaysia",
-    "src": "Reuters",
-    "n": 1,
-    "kind": "主要媒體",
-    "trusted": [
-     "Reuters"
-    ],
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRk9KSndGV2thX1MxWWZBMEhHNmM3Q0UyZ1FUTU1GNTdFc1pwaFRiUXliRTNHTVdTd2F1Y0xBNkpGbzBvMnh4U1YxdFZIUGlEUHU5UXdKdmhpVUd0Mm1wQkx0Q0dWYkEzcjhfXzZzMkdNV19ySVRlcjNKTk8xVzdUTFlUaFhyaWZkZmlZWWRyMmc5OE5NVmdFS0Q4WjdSWnZrMHI3aHRDN18xcVo2VGpLV05wZFN5cHlXTENJOTJJZlpVb2RUeUtkeA?oc=5",
-    "en": "South Korea's SK Hynix is **considering** the setup of a new chip back-end processing **facility** in Malaysia. Back-end operations generally focus on critical semiconductor testing and packaging tasks before final distribution. Expanding manufacturing **capabilities** into Southeast Asia reflects ongoing efforts by major chipmakers to strengthen supply chain resiliency and adjust to changing market environments.",
-    "zh": "南韓半導體大廠 SK 海力士正考慮於馬來西亞設立晶片後段製程設施。晶片後段作業通常專注於產品出貨前至關重要的測試與封裝任務。",
-    "v": [
-     [
-      "considering",
-      "v.",
-      "考慮",
-      "Management is considering expanding operations into new overseas regions."
-     ],
-     [
-      "facility",
-      "n.",
-      "設施；廠房",
-      "The company opened a new manufacturing facility to increase production."
-     ],
-     [
-      "capabilities",
-      "n.",
-      "能力；產能",
-      "Upgrading the machinery improved the factory's production capabilities."
-     ]
-    ],
-    "p": [
-     [
-      "Novel Materials and Processes for Miniaturization in Semiconductor Packaging",
-      "Journal of Artificial Intelligence General science (JAIGS) · 2024 · 被引用 5 次",
-      "https://ojs.boulibrary.com/index.php/JAIGS/article/download/112/80",
-      "peer"
-     ],
-     [
-      "Monolithically Integrated Perovskite Semiconductor Lasers on Silicon Photonic Chips by Scalable Top-Down Fabrication",
-      "Nano Letters · 2018 · 被引用 147 次",
-      "https://pubs.acs.org/doi/pdf/10.1021/acs.nanolett.8b02811",
+      "Semiconductor Nanowires for Artificial Photosynthesis",
+      "Chemistry of Materials · 2013 · 被引用 385 次",
+      "https://www.osti.gov/servlets/purl/1832449",
       "peer"
      ],
      [
@@ -1216,330 +330,1290 @@
     "more": []
    }
   ],
-  "ai": [
+  "optic": [
    {
-    "t": "輝達計劃出租AI系統以防堵晶片走私",
-    "te": "Nvidia Plans to Rent AI Systems to Stop Chip Smuggling",
-    "src": "The New York Times",
-    "n": 10,
-    "kind": "主要媒體",
+    "t": "Ciena 的 DCOM 資料中心平台營收成長，並贏得第二家超大規模客戶",
+    "te": "Ciena Wins Second Hyperscaler Customer for Its Growing DCOM Data Center Platform",
+    "src": "Lightwave Online",
+    "n": 2,
+    "kind": "產業專業媒體",
     "trusted": [
-     "MarketWatch",
-     "TechCrunch",
-     "The New York Times",
-     "The Verge"
+     "Lightwave Online"
     ],
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0lMSFRXWHBQNk8tZ0dfM0JCeDM3dXh6bTJGTUFvYldkenc3N19VZ2gxM1VGWXRpMmJLbFdIenY0cFB5N3hSRU9DZzFEUmNVeEdJYmhBb1J0RkpPTVM2dV9IcTZWcENCMHphTlJsN2tZRXZKNDJ0NDVVYVRSUnBCT0h4bXFLR1NVMWc?oc=5",
-    "en": "Nvidia CEO Jensen Huang has announced a new plan to **combat** chip smuggling and diversion. Nvidia plans to **retain** ownership of its AI cloud systems and rent them rather than sell them to customers. Huang shared this **sweeping** strategy as he appeared before Congress. By keeping control of these new systems overseas, the company aims to stop its chips from being redirected to prohibited regions like China.",
-    "zh": "輝達執行長黃仁勳在向國會報告時，提出了一項防堵晶片走私與轉運的全新計畫。輝達未來將保有海外區域雲端AI系統的所有權，採取只租不售的方式運作。這項全面性計畫旨在遏止晶片被非法轉移至中國等地區。",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZkloVjVoOTFuYXdaQnFoRFhLWGF3X09lTWZFcmdBQWNyUnl5Sko5Q2FNMzFRc1RJV2t4YUs4cWtaUkpUZDhLRUhlYmRrOS1wSTZiTHpIX1hzNjdXeldrd2pMMVc2ZGtSQ05tTklSSEVDSkk3aWx1SHBIOXpNbHZVNVNucHpmMjYxSkZvT2ozbnhyRkRLY3NhbVBnU1lkUGpCUzBjbk96RXRVZnpPZDV1MHlSeUY5aC1mN0E?oc=5",
+    "en": "Ciena announced that revenue from its Data Center Out-of-Band Management (DCOM) platform is rising. The company successfully **ramped** up sales and secured a second **hyperscaler** customer. This growing **revenue** stream shows that large cloud providers need reliable management platforms for their data center facilities. Winning another major client highlights the increasing market interest in specialized infrastructure solutions.",
+    "zh": "Ciena 宣布其資料中心頻外管理（DCOM）平台營收持續上升，並成功獲得第二家超大規模雲端客戶。這項營收成長顯示大型資料中心對專業管理平台的需求日益增加。這代表該公司在雲端基礎架構市場中取得了進一步的進展。",
     "v": [
      [
-      "combat",
+      "ramped",
       "v.",
-      "打擊、對抗",
-      "The government introduced new laws to combat illegal trade."
+      "擴大、加速增長",
+      "The factory ramped up production to meet the sudden increase in customer orders."
+     ],
+     [
+      "hyperscaler",
+      "n.",
+      "超大規模雲端服務業者",
+      "A hyperscaler requires massive amounts of optical bandwidth to support cloud computing."
+     ],
+     [
+      "revenue",
+      "n.",
+      "營收、收入",
+      "The technology firm reported a significant rise in quarterly revenue."
+     ]
+    ],
+    "p": [
+     [
+      "Fully SDN-Enabled All-Optical Architecture for Data Center Virtualization with Time and Space Multiplexing",
+      "Journal of Optical Communications and Networking · 2018 · 被引用 18 次",
+      "https://research-information.bris.ac.uk/en/publications/02b39fda-dee0-431f-8300-f5cd5dcdfd25",
+      "peer"
+     ],
+     [
+      "Electricity demand and grid impacts of AI data centers: Challenges and prospects",
+      "Nexus · 2026 · 被引用 205 次",
+      "https://doi.org/10.1016/j.ynexs.2026.100162",
+      "peer"
+     ],
+     [
+      "Power Management Techniques for Data Centers: A Survey",
+      "arXiv 預印本 · 2014 · 尚未經過同行審查",
+      "https://arxiv.org/abs/1404.6681v2",
+      "pre"
+     ]
+    ],
+    "more": [
+     [
+      "Ciena Says Its DCOM Data Center Platform Ramped Revenue and Won a Second Hyperscaler Customer",
+      "Wisevoter",
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSHIxSWFmT21tWWRYdDU0SS00YTBMTE1qLXRILVN0OW4xWHNzU0Q2VmdNSVlmRXlJVE9kWUtYaTlrajhIWXBsUEJYOHk3YVkzZVZUSUJGbEttQmZnRy1KWUNoQUlfT3R2allOUUdVVWQxT2laRGxDMVNtU3ZYeGdpLU8zcmFlR25OclU1dw?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "當寬頻建設與人工智慧光纖需求產生衝突",
+    "te": "Broadband Expansion and AI Fiber Demands Collide in the Optical Industry",
+    "src": "Fierce Network",
+    "n": 1,
+    "kind": "產業專業媒體",
+    "trusted": [
+     "Fierce Network"
+    ],
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQnd0VkdIRlpMMWx0aUJjbTRWZkloaENPam9iZ3NIeFd2N0V1cVZVRTBMYnZxWlZZekhzZVBPaUJvM001cHRQOVluMlI4NG8zZFphTE44R1RZNUdDNjhDUElqZG1abnRMVG5jd2lPNUlWN1V6SEdJbEFMN3JTQ1FMY1NfalN5dy12OW1Scw?oc=5",
+    "en": "The telecommunications industry is facing a unique challenge as **broadband** projects and AI data center needs grow at the same time. These two sectors both require massive amounts of optical fiber to **expand** network capacity. When these demands **collide**, suppliers must balance **limited** resources and components. Understanding how to manage this shared supply chain is critical for companies deploying optical networks worldwide.",
+    "zh": "隨著寬頻網路建設與人工智慧資料中心需求同時快速成長，兩者對光纖資源的爭奪正面臨衝突。製造商與供應商必須在有限的光纖及零組件資源中取得平衡。這項挑戰考驗著全球電信與網路營運商的供應鏈調度能力。",
+    "v": [
+     [
+      "broadband",
+      "n.",
+      "寬頻",
+      "The government invested heavily in expanding high-speed broadband to rural communities."
+     ],
+     [
+      "expand",
+      "v.",
+      "擴展、擴大",
+      "Telecom operators plan to expand optical fiber networks across the country."
+     ],
+     [
+      "collide",
+      "v.",
+      "衝突、碰撞",
+      "Project schedules may collide if equipment shipments are delayed."
+     ],
+     [
+      "limited",
+      "adj.",
+      "有限的",
+      "Due to limited raw materials, component prices rose sharply."
+     ]
+    ],
+    "p": [
+     [
+      "Fiber-based broadband wireless access employing optical frequency multiplication",
+      "IEEE Journal of Selected Topics in Quantum Electronics · 2006 · 被引用 40 次",
+      "https://pure.tue.nl/ws/files/2270965/Metis197560.pdf",
+      "peer"
+     ],
+     [
+      "Improving rural broadband deployment with synergistic effects between multiple fixed infrastructures",
+      "AJIS. Australasian journal of information systems/AJIS. Australian journal of information systems/Australian journal of information systems · 2016 · 被引用 7 次",
+      "https://journal.acs.org.au/index.php/ajis/article/download/1191/727",
+      "peer"
+     ],
+     [
+      "Photovoltaic-ferroelectric materials for the realization of all-optical devices",
+      "arXiv 預印本 · 2022 · 尚未經過同行審查",
+      "https://arxiv.org/abs/2203.06515v1",
+      "pre"
+     ]
+    ],
+    "more": []
+   },
+   {
+    "t": "評論指出：現代人工智慧基礎架構中被忽略的「失落層」",
+    "te": "Opinion Discusses the Overlooked Missing Layer in Modern AI Infrastructure",
+    "src": "Fierce Network",
+    "n": 1,
+    "kind": "產業專業媒體",
+    "trusted": [
+     "Fierce Network"
+    ],
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZEN5WGIyYmhOb3lGaGdZekFobHNHR0xyN25DTnJTbE9nN1ltX05LYnMxLWx2MXNZc2xmRDBtTmwtRS15Q2RHa3c0SHJKMmNhYXR1b2g2TmlCMzlpSWluYTQ1djAzUlcyVlJLRkdnTlhxcmhXZnRyeWNlZmpzWUhkZ0NWQk5pdw?oc=5",
+    "en": "An industry opinion piece discusses an important issue regarding modern AI development: the **missing** layer in AI **infrastructure**. While most people pay attention to chips and processing power, other physical layers might be overlooked. Optical connections and underlying data transport networks are **essential** components for high-performance computing. Experts argue that identifying and solving these architectural **gaps** will be necessary to build better and more efficient systems.",
+    "zh": "產業評論指出，在現今人工智慧基礎架構的發展過程中，似乎存在著某個被忽視的「失落層」。雖然大眾多半關注晶片與算力，但底層的傳輸與網路層次同樣不可或缺。專家認為找出並填補這些架構缺口，是未來打造更高效系統的關鍵。",
+    "v": [
+     [
+      "missing",
+      "adj.",
+      "缺失的、缺少的",
+      "Engineers found the missing link in the data processing pipeline."
+     ],
+     [
+      "infrastructure",
+      "n.",
+      "基礎架構、基礎設施",
+      "Modern AI systems require advanced optical network infrastructure."
+     ],
+     [
+      "essential",
+      "adj.",
+      "必要的、不可或缺的",
+      "Fast and stable connectivity is essential for cloud-based applications."
+     ],
+     [
+      "gap",
+      "n.",
+      "缺口、落差",
+      "There is a wide gap between current network capacity and future bandwidth demands."
+     ]
+    ],
+    "p": [
+     [
+      "Photonic-Electronic Integrated Circuits for High-Performance Computing and AI Accelerators",
+      "Journal of Lightwave Technology · 2024 · 被引用 129 次",
+      "https://arxiv.org/pdf/2403.14806",
+      "peer"
+     ],
+     [
+      "400‐Gbps/λ Ultrafast Silicon Microring Modulator for Scalable Optical Compute Interconnects",
+      "Laser & Photonics Review · 2026 · 被引用 21 次",
+      "https://arxiv.org/pdf/2509.01555",
+      "peer"
+     ],
+     [
+      "Dalorex: A Data-Local Program Execution and Architecture for Memory-bound Applications",
+      "arXiv 預印本 · 2022 · 尚未經過同行審查",
+      "https://arxiv.org/abs/2207.13219v4",
+      "pre"
+     ]
+    ],
+    "more": []
+   },
+   {
+    "t": "特別報導：機器感知成為當前未受廣泛討論的人工智慧新市場",
+    "te": "Machine Perception Emerges as an Overlooked AI Market in New Report",
+    "src": "Fierce Network",
+    "n": 1,
+    "kind": "產業專業媒體",
+    "trusted": [
+     "Fierce Network"
+    ],
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNkVqd05BUWF6NVk3dDVBNnRDcVluSHF1N1VlWGZSQlp1cjVyVlVLZjZfVERHM3hQZHhjNDkwQXdoSEQtYmZKQ3ctcmRsdEZGVW5yWWlOYVFjQlpvYWtCRTBNUVJjcFZodTVoSVFERGJpa2g0cjFGOVVKRE1hNDNLaXBMNDJrZ0V5VmFzaGQ5QUhZZ2J2MUNtYlFzdkN5Q3FtYlZCWjB1bw?oc=5",
+    "en": "A special report highlights machine **perception** as an AI market that few people are discussing. While generative software usually receives the most media **coverage**, perception technology plays a **vital** role in how machines interact with the real world. This field depends heavily on optical sensors and advanced imaging hardware to collect environmental data. As systems become more **autonomous**, this hidden sector could become a significant area for future hardware growth.",
+    "zh": "一份特別報導指出了「機器感知」這塊目前鮮少被大眾討論的人工智慧市場。相較於生成式軟體獲得的高度曝光，讓機器理解周遭環境的感知技術同樣扮演關鍵角色。該領域高度依賴光學感測器與感測硬體，未來隨著自動化系統普及可望迎來顯著成長。",
+    "v": [
+     [
+      "perception",
+      "n.",
+      "感知、認知",
+      "Sensory devices improve machine perception in difficult weather conditions."
+     ],
+     [
+      "coverage",
+      "n.",
+      "新聞報導、涵蓋範圍",
+      "The product launch received extensive coverage from international media."
+     ],
+     [
+      "vital",
+      "adj.",
+      "極其重要的",
+      "Accurate data transmission is vital for autonomous vehicle safety."
+     ],
+     [
+      "autonomous",
+      "adj.",
+      "自主的、自動化的",
+      "Many companies are testing autonomous robots inside large warehouses."
+     ]
+    ],
+    "p": [
+     [
+      "A survey of sensor planning in computer vision",
+      "IEEE Transactions on Robotics and Automation · 1995 · 被引用 510 次",
+      "https://doi.org/10.7916/d8348w4x",
+      "peer"
+     ],
+     [
+      "Machine Learning in Computer Vision: A Review",
+      "ICST Transactions on Scalable Information Systems · 2018 · 被引用 191 次",
+      "http://eudl.eu/pdf/10.4108/eai.21-4-2021.169418",
+      "peer"
+     ],
+     [
+      "WiCV 2019: The Sixth Women In Computer Vision Workshop",
+      "arXiv 預印本 · 2019 · 尚未經過同行審查",
+      "https://arxiv.org/abs/1909.10225v1",
+      "pre"
+     ]
+    ],
+    "more": []
+   },
+   {
+    "t": "友勁科技跨足人工智慧光收發模組，目標2026年底量產800G產品",
+    "te": "Amigo Technology Enters AI Optical Transceiver Market, Targeting 800G Production by 2026",
+    "src": "digitimes",
+    "n": 1,
+    "kind": "產業專業媒體",
+    "trusted": [
+     "digitimes"
+    ],
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWm1Ea3hYeC1aU0lFLVZGdVBnSDVfWHJwWnRMNTZlWEFzd1dRSVFYRmNYWWc3UXZTbG1STWdRd21xSUNOeTFQYkNHVG41N0l5czBKcGx3dTdYdEdSNWs0c3FsTXkxUnhKbG8yVlBZcGlKdHJ2enJWa0xaZGluaW1wUy1zQXQxbWEwRkRqQmFqa3NFd0tsaGdqWEZB?oc=5",
+    "en": "Amigo Technology is **entering** the market for optical **transceivers** designed for AI applications. The company has set a clear goal to begin **mass production** of 800G modules by the end of 2026. High-speed transceivers are needed to transmit huge amounts of data quickly between servers in modern computing clusters. This strategic move aims to **capitalize** on the rising demand for next-generation optical hardware across the tech industry.",
+    "zh": "友勁科技正式進軍用於人工智慧應用的光收發模組市場，並設定於2026年底前實現800G規格的量產目標。高速光收發模組對於現代算力叢集間的龐大資料傳輸至關重要。這項策略布局旨在掌握科技產業對次世代高速光學硬體的龐大需求。",
+    "v": [
+     [
+      "entering",
+      "v.",
+      "進入、跨入",
+      "The manufacturer is entering new overseas markets to find more buyers."
+     ],
+     [
+      "transceiver",
+      "n.",
+      "收發器、收發模組",
+      "An optical transceiver converts electrical signals into light pulses."
+     ],
+     [
+      "mass production",
+      "n.",
+      "大量生產、量產",
+      "Mass production helped reduce the final cost of the optical component."
+     ],
+     [
+      "capitalize",
+      "v.",
+      "利用、從中獲利",
+      "Hardware makers hope to capitalize on the rapid expansion of AI data centers."
+     ]
+    ],
+    "p": [
+     [
+      "Low Power DSP-Based Transceivers for Data Center Optical Fiber Communications (Invited Tutorial)",
+      "Journal of Lightwave Technology · 2021 · 被引用 160 次",
+      "https://ieeexplore.ieee.org/ielx7/50/9525309/09457175.pdf",
+      "peer"
+     ],
+     [
+      "End-to-End Learning for VCSEL-Based Optical Interconnects: State-of-the-Art, Challenges, and Opportunities",
+      "Journal of Lightwave Technology · 2023 · 被引用 58 次",
+      "https://arxiv.org/pdf/2211.14481",
+      "peer"
+     ],
+     [
+      "Photovoltaic-ferroelectric materials for the realization of all-optical devices",
+      "arXiv 預印本 · 2022 · 尚未經過同行審查",
+      "https://arxiv.org/abs/2203.06515v1",
+      "pre"
+     ]
+    ],
+    "more": []
+   }
+  ],
+  "equip": [
+   {
+    "t": "應用材料在科技股拋售潮中宣布發放每股0.53美元股利",
+    "te": "Applied Materials Declares a 0.53 Dollar Dividend Despite Tech Sell-Off",
+    "src": "GlobeNewswire",
+    "n": 7,
+    "kind": "官方新聞稿",
+    "trusted": [
+     "GlobeNewswire"
+    ],
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMmZPbkdESG1IOXZtZS12N0tJMmlrTzRuNFJRM1djS3dsVERYOXdFODFVVThPWnVBTUphUGVzWW9Ld2NGZk1SYUp6aWhBdlFnaEtna0ktS2xVbDI3Rm5TTDJoU05wdXVaZlRhOS01VHljdGMxdm90M0FJWEpOUU5RQUFEdlJQOHA0YWo3dkFidTVGcWdVU0dXVGJWcVBVem9SSXp5MnVrRGlHV1FhVjJCVlFVOA?oc=5",
+    "en": "Applied Materials announced that its board approved a **quarterly** cash **dividend** of $0.53 per share, payable on March 18. This payment offers investors an estimated 0.7% **yield**. This announcement came as the company's shares fell 9% during a broader tech market **sell-off**. The cash distribution gives shareholders a steady return even when market prices drop.",
+    "zh": "應用材料董事會宣布將於3月18日發放每股0.53美元的季度現金股利，殖利率約為0.7%。儘管近期科技股遭遇拋售潮導致股價下跌9%，該公司仍維持配發現金股利給股東。",
+    "v": [
+     [
+      "quarterly",
+      "adj.",
+      "每季的、一季一次的",
+      "The company reports its quarterly sales numbers every three months."
+     ],
+     [
+      "dividend",
+      "n.",
+      "股利、股息",
+      "Investors like buying this stock because it pays a reliable dividend."
+     ],
+     [
+      "yield",
+      "n.",
+      "殖利率、收益率",
+      "High-dividend stocks often provide an attractive annual yield."
+     ],
+     [
+      "sell-off",
+      "n.",
+      "拋售潮",
+      "Rising interest rates caused a sudden sell-off in technology shares."
+     ]
+    ],
+    "p": [
+     [
+      "The Moderating Role of Dividend Payout on the Relationship Between Working Capital Management and Profitability: Evidence from Japan's Technology Hardware and Equipment Industry",
+      "Journal of International Financial Trends · 2025 · 被引用 7 次",
+      "https://www.nexus-press.com/journal/JIFT/article/2342/view/1",
+      "peer"
+     ],
+     [
+      "CO‐EVOLUTION OF THE ELECTRONICS INDUSTRY: POLICY INTERACTIONS ACROSS THE PACIFIC",
+      "Pacific Economic Review · 2007 · 被引用 7 次",
+      "https://doi.org/10.2139/ssrn.992645",
+      "peer"
+     ],
+     [
+      "Optimal dividend and capital injection under spectrally positive Markov additive models",
+      "arXiv 預印本 · 2022 · 尚未經過同行審查",
+      "https://arxiv.org/abs/2207.02661v2",
+      "pre"
+     ]
+    ],
+    "more": [
+     [
+      "Applied Materials (AMAT) Sets $0.53 Quarterly Dividend, Payable March 18",
+      "TradingView",
+      "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSzFuUUtsSXZBX1c3WnBBSkpnYk15Uk9mUnpNOVVnOUVBQkp4VFJWX3JUcGFjTzFIZ2JaRW91UjFlYWx3NUY5TmJRdzFOUnFMTzZGNVNTSFUyMXM5c0tUVjF5RzlWVGJyOHBvaDktRTlYMDlfYVJnYVBvaXFZZ3V6c09MZUFsckRiRXBSVlh1b2VvV19JS01taU95b1JTVzdpSlN3SmlyUUZYM0pSOEV0UEY3MVB4dlBHNlZtSFFSeTFmdzN6d01yQU13?oc=5"
+     ],
+     [
+      "Applied Materials Announces Quarterly Cash Dividend, Payable on March 18, 2027",
+      "marketscreener.com",
+      "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcWJrbXRNdlphaUg3cVZBX0lNUHpQM2t0YXZoZnh1bWdmNTlkbDRwQ3lReDY1UHN1QWpPVlhPajZ2aU00LXNJWXZNWEtVeTk5SVZlWGg3eFNIei1mSDJVTUlUZldEYlc4X015UE53Sk0tckNCVGgwc09uSWdWSnAwdjZ3VG1QOWVfcEo4TFMzNGFJOGM4T0NNWnlFdlgwQ1NmLTFoVUs4YTZtV1p2aUtUSFl4Um1FVFg1OUtJRGJRRTU1V3hxTjJmUg?oc=5"
+     ],
+     [
+      "Applied Materials (AMAT) Declares $0.53 Quarterly Dividend; 0.7% Yield",
+      "StreetInsider",
+      "https://news.google.com/rss/articles/CBMizwFBVV95cUxNN3c4VU5ETmdnR2JNdHRkbXhLNEh1dE5HMHRybUt3U2w0TUpYaGlWVUZ1cG9OVWxXY1NTZlNQTmhRUExibWotRkJsMlZHVlZ6SVYxZ2owU2hQVjA5aDFvdVR2WXFreGlmbTBTcW45YVNfSDRLeVZJZ3ZWMmJ5RG16WFJ3U3RKVUpvcXU1RHloRlFKc1owV3paWVZGOGY0YmRZV2Z1bmdGOXEwSXVfYnhQekowMEpXMWV5LVhYeTd5T0k1UXRMNGZJVzRzdUdUUGc?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "應用材料與科磊股價在近期申報與反彈後回升",
+    "te": "Applied Materials and KLA Corp Shares Rebound After Recent Filing and Rallies",
+    "src": "TradingKey",
+    "n": 6,
+    "kind": "",
+    "trusted": [],
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMEZvRS1LRmJ0QXFvZVNQUWpzUDlsc2xEVG1YNGVkeUdyd0hIWEpKWVZ6akhwZU8xRkxBcEgyUzh1QWk5NzFKdnFKemQ0ektFdnBCMXlQbW5DekNwbkFZS3N0by1DWFppWUE5dk00SWpSblRQRHlYSGJQUEQxcjlhdHF2VkNrbV9oeFR3?oc=5",
+    "en": "On December 11, Applied Materials stock rose by 3.38%, while KLA Corp gained 3.29%. A Form 4 was recently **filed** for Prabu G. Raja, a key executive at Applied Materials. Following rallies of over 4%, some market reports questioned whether both companies are currently **overvalued**. Despite these valuation **concerns**, both major equipment makers experienced positive daily **trading** momentum.",
+    "zh": "12月11日，應用材料股價上漲3.38%，科磊也上揚3.29%。此外，應用材料高階主管近期提交了Form 4內部交易申報。在兩家公司股價反彈超過4%後，有分析提出估值過高的疑慮，但當日交易動能依然強勁。",
+    "v": [
+     [
+      "filed",
+      "v.",
+      "提交、申報",
+      "The manager filed the required financial forms with the government."
+     ],
+     [
+      "overvalued",
+      "adj.",
+      "估值過高的、被高估的",
+      "Analysts warned that the tech stock might be overvalued after its rapid price increase."
+     ],
+     [
+      "concerns",
+      "n.",
+      "擔憂、疑慮",
+      "High inflation created concerns about future consumer spending."
+     ],
+     [
+      "trading",
+      "n.",
+      "交易、買賣",
+      "Trading volume was very high during the morning market session."
+     ]
+    ],
+    "p": [
+     [
+      "Social Behaviour of Agents: Capital Markets and Their Small Perturbations",
+      "arXiv 預印本 · 2005 · 尚未經過同行審查",
+      "https://arxiv.org/abs/physics/0505086v2",
+      "pre"
+     ]
+    ],
+    "more": [
+     [
+      "Form 4 APPLIED MATERIALS INC For: Dec 09 Filed by: Raja Prabu G.",
+      "StreetInsider",
+      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNckFlTmhwZFQ0RVhYUVg0cDdnMXdnZ1FSRHExeHBXUUlDZWpYNG5GNEluTUc2R29rZmZjaktGOVJqemZlTVNldGRWb0JyeG91eHBUUTZkX1lvNy1sZ0FDck4xa2UxM3BuSGJueS1JWnF5NDlNbm10SENtWUUyYURGMlloOFlMYnhKQkttdmlvZlEteHZROTJSYm50bllXVTQwZzQ1RVZDTHJoSkxabS1WTW11Mzhab2pTcXBROVlLOXJxZw?oc=5"
+     ],
+     [
+      "Form 4 Applied Materials Inc: Prabu G. Raja (President, Semi. Products Grp.) For: 9 December",
+      "Investing.com Canada",
+      "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVi0yWGpzOUljcFZWN0o3NXNPN3ZXZEJZOXdPdW5UTVFLNXd0TTZobFJtWlRENk1LNHBwcGpDbGlzZG5Za1lZSEY2NFN2MTZpdnVWSGt6dXg3M0ZCTWpNRlRpbnBWN1RRNk1jcjhJb2hNbHd0ZFoyaVE1dDU4X09ITXpZOGZYODdSQi01LU5vMUJaRnJKSlpoX3JsZ3dZbFNYZUF1dVdoTFg3VlR3Nzl3NFpHU0dLX3hLdjFQNnQwWjFBOGhtZDFvcmtFTF95alZkTzBZUzN5SnAwZ2FSbkE?oc=5"
+     ],
+     [
+      "Applied Materials, Inc. (AMAT) Options Chain - Yahoo Finance",
+      "Yahoo! Finance Canada",
+      "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeW5zS0E4ZUZJLWdfMzl2NDY0TFA1TnNxSVNhZVJ1akxxdHYzMkxGdUZMMzlURjVFcHUtSVFfaE14bHRDX3NIUy01SnROMFJnWTMzbVVHZXNrckJETXRGRk9BeG5IR3JhZWhnVVhnWjR5dU1ObHRqT3dZX0wxWjZjNHdXNWpobi1TelhWT3ZGN2pvdw?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "科磊週五雖錄得單日漲幅但表現仍落後同業",
+    "te": "KLA Corp Stock Underperforms Competitors Despite Posting Daily Gains on Friday",
+    "src": "MarketWatch",
+    "n": 1,
+    "kind": "主要媒體",
+    "trusted": [
+     "MarketWatch"
+    ],
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOckE0aGhvYzhPWnlWMVJXSGRoS3VjTG1uYUZldGpad3FTcnN2RXJYMng1ZFBOaE03bGdlNlRLNElqVWtVOU5OMlVHNXhBV3pkbUZxckdKa3NDMGQxaGhqSno4MTZzZVJZNk5EMTRrU0ExSUs0eXc4ZnI5d2U1OVg3M08tZEdXUUF2MGloMUlFc3Y5dkU2dHM2eU5tMEF0ZWlMMHNBUnJCeThEWk1uT3o3NmVlZDdBSFZnOGpkRTJETk9Sd0hQM0VIcjB3am1LUzdONkRfUmo3cU1UTDRzdlZmYkt2Uk5ZYTJjOUZ0UDBET3hDMXg5?oc=5",
+    "en": "Shares of KLA Corp recorded daily gains on Friday, but the stock still **underperformed** compared to its industry **competitors**. Even when a company's share price increases, its **relative** strength matters to investors. Market watchers compared KLA's daily **performance** with rival chip equipment manufacturers. The comparison showed that other firms in the semiconductor sector generated stronger gains during the same trading session.",
+    "zh": "科磊股價在週五雖然錄得單日上漲，但整體漲幅仍遜於同行競爭對手。市場觀察人士將其與其他晶片設備商進行對比，顯示其他半導體公司在同一交易日中的表現更為強勁。",
+    "v": [
+     [
+      "underperformed",
+      "v.",
+      "表現不如、表現遜色",
+      "The fund underperformed the broader stock index this year."
+     ],
+     [
+      "competitors",
+      "n.",
+      "競爭對手",
+      "The company lowered prices to attract customers from its competitors."
+     ],
+     [
+      "relative",
+      "adj.",
+      "相對的、比較的",
+      "We need to check the relative cost of these two manufacturing tools."
+     ],
+     [
+      "performance",
+      "n.",
+      "表現、績效",
+      "Good quarterly performance often pushes a company's stock price higher."
+     ]
+    ],
+    "p": [
+     [
+      "Predictive Models for Equipment Fault Detection in the Semiconductor Manufacturing Process",
+      "International Journal of Engineering and Technology · 2015 · 被引用 101 次",
+      "https://www.ijetch.org/vol8/898-T10023.pdf",
+      "peer"
+     ],
+     [
+      "The Implementation of a Smart Sampling Scheme C2O Utilizing Virtual Metrology in Semiconductor Manufacturing",
+      "IEEE Access · 2021 · 被引用 5 次",
+      "https://ieeexplore.ieee.org/ielx7/6287639/6514899/09508983.pdf",
+      "peer"
+     ],
+     [
+      "Interlayer Exchange Coupling in Semiconductor Magnetic/Nonmagnetic Superlattices",
+      "arXiv 預印本 · 2002 · 尚未經過同行審查",
+      "https://arxiv.org/abs/cond-mat/0202377v1",
+      "pre"
+     ]
+    ],
+    "more": []
+   },
+   {
+    "t": "應用材料反彈4%，但近一個月累計跌幅仍達17%",
+    "te": "Applied Materials Rallies 4% but Remains Down 17% Over the Past Month",
+    "src": "Yahoo Finance",
+    "n": 3,
+    "kind": "",
+    "trusted": [],
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXZVNm5aUThXWGtLV3luXzZwM3JlT2dFZ0RBWlpoMGpFVTl6eEZPckdjTUNtdGM5VkxfbTFCNUwtWE1JR0NIdnBOeHpjUnJTTHhXckRBMWpsSEJsZ2d1OS0xX3JaVVJoYzU1V3JSODJsQ291dHpXYWtXUzBZNkNnbUJkNWtFWlpGN084dEtMbmMzelZLUkZOelJwQVpNRm8?oc=5",
+    "en": "Applied Materials saw its shares climb 4% in afternoon trading, recovering from a sell-off driven by interest **rate-hike** worries. However, the chip equipment maker **remained** down 17% over the past month. The semiconductor tool provider had previously led Thursday's market drop. Investors are closely watching the company's stock **trajectory** as broader economic pressures and interest rate concerns **impact** technology equipment makers.",
+    "zh": "應用材料在經歷週四升息擔憂引發的拋售後，股價反彈4%。然而，這家半導體設備大廠在過去一個月內仍累計下跌了17%。投資人正密切關注總體經濟與利率環境對晶片設備製造商後續走勢的影響。",
+    "v": [
+     [
+      "rate-hike",
+      "n.",
+      "升息、提高利率",
+      "The central bank announced another rate-hike to fight rising inflation."
+     ],
+     [
+      "remained",
+      "v.",
+      "依然、保持",
+      "Factory output remained low during the winter months."
+     ],
+     [
+      "trajectory",
+      "n.",
+      "走向、發展軌跡",
+      "The positive earnings report changed the trajectory of the stock."
+     ],
+     [
+      "impact",
+      "v.",
+      "影響、衝擊",
+      "Higher supply costs can severely impact profit margins."
+     ]
+    ],
+    "p": [
+     [
+      "Semiconductors and Modern Industrial Policy",
+      "The Journal of Economic Perspectives · 2024 · 被引用 61 次",
+      "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.38.4.81",
+      "peer"
+     ],
+     [
+      "Validating a Scale for Measuring Students' Perspectives toward Global Citizenship: A Case at a Private University in Vietnam",
+      "Education Quarterly Reviews · 2021 · 被引用 8 次",
+      "https://documents1.worldbank.org/curated/en/347431588175259657/pdf/Improving-the-Performance-of-Higher-Education-in-Vietnam-Strategic-Priorities-and-Policy-Options.pdf",
+      "peer"
+     ],
+     [
+      "Uncertainty and Business-Aware Remaining Useful Life Estimation for Semiconductor Manufacturing",
+      "arXiv 預印本 · 2026 · 尚未經過同行審查",
+      "https://arxiv.org/abs/2609.22160v2",
+      "pre"
+     ]
+    ],
+    "more": [
+     [
+      "Applied Materials Rises 4% After Leading Thursday's Rate-Hike Selloff, but the Chip Equipment Maker Is Still Down 17% in a Month",
+      "24/7 Wall St.",
+      "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVDNSRXFlVllMRUJCcy11MkNVWG05ci0tMlBOTTJvX0xwWkFNZkhWTnlNRkRfN29WRy1iRkJlWEdsTGx6RnVrZHhSd3JCRjl6bFg0ZDBvOElhZWwyLUYyZ0RFMGF2LTZOWmVqRmotYkFOelJ3TUhRMXNKNVk5TldvWXB5RmdBelN5ZXRUTURnNTNjRHRBbXhwYWhXTTJCNm9aOWZSZDB1cVEyQ1pCNC1lN2JYc0JDS2FOVXJEcHdNeVI3SEd4MDlyc3laUFk2ZHdnSVFmdHNteGFKdUVCV1pJOFpPYTZTM3BOaVJDTWlxUk9ncFhVVDllLUFTWnY?oc=5"
+     ],
+     [
+      "Applied Materials rose 4% in afternoon trading but remained down 17% over the past month.",
+      "Pluang",
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZzFxUEw4MUZDa1p1bk04cm9xU0kycm5MYi1BdVJRdWItbjRrQ0hGUElxdWRRQkdpZmdobml5U2ZJN0dCQkFwck1fbnIzZV9FNDc4cUl0WHJzb1E1eE91UXcydnhIQmRGVWQ2UU53dWdUTUt6c2lMc3dmSHFTdWtJMlBrcDZLNjlLQlE4YlRXSGN6dUQtMmc0aA?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "科林研發股價上漲逾3%，表現優於大盤",
+    "te": "Lam Research Stock Jumps Over 3% and Outperforms the Broader Market",
+    "src": "TradingKey",
+    "n": 3,
+    "kind": "",
+    "trusted": [],
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeXpFbjB1X0tkZDQzZ2E3ZU1KcnpQb2RzQjVneUY0ZEFhWFdfRnZNY1d5YWtNTk9FeWpUZ29yV1YtZV9hU3lYaUFyMnpzQUJaVlkxM2FfaWlSbGx0UWtUdTBNWi10TUxGNzlJZ2tGdnA0TV9tdHl2dEg1UC1NbUNtX1Itc0lrN0g2UWVj?oc=5",
+    "en": "Shares of Lam Research **surged** between 2.4% and 3.17% on December 11, successfully **outperforming** the broader market. Financial analysts and investors took note of this strong jump, with reports discussing whether it is a good time to buy the stock. The wafer fabrication equipment maker showed solid **momentum**, standing out as one of the stronger performers among technology companies during the recent trading day.",
+    "zh": "科林研發股價在12月11日上漲2.4%至3.17%，整體表現超越大盤。分析報告指出該股動能強勁，並討論當前是否為買進時機。這家晶圓製程設備商在近期的交易日中表現相對亮眼。",
+    "v": [
+     [
+      "surged",
+      "v.",
+      "飆升、急遽上漲",
+      "The company's shares surged after posting better-than-expected revenue."
+     ],
+     [
+      "outperforming",
+      "v.",
+      "表現優於",
+      "Tech stocks are currently outperforming traditional utility companies."
+     ],
+     [
+      "momentum",
+      "n.",
+      "動能、氣勢",
+      "The rally gained momentum as more buyers entered the market."
+     ]
+    ],
+    "p": [
+     [
+      "Developments of Plasma Etching Technology for Fabricating Semiconductor Devices",
+      "Japanese Journal of Applied Physics · 2008 · 被引用 380 次",
+      "https://iopscience.iop.org/article/10.1143/JJAP.47.1435/pdf",
+      "peer"
+     ],
+     [
+      "Plasma Etching and Deposition for a‐Si:H Thin Film Transistors",
+      "Journal of The Electrochemical Society · 1995 · 被引用 51 次",
+      "https://iopscience.iop.org/article/10.1149/1.2044325/pdf",
+      "peer"
+     ],
+     [
+      "Modeling and simulation of ion energy distribution functions in technological plasmas",
+      "arXiv 預印本 · 2011 · 尚未經過同行審查",
+      "https://arxiv.org/abs/1109.4435v1",
+      "pre"
+     ]
+    ],
+    "more": [
+     [
+      "Lam Research (LRCX) Outperforms Broader Market: What You Need to Know",
+      "Yahoo Finance Singapore",
+      "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUFo5TG42VW9QUDE2RTdqZ2ZtdzFZX21IeEJJS0xRLTlJMEZoMXUwYm1pQTU5dU03cWFoZU9fblU4dnFST28wSjNza1FxX3QzQ05rNHAzb1MyREdKTFZRWm1rRXdadDM0dkN1VUE5VXNObjN5c1dFMWx5dXplTkgtT1hSQ0FmT0pRUUgtMkJ2MA?oc=5"
+     ],
+     [
+      "Lam Research (NASDAQ:LRCX) Stock Jumps 2.4% - Should You Buy?",
+      "MarketBeat",
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX3RqUTdfcDh2UG44cGpienVqMFRLYWxVcU5KMXpkczZUODhYaWJ5ajJDTGZqOEhESVNHTmNIVy1HdmUwYWU2cDIzMlNTU0I5bllnNWtuVW10Yy05a0hhZEpNUGs4akMyNVc5UDBkTVF1eFpUMmo5MTg3eFZLVExnTUFSX0dFVXBDQTNaNVVBeEFtazBkc1l3QWoyVTU3WWZlTmJ6Wmxnc1VyNXhlWE96Nm82X3k?oc=5"
+     ]
+    ]
+   }
+  ],
+  "pkg": [
+   {
+    "t": "SK海力士規劃於馬來西亞興建記憶體晶片封裝廠",
+    "te": "SK Hynix Plans New Memory Chip Packaging Plant in Malaysia",
+    "src": "The Korea Herald",
+    "n": 4,
+    "kind": "",
+    "trusted": [],
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNVUhZdUdId0RueG1mc2h2My0xcmZEaFhSc3l1R1k3bDkxTzkzS2wySDJCVFZFMjdfZ3Fnd3pvbUc0a0JkS3JMbXlabjZtc1pXTUJYQ3drSQ?oc=5",
+    "en": "SK Hynix plans to build a new memory chip packaging and testing plant in Malaysia. This move will help the company **diversify** its memory chip manufacturing footprint across Asia. As its Asian **expansion** continues, the new plant represents a major step in memory chip packaging operations. The project will **strengthen** its production network and packaging capabilities in the region.",
+    "zh": "SK海力士計劃在馬來西亞建立一座記憶體晶片封裝與測試廠。這項投資將有助於公司分散記憶體製造佈局，並持續推進其在亞洲的版圖擴張。",
+    "v": [
+     [
+      "diversify",
+      "v.",
+      "使多樣化、分散",
+      "Companies often diversify their supply chains to reduce operational risks."
+     ],
+     [
+      "expansion",
+      "n.",
+      "擴張、擴充",
+      "The factory expansion will increase the company's monthly production capacity."
+     ],
+     [
+      "strengthen",
+      "v.",
+      "加強、強化",
+      "New investments will strengthen the local manufacturing ecosystem."
+     ]
+    ],
+    "p": [
+     [
+      "A Comprehensive Review of Plasma Cleaning Processes Used in Semiconductor Packaging",
+      "Applied Sciences · 2025 · 被引用 44 次",
+      "https://www.mdpi.com/2076-3417/15/13/7361/pdf?version=1751289578",
+      "peer"
+     ],
+     [
+      "Study of robust package strength characterization of memory packages for handheld application",
+      "Memories - Materials Devices Circuits and Systems · 2022 · 被引用 8 次",
+      "https://www.sciencedirect.com/science/article/pii/S2773064622000123/pdf",
+      "peer"
+     ],
+     [
+      "Package Hermeticity Testing with Thermal Transient Measurements",
+      "arXiv 預印本 · 2008 · 尚未經過同行審查",
+      "https://arxiv.org/abs/0805.0941v1",
+      "pre"
+     ]
+    ],
+    "more": [
+     [
+      "SK Hynix Plans Malaysia Memory Chip Packaging and Testing Plant as Asian Expansion Continues",
+      "TradingKey",
+      "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOGJuY0luMHBQbmlzemdsZUxYZ21yTEl3eDQyeWtwUWNJankxV3l6VFVnb3FpNWk1Q3V2MXZ3N25VTU42RlRLczVHVUluMkpXUWZlRU1ZRFNRdWRLWE5aUjhuTmthWWswY3RCWHVlUjlzUi1fLTM3SWxmVzJaOUJqQW9ORDY0blpUclN2Y2NzNE0wUkNGNmpmVmtsdGJndFRwSWdPRHB1U044SllIbUtmVnFHQnlnMUN4R2ota0tWb1VBMXJxcHppRXR4RUdXSkpzb1psQw?oc=5"
+     ],
+     [
+      "SK hynix to diversify memory chip manufacturing with Malaysia plant",
+      "The Tribune",
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTEFBS3hJOXpybzlSV2p2OWg5Vi1aZEIwd3VIWGFkNEt6M3l1QUFtN3lqWjJRcXRVbjRZbDEtOHRaMFJLUEd2QnI1Y0NibHAyaWltQWRXdC1oMDZpZW01c0ZvOEZFTkM5UXl2MVRoRElOS01uYUFKU29lUl8tY0d1a0kyWllBbWttNl9SdG9YTWZjd05XaExNU1ppX0ZjRE13cTZLMk9Ia2pDcURQSWtOR2l6SGbSAbQBQVVfeXFMTkxBQUt4STl6cm85UldqdjloOVYtWmRCMHd1SFhhZDRLejN5dUFBbTd5aloyUXF0VW40WWwxLTh0WjBSS1BHdkJyNWNDYmxwMmlpbUFkV3QtaDA2aWVtNXNGbzhGRU5DOVF5djFUaERJTktNbmFBSlNvZVJfLWNHdWtJMlpZQW1rbTZfUnRvWE1mY3dOV2hMTVNaaV9GY0RNd3E2SzJPSGtqQ3FEUElrTkdpekhm?oc=5"
+     ],
+     [
+      "SK hynix Plans Memory Chip Packaging and Testing Plant in Malaysia",
+      "Wisevoter",
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSVdzN19wMndzNnR6a0MzZWpuaFNwdU1KSld1R3NMZk5tZGJybWdSYnBocmd2eUZLeGZsaURTNy1mNTdNV0NUYmFLQ2JpMGJ4ejRmWTNZcXJZb0phTlNCZzRuLUk4SGphNFBMS0w5Y0I3N3dsTXJ1NVh5bTZnRVlFRkJDek5mVURGSTU4Qw?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "高頻寬記憶體採混合鍵合技術可能延後至HBM5導入",
+    "te": "Adoption of Hybrid Bonding for HBM Could Be Delayed to HBM5",
+    "src": "digitimes",
+    "n": 1,
+    "kind": "產業專業媒體",
+    "trusted": [
+     "digitimes"
+    ],
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTzg3a2RCWi1uNS0zN2M5dVpnZUNFeEVHaDctUXF3Wm0tRl8xSk1xcFlZaFJ6dXlOaHUycHgxaGVndlgxX0Fnd3dwSWtYcHU3Unp3cFp4R05FX0lEUUFSMnQ5MVJueGJ1am9nRG9IZ2lYSlVhVXY2T1BrRHNsRUEtYTJ4ZVU1dkRDMk92Z1g2M0hwVXV5?oc=5",
+    "en": "The **adoption** of hybrid bonding technology in High Bandwidth Memory might be postponed until HBM5. Industry reports **indicate** that this advanced packaging method could **slip** past earlier generations. Hybrid bonding is an important manufacturing technique for next-generation memory stacks. However, technical challenges or production timelines may delay its practical **implementation** in memory devices until HBM5 arrives.",
+    "zh": "產業消息指出，高頻寬記憶體（HBM）導入混合鍵合（hybrid bonding）技術的時間點可能會延後至HBM5。這項先進封裝技術在更早世代產品的導入進度可能放緩。",
+    "v": [
+     [
+      "adoption",
+      "n.",
+      "採用、採納",
+      "The rapid adoption of new technology helps firms stay competitive."
+     ],
+     [
+      "indicate",
+      "v.",
+      "顯示、指出",
+      "Recent test reports indicate that the new chip performs well."
+     ],
+     [
+      "slip",
+      "v.",
+      "推遲、延後",
+      "The release date may slip to next quarter due to testing delays."
+     ],
+     [
+      "implementation",
+      "n.",
+      "實施、導入",
+      "The implementation of advanced packaging requires precise manufacturing equipment."
+     ]
+    ],
+    "p": [
+     [
+      "Thermal Issues Related to Hybrid Bonding of 3D-Stacked High Bandwidth Memory: A Comprehensive Review",
+      "Electronics · 2025 · 被引用 61 次",
+      "https://www.mdpi.com/2079-9292/14/13/2682/pdf?version=1751459879",
+      "peer"
+     ],
+     [
+      "H3DM: A High-bandwidth High-capacity Hybrid 3D Memory Design for GPUs",
+      "Proceedings of the ACM on Measurement and Analysis of Computing Systems · 2024 · 被引用 7 次",
+      "https://dl.acm.org/doi/pdf/10.1145/3639038",
+      "peer"
+     ],
+     [
+      "StreamBox-HBM: Stream Analytics on High Bandwidth Hybrid Memory",
+      "arXiv 預印本 · 2019 · 尚未經過同行審查",
+      "https://arxiv.org/abs/1901.01328v2",
+      "pre"
+     ]
+    ],
+    "more": []
+   },
+   {
+    "t": "英特爾規劃於一月啟用檳城先進封裝新廠",
+    "te": "Intel Schedules January Opening for Penang Advanced Packaging Plant",
+    "src": "TrendForce",
+    "n": 1,
+    "kind": "產業專業媒體",
+    "trusted": [
+     "TrendForce"
+    ],
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRnFsQzRwd1Bidzc5LTNvSGhuRzRNN1BhTUd1b3ZlMVIwT3FXRk8xZE42VGFTellyUEhsY3hwYjBrNGRsdnZFUWRxY1l4TTlaUzB5a0pxZThPUWhPVUpzdUJfRkc4bjhuazZiU0NUVmh6NERnczdMVTlsWGdHX3Z3Nm1tZEU5cHV5NkE5ejVvdS1pNXgtZ1Jxdmd4LWc5cFk1VnAxclNGTktvcHdqU0t3TW0xLUF1M3BLWjRyM1RQVG10YW9YMFk0Sk5QV2l5d1E?oc=5",
+    "en": "Intel has set a January opening date for its new plant in Penang, Malaysia. This **milestone** is part of the company's global advanced packaging **push**. The new facility will help **accelerate** packaging operations and support next-generation semiconductor products. By opening this plant, Intel aims to **enhance** its worldwide manufacturing presence and meet the growing demand for advanced packaging capacity.",
+    "zh": "英特爾已排定於一月啟用位於馬來西亞檳城的新工廠。這座設施是其全球先進封裝策略的重要推進，旨在強化其全球晶片封裝產能佈局。",
+    "v": [
+     [
+      "milestone",
+      "n.",
+      "里程碑、重大進展",
+      "Reaching full factory production was a key milestone for the project."
+     ],
+     [
+      "push",
+      "n.",
+      "推進、推動",
+      "The company started a major push to expand into overseas markets."
+     ],
+     [
+      "accelerate",
+      "v.",
+      "加速",
+      "Automation can accelerate the chip packaging and testing process."
+     ],
+     [
+      "enhance",
+      "v.",
+      "提升、增強",
+      "Upgrading the machines will enhance overall product reliability."
+     ]
+    ],
+    "p": [
+     [
+      "X-Ray Characterization of Semiconductor Materials and Advanced Packaging: A Perspective on Multidimensional Structural Analysis",
+      "Crystals · 2026 · 被引用 6 次",
+      "https://www.mdpi.com/2073-4352/16/4/265/pdf?version=1776173631",
+      "peer"
+     ],
+     [
+      "Cleaner Chips: Decarbonization in Semiconductor Manufacturing",
+      "Sustainability · 2023 · 被引用 28 次",
+      "https://www.mdpi.com/2071-1050/16/1/218/pdf?version=1703583414",
+      "peer"
+     ],
+     [
+      "Package Hermeticity Testing with Thermal Transient Measurements",
+      "arXiv 預印本 · 2008 · 尚未經過同行審查",
+      "https://arxiv.org/abs/0805.0941v1",
+      "pre"
+     ]
+    ],
+    "more": []
+   },
+   {
+    "t": "Axelera AI 發表用於資料中心推論的雙小晶片 Titania 架構",
+    "te": "Axelera AI Unveils Two-Chiplet Titania Architecture for AI Inference",
+    "src": "Electronics Media",
+    "n": 2,
+    "kind": "",
+    "trusted": [],
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSlR0UG5McGlvUk02cHBDOVlFcDNDU0tmdDVuanF1TmZscFpzY3MxV3VWZ29MN04zS09XU1JrbWtKX0pPVUpXX0pmWHNERU5kcEVtZFRHeUlhdG12QmlmZnNrdFhjSjlnMVlJcTFJV0dXZWdnYXliUkJsV0JFbkRDYV9TNA?oc=5",
+    "en": "Axelera AI has **unveiled** its new Titania chip **architecture** designed specifically for data centre AI **inference**. The design features a two-chiplet **configuration** to handle demanding artificial intelligence workloads efficiently. By using multiple chiplets in a single package, the company can deliver specialized computing power for server environments. This architecture highlights the growing role of multi-chiplet packaging in data centre inference hardware.",
+    "zh": "Axelera AI 正式揭曉專為資料中心人工智慧推論打造的 Titania 晶片架構。該設計採用雙小晶片（two-chiplet）配置，以高效因應繁重的人工智慧運算需求。",
+    "v": [
+     [
+      "unveil",
+      "v.",
+      "揭露、推出",
+      "The manufacturer will unveil its latest processor at the conference."
+     ],
+     [
+      "architecture",
+      "n.",
+      "架構、結構",
+      "The new chip architecture improves energy efficiency significantly."
+     ],
+     [
+      "inference",
+      "n.",
+      "推論",
+      "AI inference requires high memory bandwidth and low latency."
+     ],
+     [
+      "configuration",
+      "n.",
+      "配置、佈局",
+      "Engineers tested a dual-die configuration to boost overall performance."
+     ]
+    ],
+    "p": [
+     [
+      "Chiplet-Gym: Optimizing Chiplet-Based AI Accelerator Design With Reinforcement Learning",
+      "IEEE Transactions on Computers · 2024 · 被引用 35 次",
+      "https://arxiv.org/pdf/2406.00858",
+      "peer"
+     ],
+     [
+      "Simba: scaling deep-learning inference with chiplet-based architecture",
+      "Communications of the ACM · 2021 · 被引用 38 次",
+      "https://dl.acm.org/doi/pdf/10.1145/3460227",
+      "peer"
+     ],
+     [
+      "Gemini: Mapping and Architecture Co-exploration for Large-scale DNN Chiplet Accelerators",
+      "arXiv 預印本 · 2023 · 尚未經過同行審查",
+      "https://arxiv.org/abs/2312.16436v1",
+      "pre"
+     ]
+    ],
+    "more": [
+     [
+      "Axelera AI Unveils Titania Chip Architecture for Data Center AI Inference",
+      "Wisevoter",
+      "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdUNLWnM2MTdkczVVVTlfcGZfcDh1S0Jja0VjUUx0UGFnZjkwajVOcFNLdGtSZDN4SW9leVloWWg1YWNRNlBvY3lyMG1Ia0JTcGkzM2owcUNMUGszcVQ2SEluTkttaEVyakdKY24yVThwOHlrQ1Eyd3FHUUd1b0RZTUVHd1U1Rm1PaXc?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "Sancode Semi 與奧迪沙邦政府簽署半導體封裝中心備忘錄",
+    "te": "Sancode Semi Signs MoU with Odisha for Semiconductor Packaging Centre",
+    "src": "scanx.trade",
+    "n": 2,
+    "kind": "",
+    "trusted": [],
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdjEyRUdzT2c4elRtTG1CVFFoRzdVYXA3eDVBQnB0bS1nNlVmLTRtMjFGMVcxVDdaai1BZjVRNHl6T0ctRUJORVplTURJbnVWNTJxeVZ4ZUx1OXdIYndtM19mX3RxbDR3SUlkWFZpd0I3NXFPWWt5YTVaRnVOdU9FOVU5UGZYTng0eGZBS3pVZjBCUl9zNERpMUZubXBkWTFyWU1DUWthYjkxQnk2c3hyWVBselVWQ1VzbWFMaElTMA?oc=5",
+    "en": "Sancode Semi has signed a Memorandum of Understanding with the Odisha government to establish a semiconductor packaging centre. This **partnership** marks a new step in developing regional chip manufacturing **infrastructure**. The planned facility will focus on semiconductor packaging operations to serve the growing industry. Working with local **authorities** helps the company secure support for building and **maintaining** the packaging facility in the state.",
+    "zh": "Sancode Semi 與印度奧迪沙邦政府簽署合作備忘錄（MoU），規劃興建一座半導體封裝中心。這項合作標誌著推動當地晶片製造基礎設施的重要一步。",
+    "v": [
+     [
+      "partnership",
+      "n.",
+      "合作關係、夥伴關係",
+      "The company formed a partnership with the local university for research."
+     ],
+     [
+      "infrastructure",
+      "n.",
+      "基礎設施、基礎建設",
+      "Building modern infrastructure is vital for semiconductor manufacturing."
+     ],
+     [
+      "authority",
+      "n.",
+      "當局、官方機構",
+      "The firm obtained permits from local authorities before starting construction."
+     ],
+     [
+      "maintain",
+      "v.",
+      "維護、維持",
+      "Technicians must maintain cleanroom standards to prevent defects."
+     ]
+    ],
+    "p": [
+     [
+      "Novel Materials and Processes for Miniaturization in Semiconductor Packaging",
+      "Journal of Artificial Intelligence General science (JAIGS) · 2024 · 被引用 6 次",
+      "https://ojs.boulibrary.com/index.php/JAIGS/article/download/112/80",
+      "peer"
+     ],
+     [
+      "Data Augmentation With CycleGAN to Build a Classifier for Novel Defects From the Dicing Stage of Semiconductor Package Assembly",
+      "IEEE Access · 2023 · 被引用 7 次",
+      "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10231323.pdf",
+      "peer"
+     ],
+     [
+      "Interlayer Exchange Coupling in Semiconductor Magnetic/Nonmagnetic Superlattices",
+      "arXiv 預印本 · 2002 · 尚未經過同行審查",
+      "https://arxiv.org/abs/cond-mat/0202377v1",
+      "pre"
+     ]
+    ],
+    "more": [
+     [
+      "Sancode Semi, Odisha government sign MoU for semiconductor packaging centre",
+      "ET Manufacturing",
+      "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa2NwZmZXcDlxOHlYdzNCbEJmNHVUcGprc0FBaTFSZWRnQjRvaWdoQUFnd3p0RkRiSHBuVTZwNUl2ZjJDM29KRV9aNTF1Z1dGOWVrRXoxLWFZN2M4eXY2MXJMQkJSQll5RFp6bU83YlhUZWgzNjBMYW9BY25GeTBnVHVIbG84XzdjbDF6eDdiZnoxNWhnLTdjeTF3Z3hNejdDRDRBTWJzeHVsbVBYcE41bjh2VXpfTWo4Vk1TM1ZidjRjdWRpVlZOMzg2RWV0U1c5TDJIY3VZeXlnZmY2TU9MZENn0gHnAUFVX3lxTE0tTlU4UnhVUU5yZEZwR2J6eVpqOThzdWM3anhoTjdwUjQyOVZEaEZYZkFMRlY5b3pQaWtzSUF4MHVzRFdGY3ZNX3YteERyRmt2UkRpcFhxTDNubVZ0dkRUY2dSd25VWWZldVlBRlZiX2pYUWx3RzdGVGgxNUFzWEFqUW5Bd2FYNmhVWXhTTGFLS0xLdkp1Ym05R1l2Q1ZzdlBqTnk0UlotbkJzNnVEeUktMHk5eDBhbDNLZXJhOFZDWEMxQzRqOXVRUFIySl9XNVdBRFRmNXFFZ21HRmxCcDM5d3JOb1BHdw?oc=5"
+     ]
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "t": "輝達計劃改採租賃 AI 晶片模式以遏制走私",
+    "te": "Nvidia Plans to Lease AI Chips to Stop Smuggling",
+    "src": "Tom's Hardware",
+    "n": 5,
+    "kind": "產業專業媒體",
+    "trusted": [
+     "Tom's Hardware"
+    ],
+    "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNU2p4V2hQRWRJUW5JZ1pxNWRjR09JR1d5TzAwMU5PbzlBZVV3M3I2UnNkT0NCeGtDcGVfRGxldG1UTlNCTlNJV0ZiVTNGcHB3ckQ1V1JocDZ1YWNUcUNodEV2NGZBalQ0b2JCcmFsd3d2bENFNTVvdEppSkpfaFBrOVBqMDB2ZGNUaEZDTzNKQlRNQk1vY3ZrbVZHZnI0NGstZ0QxRnZITGdwY1JqY2FKd0FidzcwbThYLU1sXzlCa2I1MXI5eDJqcmhtLUpQOGZGVGpQRTNveXduSThMVW05MkdwUW93NTZ1Z1hPLWdpVFhrNlhxUzR6eGdocU9HWFgzdDdYazFXVkt4NVhsSTViU2xVeXNPVGp1aHhjbUNscm01eWhTWWZrZ3A5Uk5NbDVkMlVUejFfWm5mMjdWUlFJZHl6ZFZybkdiMWxKU2FhazU1eC05akdWOHpNTFZlSnR2WlBhMHVxLTFUV080TGdfaGtRSUxiYWYwVFdxaUl6V3VtbWdBaWd4TGRkajg1d21xTEFoTVBrNF82dG5tRnVEUHFZWllCZU8wVWc?oc=5",
+    "en": "Nvidia plans to change its distribution strategy by **leasing** advanced AI chips rather than selling them to regional cloud providers. Under this model, the chipmaker will **retain** ownership of systems for their entire useful lifespan, beginning with the Vera Rubin architecture. Nvidia hopes this **compliance** measure will tackle chip **smuggling** and curb diversion to China. Overseas cloud providers will access computing power without buying the physical hardware directly.",
+    "zh": "輝達計劃向區域雲端服務供應商出租先進 AI 晶片而非直接販售，並將從 Vera Rubin 架構開始，保有晶片整個使用年限內的所有權。這項合規商業模式旨在打擊晶片走私，並遏制硬體流入中國。海外業者未來將在未持有實體晶片的情況下使用運算資源。",
+    "v": [
+     [
+      "leasing",
+      "n.",
+      "租賃",
+      "Car leasing has become very popular among young drivers."
      ],
      [
       "retain",
       "v.",
-      "保留、保有",
-      "The company decided to retain ownership of the property."
+      "保留／保有",
+      "The company will retain ownership of the building after signing the contract."
      ],
      [
-      "sweeping",
-      "adj.",
-      "全面的、廣泛的",
-      "The manager announced sweeping changes to the department."
+      "compliance",
+      "n.",
+      "合規／法規遵循",
+      "The firm established a new team to ensure compliance with export laws."
+     ],
+     [
+      "smuggling",
+      "n.",
+      "走私",
+      "Police officers worked together to stop the smuggling of illegal goods."
      ]
     ],
     "p": [
      [
-      "Cloud computing in supply chain management: Exploring the relationship",
-      "Management Science Letters · 2023 · 被引用 155 次",
-      "https://doi.org/10.5267/j.msl.2023.4.003",
+      "Additive Manufacturing for Remedying Supply Chain Disruptions and Building Resilient and Sustainable Logistics Support Systems",
+      "Sustainability · 2025 · 被引用 24 次",
+      "https://www.mdpi.com/2071-1050/17/6/2783/pdf?version=1742530217",
       "peer"
      ],
      [
-      "Optimizing FMCG supply chain management with IOT and cloud computing integration",
-      "International Journal of Management & Entrepreneurship Research · 2024 · 被引用 164 次",
-      "https://fepbl.com/index.php/ijmer/article/download/1689/1936",
+      "Securing Industrial Control Systems: Components, Cyber Threats, and Machine Learning-Driven Defense Strategies",
+      "Sensors · 2023 · 被引用 185 次",
+      "https://www.mdpi.com/1424-8220/23/21/8840/pdf?version=1698680006",
       "peer"
      ],
      [
-      "Advanced Drone Swarm Security by Using Blockchain Governance Game",
-      "arXiv 預印本 · 2021 · 尚未經過同行審查",
-      "https://arxiv.org/abs/2112.15454v4",
-      "pre"
-     ]
-    ],
-    "more": [
-     [
-      "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "The Verge",
-      "https://news.google.com/rss/articles/CBMijAFBVV95cUxPanRDaFVEX2xDQkVOdzdrQ0g5MlotUUxZWHpLQXY4S05MWHlUdGhRUlJuZWwzS3VxZkFVaVo0UEpnS3ZPUlVWU1BGMGRPZ3A4OFBmN0RTTWNvQ0VWOTZEUVVleVVBM0tkUURFXzY4MjRwOFJJZTdzWkluUWN1VkpJQnV6amVHbVBnTndNYg?oc=5"
-     ],
-     [
-      "Jensen Huang Says Nvidia Plans to Rent Rather Than Sell AI Systems to Combat China Smuggling",
-      "Benzinga",
-      "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN1RBTXhVM2t6X2lTNE1tU1FUS0ZjRTV0OUk3SzBBNURMUDItNzZ0em0yeDJmOTVZWTBtS1UxRnl1VzJoRUQ1QkkybExRaXJjY0tmdi1PYVpyWG5RSlYzMVpRNGk4bFVHQ2lCeWZTWWtmSlYxVmRpWTQzV2lBS1laLUtIdnBEU0xwNll1VV96Qk1WMnhsMl9uSWxHeDBoeWQyZnk4SXhrTQ?oc=5"
-     ],
-     [
-      "Nvidia Plans to Keep Ownership of New AI Systems for Regional Clouds Overseas",
-      "The Defiant",
-      "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSnhWMzlNNDRlc0RGb3hLblVvdlE1LW0tcFpZRVhWS3pJMU5LeTNSTDZ5eEJsN0h1Nm9aLU1VSHQwZXJSc0dWcklVUWZRYnhjZUZ1MWo1LWxMVnJVUnZoVzQ2aTBTMVNXSVk4TG9XUXpoNzVzd3JwdE5JaVY4eUhrNlNNX2wzTDdkakxrcklkdi1GVktxUVFfN3cwRjNLNW1namVNNTlSN09uLWFlT1V0Rw?oc=5"
-     ]
-    ]
-   },
-   {
-    "t": "輝達股價回吐黃仁勳驚喜回歸後的所有漲幅",
-    "te": "Nvidia Stock Erases Gains Following Jensen Huang's Return",
-    "src": "The New York Times",
-    "n": 3,
-    "kind": "主要媒體",
-    "trusted": [
-     "CNBC",
-     "The New York Times"
-    ],
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFSHBSdEZOc3o0UHJHaF9BZDN5S0tyN3YxSXBLT1h1SFVfQ3hzdkRaWDl4NHI1R21KaHg5cEhwTHUtWjNaZG1Ib1VWUTg3UkRPM0FnQ1NubklrMU1kRE9FRTZxdUpWUDN4Rlk1VjFwZ0NucjhJeDhiLUs5UDdweDg?oc=5",
-    "en": "Nvidia's stock has erased all recent gains that were **sparked** by Jensen Huang’s surprise return. Even though the company announced plans to **tighten** control over its AI hardware to **curb** chip smuggling into China, investors reacted cautiously. Market confidence had previously risen when Huang returned, but the shares have now lost those earlier increases. The recent policy changes and legal scrutiny have kept the stock under pressure in financial markets.",
-    "zh": "輝達在執行長黃仁勳意外回歸後所帶動的股價漲幅，目前已全數回吐。儘管該公司計畫加強管控AI硬體並保留所有權以抑制走私，市場反應依舊謹慎。投資人對相關監管與營運政策變動保持觀望，使股價回落至先前的水平。",
-    "v": [
-     [
-      "spark",
-      "v.",
-      "引發、帶動",
-      "The exciting announcement sparked strong interest from investors."
-     ],
-     [
-      "tighten",
-      "v.",
-      "加強、收緊",
-      "The school decided to tighten security rules on campus."
-     ],
-     [
-      "curb",
-      "v.",
-      "抑制、控制",
-      "New measures were introduced to curb inflation."
-     ]
-    ],
-    "p": [
-     [
-      "Digital transformation, financial performance and firm valuation: The moderating effect of environmental risk",
-      "Journal of Climate Finance · 2025 · 被引用 34 次",
-      "https://www.sciencedirect.com/science/article/pii/S2949728025000161/pdf",
-      "peer"
-     ],
-     [
-      "Do Executives' Backgrounds Matter to IPO Investors? Evidence from the Life Science Industry",
-      "PLoS ONE · 2013 · 被引用 8 次",
-      "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0060911&type=printable",
-      "peer"
-     ],
-     [
-      "Understanding stock market instability via graph auto-encoders",
+      "Exploitation of material consolidation trade-offs in multi-tier complex supply networks",
       "arXiv 預印本 · 2022 · 尚未經過同行審查",
-      "https://arxiv.org/abs/2212.04974v1",
+      "https://arxiv.org/abs/2210.11479v3",
       "pre"
      ]
     ],
     "more": [
      [
-      "Nvidia stock erases gains sparked by Jensen Huang’s surprise return",
-      "CNBC",
-      "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3NvSnJMeUpEZFpESG1xUHdjd2ZCQ3JMUUZHQi1XUk11Uk5PbVcwcGF2ZWFUZGR3dnhNekdjNmYwZkJjSXpMM1BsZ1U0WTdBekQ2bGM1NEhYbmJUZWhCcnNpRWR0eDV2R0tGX00yRnFGMUl0MFI0UTU3TFV6VVluS1VZbjI4Qk5ZNV9POFdRak10YWh1T0VrdUZDWW9yRGx6ZFQzTVBXdmFwOU50?oc=5"
+      "Nvidia to retain ownership of AI systems sold to regional cloud providers",
+      "TechTarget",
+      "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLUotNWh5dXp4SHh6ZWVhaWc5WXp3NmZFU3N1WVRoY2RrdVBCVW14TWNvXzFXV3RZblRudmNtUWtOYkw5djFtc05kZGExeXljYXJhRlRUaEIyZHQ2Nm1mQ2w1U2VwSEN6TDhPWndWNzdCQXBzY0JzN0lraVlFZjZzUV9fcEFEMHVudUVDMDFmaW1UR2wxTHZ5QjNETHhoeW8wWVR6M1R4LW5EbkloMDkycVo3Zw?oc=5"
      ],
      [
-      "Nvidia To Tighten Grip On AI Hardware, Retaining Ownership To Curb China Chip Smuggling: NVDA Stock Erases Gains From Huang’s Return",
-      "TradingView",
-      "https://news.google.com/rss/articles/CBMimwJBVV95cUxQZXY3V0kyRmlnN0RuQVducnlfa0VDM2ljQjl3UHFnOTgwTGxUYWx5VXBSOUxDcnVwcEJEOUNlX0NwTTQ3Xy1sOF9pOUNBdzc5cnpKMHZhYnZFcTZVYS1hdUtfc1ZQZ0FhV05GajBaNEFaZmF1YTY3NE9OZm44X3RmNnBSX1JVRlV5SDhZc2lvVWVnb0ljdXhOcXQwYTBDdGRta1lqWjhIZXVxb1J5MlI5S1RPSXR6MUdQUVlXOXM5T3NST01MZG5iQnk5REdmZ1FPUnBMM0c2Y2dBUzJSLW5HTUxfdXhzVGs4MWdXaFBSdG9PQ3RPTkhMaFRVeWZYVjIwLUVHWldTU2JSU0dFSlNEZHVlZlVrdkh2T1hZ?oc=5"
+      "Nvidia Plans to Lease Rather Than Sell Certain AI Systems",
+      "Coinpaper",
+      "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ3dJN3FfZkpLS1k0N3liYXFpMUZXNlJCOEMwdzlpQUp6VFd1VmhUV05zS1lWdXQzMzhxMmFHRExqVWMtekY2TGl3RVlQMmVXTXZsMDBJQkltcWJuN1hha0VoX1VZaGNTWEZad3RPdlRvcVdMZXA3ODBiSVpwb2JuMFdCQjgxSlRmdUpsdFVn?oc=5"
+     ],
+     [
+      "Nvidia plans to own AI systems it ships to overseas cloud providers",
+      "Quartz",
+      "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oOXhkVjBBa0hoeW5DUGl4Z0Z4WFppeTJZRWI1eFo5YXlNS1BoTVdOWXBscEdlSVVHRFRxNU51V2RNWU1pZnI3eDNYYWRVU0c2Mlg0a0ZoWW56MXEtNmgxaHFYeWo4WTVHM2ZwUWlTeHY0cGlwVHo0?oc=5"
      ]
     ]
    },
    {
-    "t": "Anthropic 執行長阿莫迪獲選《時代雜誌》2026年度風雲人物",
-    "te": "Anthropic CEO Dario Amodei Named TIME's 2026 Person of the Year",
-    "src": "Real Patriotism with Terry Moran",
-    "n": 7,
-    "kind": "",
-    "trusted": [],
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13WlFpY183dVFFX0c1QkNZa2thVGVKXzBRMFBDVE9CVHdLZjQ5X1BPZjJUVnc3Ul93b0RINDcyVm9ucDMwTjB0cmV6a2hETHZ2by1NWnRQMVI1SkNRLWVLT1BvZUZIQlM0TnMtX1pmU0pINUkzdUl3?oc=5",
-    "en": "Time Magazine has named Anthropic CEO Dario Amodei as its 2026 Person of the Year. Amodei, a San Francisco **native**, leads one of the most prominent companies in the artificial intelligence industry. The magazine's decision **highlights** his significant **influence** on modern technology and AI development. This major recognition shows how leaders in AI research have become central figures in global business and society today.",
-    "zh": "《時代雜誌》宣布將 Anthropic 執行長達里奧·阿莫迪（Dario Amodei）評選為2026年度風雲人物。出生於舊金山的阿莫迪帶領這家頂尖AI公司，展現了強大的產業領導力。這項殊榮也凸顯了人工智慧領域領袖對當前全球科技與社會的深遠影響。",
-    "v": [
-     [
-      "native",
-      "n.",
-      "出生於某地的人、本地人",
-      "She is a native of New York who now lives in London."
-     ],
-     [
-      "highlight",
-      "v.",
-      "凸顯、強調",
-      "The annual report highlights the importance of teamwork."
-     ],
-     [
-      "influence",
-      "n.",
-      "影響力",
-      "Social media has a huge influence on young people today."
-     ]
-    ],
-    "p": [
-     [
-      "Creative Problem Solving in Artificially Intelligent Agents: A Survey and Framework",
-      "arXiv 預印本 · 2022 · 尚未經過同行審查",
-      "https://arxiv.org/abs/2204.10358v1",
-      "pre"
-     ]
-    ],
-    "more": [
-     [
-      "Dario Amodei: Person of the Year 2026",
-      "Time Magazine",
-      "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CcE50QUNldDl5ZDRqVG9TazhicHB0UVBVSzNwY256WnhvSzVpNzRsNkNKY01pZWlHVElUMHJJeVJ3bTlrNXJZN0dMU1NIcWNDbDZYaE1GTXd5bDd3TmtfS1NGeWVhT29wX3VMRUJ1bDc5T21CSUU3X0VvLUVxQQ?oc=5"
-     ],
-     [
-      "Why Dario Amodei Is TIME’s 2026 Person of the Year",
-      "Time Magazine",
-      "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQS11NWxuRlI4eHRLNUdpY0FWSmNJNXhEOHg0bk54Xzg3b0xWOW1uTHltaDhrTHpPQVFWc2lKcVdLZFVzMlBQX19hanlvRU1YYjRLX244ZjlKNklXSjk3QlNUSTBmdmxxZFRVYWtwQVA1bG5xN2hUVlR3YTVYTDFrVlc3QkFSX2c?oc=5"
-     ],
-     [
-      "Why Time named Anthropic CEO Dario Amodei its 2026 Person of the Year",
-      "Scripps News",
-      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMl9Ua2M1VVJjM1NZZXlVU0tPTFE4MmRrWC05dWQ3RVhSUzRZaF9OMmRydUlpS0Y5d2lieF85VWhHVmtrUVQwNUtzVmN6XzdCemZHNHdUQ2xRRUE5SlgxT2lSUjlMM2gwa0J4YUo5ZTBmV3hSQnJkaDN3d2ZHMklLa1NFYnFTQ3gybWtyRnJyc3g1b3ZVSzZNN3ZCZUpGVFlDTkhYeFVINlA?oc=5"
-     ]
-    ]
-   },
-   {
-    "t": "因資金短缺，Anthropic 相關數據中心興建工程暫停",
-    "te": "Anthropic Data Center Construction Paused Over Funding Shortage",
-    "src": "MarketWatch",
-    "n": 2,
-    "kind": "主要媒體",
-    "trusted": [
-     "MarketWatch",
-     "Reuters"
-    ],
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd0dSUl82eEN2UnQ1VFBTOUVGV3o5ZHh1cjZWOGMxbzJVQ3hXTzczWEllZ1NWVzZ1NEU4OUtiZmJFWTlMbFdOV1Fzbi1yN0RzcVg1N21BSW92VHVlTVlHQkVRbHlBaVloX3ZDaTdZTGtYcENLSmdyRGU4b1FYZS13Ujh5MXc3YWhzNDdWdVRFY1Z4LTJtZl8wQmZ5enlCa3hNQVVWVy1IMllKMUl5cGI3enNZcFdRZnVUOTZxNmdkSzFqUC1MeGhzaDZrRnVzSlppLVEwUFk4MzdXUkVkRUVMbXBVMTIyZw?oc=5",
-    "en": "A huge 44.6 billion dollar AI deal involving Anthropic is now at **risk**. Nvidia-backed infrastructure company Nscale has decided to **halt** construction work on a major data center. The project was **paused** due to a severe funding crunch. Without sufficient financing to continue building, the future of the multi-billion-dollar partnership between these tech companies remains uncertain until new capital can be secured.",
-    "zh": "由於面臨資金短缺問題，獲得輝達投資的 Nscale 已暫停為 Anthropic 興建大型數據中心的工程。這項突如其來的停工，讓一筆價值高達446億美元的人工智慧協議面臨不確定性。在獲得新資金注入之前，該基礎設施專案的後續進展仍有待觀察。",
-    "v": [
-     [
-      "risk",
-      "n.",
-      "風險、危險",
-      "Smoking poses a serious risk to your health."
-     ],
-     [
-      "halt",
-      "v.",
-      "暫停、中斷",
-      "Bad weather forced the workers to halt the construction."
-     ],
-     [
-      "pause",
-      "v.",
-      "暫時停頓",
-      "You can pause the video if you need to take notes."
-     ]
-    ],
-    "p": [
-     [
-      "The Revolution of AI in Enhancing Infrastructure and Facilities Management",
-      "Cuestiones de Fisioterapia · 2025 · 被引用 17 次",
-      "https://cuestionesdefisioterapia.com/index.php/es/article/download/3562/2589",
-      "peer"
-     ],
-     [
-      "Smart Infrastructure: Leveraging IoT and AI for Predictive Maintenance in Urban Facilities",
-      "SAMRIDDHI A Journal of Physical Sciences Engineering and Technology · 2025 · 被引用 30 次",
-      "https://smsjournals.com/index.php/SAMRIDDHI/article/download/3394/1720",
-      "peer"
-     ],
-     [
-      "Cognitive Infrastructure: A Unified DCIM Framework for AI Data Centers",
-      "arXiv 預印本 · 2026 · 尚未經過同行審查",
-      "https://arxiv.org/abs/2601.04750v1",
-      "pre"
-     ]
-    ],
-    "more": [
-     [
-      "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
-      "Reuters",
-      "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5"
-     ]
-    ]
-   },
-   {
-    "t": "輝達執行長就安全問題上的判斷失誤致歉",
-    "te": "Nvidia CEO Apologizes for Poor Judgment on Security Matters",
-    "src": "Bloomberg",
+    "t": "OpenAI 推出具備動態與聲音感知能力的 GPT-6.3 Astra",
+    "te": "OpenAI Unveils GPT-6.3 Astra With Motion and Sound Perception",
+    "src": "CNBC",
     "n": 4,
     "kind": "主要媒體",
     "trusted": [
-     "Bloomberg"
+     "CNBC"
     ],
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHFSVk85NWlfWUZIUXNWb2QzREZZak5teE9CVVRFTHBRSy0tbEo1aGtRUHZheF9WemJOVXE0VWtNd19BQVRxdVlPNl9HNThDcDFsMXdxbVZua0FXbjFkTFFSSTQ0QThVampDenFldmRBMVZGb2RCR0JPa3hNWU9PeWxuSGxQdUZMV0pIc1h5eTBzWWx4Ym1IVEVrTGFkRnQtTVpucUVfLVJUVzdnZlhzaUI4Z2hVdw?oc=5",
-    "en": "Nvidia CEO Jensen Huang has apologized for using poor **judgment** regarding China security issues. In a formal message to the congressional Intelligence Committee, Huang **admitted** his past mistakes. He also **outlined** new safeguards for future chip sales to prevent unauthorized access. The semiconductor chief hopes these stricter rules will address national security worries and restore trust with government officials monitoring foreign trade.",
-    "zh": "輝達執行長黃仁勳在一份給國會情報委員會的訊息中，針對涉及中國安全的「判斷失誤」公開致歉。黃仁勳承認了相關缺失，並概述了未來晶片銷售的新安全防範措施。此舉旨在化解國會對國家安全問題的疑慮，並加強技術出口的監管。",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5",
+    "en": "OpenAI officially **unveils** its new model, GPT-6.3 Astra, following a **lukewarm** reception to its previous release. According to the company's system card, GPT-6.3 Astra can **perceive** both motion and sound. This introduction marks another major step forward in artificial intelligence capabilities, giving the software the ability to process physical movement and audio information in real-world scenarios. Users and developers are watching closely to see how effectively the system performs.",
+    "zh": "在上一代模型反應相對冷淡之後，OpenAI 正式發表了全新的 GPT-6.3 Astra 模型。根據官方系統說明文件，該模型具備感知動態與聲音的能力。這項新功能使軟體能夠在實際情境中處理肢體動作與音訊資訊，引發開發者廣泛關注。",
     "v": [
      [
-      "judgment",
-      "n.",
-      "判斷力、評判",
-      "Trust your own judgment when making important decisions."
+      "unveil",
+      "v.",
+      "推出／發表",
+      "The smartphone maker plans to unveil its new device next week."
      ],
      [
-      "admit",
-      "v.",
-      "承認",
-      "He was honest enough to admit his mistake."
+      "lukewarm",
+      "adj.",
+      "冷淡的／不熱烈的",
+      "The new software update received a lukewarm response from customers."
      ],
      [
-      "outline",
+      "perceive",
       "v.",
-      "概述、略述",
-      "The director outlined the goals for the new project."
+      "感知／察覺",
+      "Advanced sensors allow autonomous vehicles to perceive objects in the dark."
      ]
     ],
     "p": [
      [
-      "Security Threats, Countermeasures, and Challenges of Digital Supply Chains",
-      "ACM Computing Surveys · 2023 · 被引用 166 次",
-      "https://hal.science/hal-04401069v1/document",
+      "Audio–visual perception‐based multimodal HCI",
+      "The Journal of Engineering · 2018 · 被引用 7 次",
+      "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/joe.2017.0333",
       "peer"
      ],
      [
-      "Product safety and security in the global supply chain: Issues, challenges and research opportunities",
-      "Journal of Operations Management · 2011 · 被引用 715 次",
-      "https://cdr.lib.unc.edu/downloads/c247f203c",
+      "Interactive Perception: Leveraging Action in Perception and Perception in Action",
+      "IEEE Transactions on Robotics · 2017 · 被引用 427 次",
+      "https://arxiv.org/pdf/1604.03670",
       "peer"
      ],
      [
-      "Advanced Drone Swarm Security by Using Blockchain Governance Game",
-      "arXiv 預印本 · 2021 · 尚未經過同行審查",
-      "https://arxiv.org/abs/2112.15454v4",
+      "Past and Future Motion Guided Network for Audio Visual Event Localization",
+      "arXiv 預印本 · 2022 · 尚未經過同行審查",
+      "https://arxiv.org/abs/2205.03802v1",
       "pre"
      ]
     ],
     "more": [
      [
-      "Nvidia CEO Admits Poor Judgment on China Security",
-      "Manufacturing.net",
-      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZjViYlQ4NVhobjMyLXVQeUN0MFBydHFMd0xzV1dkMFc1c0pMZ2p6bFBCbTlVUGg1Y015UG1OUFZ5ejBFVkdtaEw1d0ZMZ181djVoMWhZT3JXdTVGa3djdVRYTUxzc3ljYTZPeUNaVzNWZ3lhZm00eWU5MEdQMkhna1BCSXJRSnVXOXdCenJGcEJoNExBcnF0UGVlUm1sWGw3bzZBaklOVGxMdnVLMUV6V1ZMRC14Z3py?oc=5"
+      "GPT-6.3 Astra System Card",
+      "OpenAI",
+      "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvVDE3ZC1SV0Y2UVRmQ0lXWWVnRnBjeDZ4alN5UUhTWFJ0R0dzVVpyQk5Mem14MkJuWHB0Ml9EZjRQRWZrV0FOSE1KRnBibTI3X293by1pcGI4bnNaY0E?oc=5"
      ],
      [
-      "Nvidia CEO Jensen Huang apologizes for using poor judgment and outlines new chip sale safeguards",
-      "The Boston Globe",
-      "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYkhvZHhXVl9SMEFTMXRvRkZoZDdPdy02ajNHejNHY2JVVGp3Z1Y1enJ2RUY0bFJiTDdqOE5lY0M5WFloZkNNTXMtdEktVTRELUVhNjRUWjlPZDZ2c1VUckVwN0NaaVh1ZmtJRDAzZ2V4Z1JUVlg1WV9CN05fNTkyX2RjX243bjdFYmVURDh3?oc=5"
+      "OpenAI Introduces GPT-6.3 Astra That Can Perceive Motion and Sound",
+      "PYMNTS.com",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUDQ3SDBCbXI4MC1hc2p2QXZRZmtUclRfNEU4U1RpeVZIWktyTDIycENrY1hNY0dqOXVZSTVTbXJodnJaeGhiLW82VmtyMkl2VGZnRVZnNjhwZXZEaUZuVnhsMm5qSUxjUE9xVlhzT1docFFlTjZOVXhFeGVnR2ZtNk5jMmo3aEllcTQtWkRBMEpoZTN3amlTMmlWZXkyaV9kT2c?oc=5"
      ],
      [
-      "Nvidia CEO Jensen Huang apologizes for poor judgment about security",
-      "Los Angeles Times",
-      "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQWVTc1NqQ296MWJRb2FQUnhqSE9GSHRZcWJaMWVURGJEXzF2MWtSeTRScEtTdlVXM3VCcGRyOHBSWFl5YnpLNjhYLU9KeV9CUHRGWEx2OC1LMnp1dDVFWEZhLWpKdE1lcWtnRG5mNllCQzlSUGExUnFjNS1VMkREQ0dTYmFuczhpRTlWejFLTERqQk5vdkZGYU5xcHVRbGdxY2NDOW9fSVl3N3Fra05sMmlTS211SFUwOE9uVTF3?oc=5"
+      "OpenAI unveils new GPT-6.3 Astra AI model",
+      "Ticker News",
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbnB5ZGxYNUVwajhJcEZIRk9sSEFHSnNvRFpFUVVYVUZneGlMamZiTTBNUEtzRmU3bkRiTmNyb01fRHQyNGVSSnloSEpsZTVoVWNETjNxOGY1bVg2ZExFcmZGWlByVGxpbmtSMl9vNjJGMkZud28wbFlLVFRoUGJQeFEzMnVDRXAzQ2VZUw?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "OpenAI 推出具備原生影音與 24 小時常駐模式的 GPT-6.3 Astra",
+    "te": "OpenAI Launches GPT-6.3 Astra With Native Audio, Video, and Persistent Mode",
+    "src": "Fortune",
+    "n": 5,
+    "kind": "",
+    "trusted": [],
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1BHMWVqeE1SQmJWUXRXM2FsaGJnQ3h5cjRUallEOUpEQmhFS0ljaFp4ZF8wRmtrMlU1YWQ1QmV1ZkE0V3BJc1QtSV91T2dxRDlEdmphdVBNbFA3cjZuRV9XZWRBYjBKOE40WklTX2wzakN2dy1MQkk2b2VITVNXUC05Q09yOXUzYzRJaXA0YUZGREdrQkxzUjZRWHRzY3ZMN3hvdkxNYw?oc=5",
+    "en": "OpenAI has launched its latest **flagship** model, GPT-6.3 Astra, offering **native** audio and video perception. CEO Sam Altman acknowledged that users clearly disliked certain features in the earlier version 6.2. To solve these issues, the updated model introduces an innovative 24-hour **persistent** mode along with direct video understanding. These improvements are designed to create a more reliable and continuous multimodal experience for individuals and businesses using the technology.",
+    "zh": "OpenAI 正式推出旗艦模型 GPT-6.3 Astra，支援原生音訊與視訊感知功能。執行長阿特曼坦承，用戶顯然對先前的 6.2 版本有些不滿意。新模型加入了創新的 24 小時常駐模式，旨在提供更流暢且持續的多模態使用體驗。",
+    "v": [
+     [
+      "flagship",
+      "adj.",
+      "旗艦的／最重要的",
+      "The company just opened its new flagship store in downtown Taipei."
+     ],
+     [
+      "native",
+      "adj.",
+      "原生的／內建的",
+      "The platform provides native support for multiple languages."
+     ],
+     [
+      "persistent",
+      "adj.",
+      "常駐的／持續的",
+      "The application maintains a persistent connection to provide real-time alerts."
+     ]
+    ],
+    "p": [
+     [
+      "Large multimodal agents: a survey",
+      "Visual Intelligence · 2025 · 被引用 277 次",
+      "https://link.springer.com/content/pdf/10.1007/s44267-025-00093-y.pdf",
+      "peer"
+     ],
+     [
+      "Multimodal large language models can make context-sensitive hate speech evaluations aligned with human judgement",
+      "Nature Human Behaviour · 2025 · 被引用 18 次",
+      "https://osf.io/f2p7d_v3/download",
+      "peer"
+     ],
+     [
+      "SpeechPrompt: Prompting Speech Language Models for Speech Processing Tasks",
+      "arXiv 預印本 · 2024 · 尚未經過同行審查",
+      "https://arxiv.org/abs/2408.13040v1",
+      "pre"
+     ]
+    ],
+    "more": [
+     [
+      "OpenAI Launches GPT-6.3 Astra With Native Audio and Video Perception",
+      "Unite.AI",
+      "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZHZHdlZ2UVpQV01HWmgxVTFldUhfTFpINlZvcU9DYVE4YmExMlNTbDdCS3VseGJ6aC11YXQwcmppcTJyNHBhcnZpMkI1M2FVMW9kZjB4dTQ4M1ZUX3diSVRnd0MzZnNleGYyTjVvZEVSbGpvSTJoWGJqVGttTXZhYW1wczlKR1JqT25iNHpEUXFBczVV?oc=5"
+     ],
+     [
+      "OpenAI launches GPT-6.3 Astra with 24-hour persistent mode and native video",
+      "MLQ.ai",
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSXJnclBmX1BhOFNOQXlsdXNIa2x6eUtxbXRGUnZ4amhnZ2kwMTdQcW1NMDdfQmZHLUxFcU0yaWhzTkUwdHViWFliaktrenliUGw4LTJZV1l2WGM3ZGEwNEIzYm45M1l1amo3eExDWEtqSXVNcnVORS00N3NJODJ2T2V2cTJQMGt3bzFDS1dKX1hETnJKTmItWTdjWHB4RjdqdDYw?oc=5"
+     ],
+     [
+      "OpenAI Launches GPT-6.3 Astra With Native Audio and Video",
+      "Peradaban.id",
+      "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90R1poTFMtdnFuUnViaXFyRmFfLUd4d29lWEYwQkZUc3dfMWhRb3MzQ1FkYmxGblZHWVR0WFZrWlVVUzZqM2I2aTRlZ1V5LWlUYWRWbXBOVmpkeDd3ZHc?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "OpenAI 發表 GPT-6.3 Astra 積極跟上 Anthropic 步伐",
+    "te": "OpenAI Unveils GPT-6.3 Astra to Keep Pace With Anthropic",
+    "src": "Reuters",
+    "n": 2,
+    "kind": "主要媒體",
+    "trusted": [
+     "Reuters"
+    ],
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
+    "en": "OpenAI has unveiled GPT-6.3 Astra as the company strives to keep **pace** with its competitor Anthropic. At the same time, experts question whether modern **cryptography** can advance quickly enough to match the speed of artificial intelligence. As the race between top frontier AI companies continues to **accelerate**, researchers are increasingly focused on whether existing digital security tools can effectively protect sensitive data against rapidly evolving machine learning technologies.",
+    "zh": "OpenAI 正式推出 GPT-6.3 Astra，全力跟上競爭對手 Anthropic 的研發腳步。與此同時，專家也質疑現代密碼學的發展速度是否足以因應 AI 的急速演進。隨著頂尖 AI 競賽持續加劇，現有資安防護能否有效保護敏感資料，已成為學界與業界關注的焦點。",
+    "v": [
+     [
+      "pace",
+      "n.",
+      "步調／速度",
+      "It is difficult for older industries to match the pace of technological change."
+     ],
+     [
+      "cryptography",
+      "n.",
+      "密碼學",
+      "Financial institutions rely heavily on modern cryptography to secure online banking."
+     ],
+     [
+      "accelerate",
+      "v.",
+      "加速",
+      "The rise of generative tools will accelerate automation across many sectors."
+     ]
+    ],
+    "p": [
+     [
+      "Secure Intelligent Systems: Post-Quantum Cryptography and Topological Modeling for Big Data Robotics",
+      "International Journal of Academic and Industrial Research Innovations(IJAIRI) · 2023 · 被引用 290 次",
+      "https://www.nationaleducationservices.org/file-download/1481249/Download Full-Text Research Paper PDF Pp 18-31.pdf",
+      "peer"
+     ],
+     [
+      "Embracing the quantum frontier: Investigating quantum communication, cryptography, applications and future directions",
+      "Journal of Industrial Information Integration · 2024 · 被引用 89 次",
+      "https://vbn.aau.dk/da/publications/e3c98fd1-17ce-4d08-8546-4851d3ebc62b",
+      "peer"
+     ],
+     [
+      "A new spin on quantum cryptography: Avoiding trapdoors and embracing public keys",
+      "arXiv 預印本 · 2011 · 尚未經過同行審查",
+      "https://arxiv.org/abs/1109.3235v1",
+      "pre"
+     ]
+    ],
+    "more": [
+     [
+      "Can cryptography keep pace with AI?",
+      "Tech Xplore",
+      "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnNWk4bU41TklVVmpveG9TTGNjRWdYVlNOUWd6SDFWbmZrV1hoUlRIU2drREctMGppWlBRSVF2WVFKbWZ6OVduTkhOazlJNDhGakt5T1l6OWhYZGIxMHF3a0dwMGdROVR5RnE1S2pn?oc=5"
+     ]
+    ]
+   },
+   {
+    "t": "Anthropic 調高 AI 災難性風險評估　執行長批評科技界領袖",
+    "te": "Anthropic Raises Catastrophic AI Risk Assessment and Criticizes Tech Leaders",
+    "src": "Reuters",
+    "n": 2,
+    "kind": "主要媒體",
+    "trusted": [
+     "Reuters"
+    ],
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
+    "en": "Anthropic has officially raised its **assessment** of **catastrophic** risks associated with artificial intelligence. Alongside this updated evaluation, the company's CEO publicly took the opportunity to **criticize** other technology leaders for their handling of safety concerns. The development highlights rising anxiety among frontier researchers that future systems could cause severe damage. Anthropic is urging the broader tech community to prioritize strict risk management and responsible testing procedures before releasing more capable models.",
+    "zh": "Anthropic 正式調高了對人工智慧潛在災難性風險的評估等級，其執行長更公開批評其他科技領袖對安全議題的處置方式。這項動作反映出前沿研究人員對強大 AI 可能帶來嚴重危害的擔憂。該公司藉此呼籲業界在發表更強大模型前，應將嚴格的風險管理列為優先事項。",
+    "v": [
+     [
+      "assessment",
+      "n.",
+      "評估／評價",
+      "The engineers conducted a detailed assessment of the bridge's structural safety."
+     ],
+     [
+      "catastrophic",
+      "adj.",
+      "災難性的／毀滅性的",
+      "The earthquake caused catastrophic damage to historical buildings."
+     ],
+     [
+      "criticize",
+      "v.",
+      "批評／指責",
+      "Consumer advocates continue to criticize the company for its poor customer service."
+     ]
+    ],
+    "p": [
+     [
+      "Two types of AI existential risk: decisive and accumulative",
+      "Philosophical Studies · 2025 · 被引用 121 次",
+      "https://link.springer.com/content/pdf/10.1007/s11098-025-02301-3.pdf",
+      "peer"
+     ],
+     [
+      "Superintelligent Agents Pose Catastrophic Risks: Can Scientist AI Offer a Safer Path?",
+      "SuperIntelligence - Robotics - Safety & Alignment · 2025 · 被引用 170 次",
+      "https://s-rsa.com/index.php/agi/article/download/15569/11223",
+      "peer"
+     ],
+     [
+      "Sequential Design and Spatial Modeling for Portfolio Tail Risk Measurement",
+      "arXiv 預印本 · 2017 · 尚未經過同行審查",
+      "https://arxiv.org/abs/1710.05204v2",
+      "pre"
+     ]
+    ],
+    "more": [
+     [
+      "Anthropic raises assessment of catastrophic AI risk",
+      "Yahoo",
+      "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTXQ1VUktWWVCbWhRN1FuREJMNWhxWXdxQkFvS0ZZb0RyYTl0cF82a1Y4R2h5aEx5M1gxTWZSMmE4eTF4NlJ3azFJdXotc1RJbVJIWUt3MzBBbGtQRTI5c2tpQ0MyM0U0UFRhOTFDSERnczlmSDk2N0FYQnQtcUwtQzZDQk5TWmpJM1c3VTBqUS1JNjRKRkI4OTlVNGJDdVp6bWJhcw?oc=5"
      ]
     ]
    }
